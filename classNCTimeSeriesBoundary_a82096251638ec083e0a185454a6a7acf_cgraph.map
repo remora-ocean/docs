@@ -1,0 +1,5 @@
+<map id="NCTimeSeriesBoundary::add_tides" name="NCTimeSeriesBoundary::add_tides">
+<area shape="rect" id="Node000001" title="Add the harmonic sum to freshly interpolated subtidal data." alt="" coords="5,5,181,50"/>
+<area shape="rect" id="Node000002" href="$REMORA__TideMath_8H.html#a8bcaca3ed24d6ca6fb07796871246c70" title="Harmonic time argument on the model clock, as in ROMS set_tides.F." alt="" coords="229,14,399,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,25,215,27,210,28,181,30"/>
+</map>

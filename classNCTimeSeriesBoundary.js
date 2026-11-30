@@ -1,8 +1,10 @@
 var classNCTimeSeriesBoundary =
 [
     [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html#af891b78de67b01453c3577c45942299f", null ],
+    [ "add_tides", "classNCTimeSeriesBoundary.html#a82096251638ec083e0a185454a6a7acf", null ],
     [ "dat_interp", "classNCTimeSeriesBoundary.html#a8bb862f2b1aa05ab4f9f9534ffb32c24", null ],
     [ "Initialize", "classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63", null ],
+    [ "InitializeTides", "classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726", null ],
     [ "interp_fab", "classNCTimeSeriesBoundary.html#a8ceebc489a3e3a1edd334ee54b9b1535", null ],
     [ "read_in_at_time", "classNCTimeSeriesBoundary.html#a6ebf3f5cebba426a40653796807157ef", null ],
     [ "strip_box", "classNCTimeSeriesBoundary.html#a1b613532597151fdbd18491e02c347bd", null ],
@@ -28,6 +30,11 @@ var classNCTimeSeriesBoundary =
     [ "m_ry", "classNCTimeSeriesBoundary.html#a09dbc4ac0f047a57c8d29cefa61f6b0c", null ],
     [ "m_sides", "classNCTimeSeriesBoundary.html#ab6783c8b0f6fd30a22e86b835209639f", null ],
     [ "m_verbose", "classNCTimeSeriesBoundary.html#a00d3f43d72db2674c47ac928385548a6", null ],
+    [ "tide_coefficients", "classNCTimeSeriesBoundary.html#a971caeb83e47562ed2e611ec0b536839", null ],
+    [ "tide_epoch", "classNCTimeSeriesBoundary.html#a5b6be9ee54e9829757ca9e9ab1518bab", null ],
+    [ "tide_periods", "classNCTimeSeriesBoundary.html#aa425a14055697cb675b87f7bf9213262", null ],
+    [ "tide_weights_device", "classNCTimeSeriesBoundary.html#a69c664c1d21bf6e1e5bc9eab38dac48e", null ],
+    [ "tide_weights_host", "classNCTimeSeriesBoundary.html#ae81150c8960ef8c5b695f961b7608440", null ],
     [ "time_after", "classNCTimeSeriesBoundary.html#a61133e7111677c784ab8da84b100e48d", null ],
     [ "time_before", "classNCTimeSeriesBoundary.html#a3564419d77ac8b5639683de883f8d971", null ],
     [ "time_name", "classNCTimeSeriesBoundary.html#a575c62aebbbd410371090ec7d2ddd64a", null ],

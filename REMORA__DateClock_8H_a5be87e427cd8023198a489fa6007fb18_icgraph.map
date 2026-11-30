@@ -1,20 +1,22 @@
 <map id="remora_ref_datenum" name="remora_ref_datenum">
-<area shape="rect" id="Node000001" title="Day number of the reference date implied by time_ref." alt="" coords="761,57,920,85"/>
-<area shape="rect" id="Node000002" href="$REMORA__DateClock_8H.html#af57373b1d5164e15d1f17b36c1671c80" title="Model time in days to calendar date. ROMS caldate." alt="" coords="273,7,396,34"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="759,54,713,48,542,32,397,25,397,19,542,27,714,43,764,54"/>
-<area shape="rect" id="Node000004" href="$REMORA__DateClock_8H.html#a4124a06314421f1988b077ed441beaf3" title="Calendar date for a day (or second) number. ROMS datevec." alt="" coords="536,57,664,85"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="743,72,665,74,664,69,748,71"/>
-<area shape="rect" id="Node000005" href="$REMORA__TimeUnits_8H.html#a8407e24e830c9927ae16683959900b5a" title="Days to add to a time counted from units&#39; reference date to count it from the date time_ref names ins..." alt="" coords="487,112,713,140"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="765,88,665,114,664,109,759,89"/>
+<area shape="rect" id="Node000001" title="Day number of the reference date implied by time_ref." alt="" coords="761,59,920,86"/>
+<area shape="rect" id="Node000002" href="$REMORA__DateClock_8H.html#af57373b1d5164e15d1f17b36c1671c80" title="Model time in days to calendar date. ROMS caldate." alt="" coords="273,8,396,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="759,55,713,50,542,33,398,26,397,21,542,28,714,45,764,55"/>
+<area shape="rect" id="Node000004" href="$REMORA__DateClock_8H.html#a4124a06314421f1988b077ed441beaf3" title="Calendar date for a day (or second) number. ROMS datevec." alt="" coords="536,59,664,86"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="743,73,665,75,664,70,748,72"/>
+<area shape="rect" id="Node000005" href="$REMORA__TimeUnits_8H.html#a8407e24e830c9927ae16683959900b5a" title="Days to add to a time counted from units&#39; reference date to count it from the date time_ref names ins..." alt="" coords="487,113,713,141"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="759,91,665,115,664,110,765,90"/>
 <area shape="rect" id="Node000003" href="$REMORA__DateClock_8H.html#a78ad8944012884ca0c3844b5b874de2d" title="remora_caldate for callers that only want the year and day of year." alt="" coords="32,5,156,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,22,157,22,155,17,260,18"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="519,57,397,35,397,30,524,56"/>
-<area shape="rect" id="Node000006" href="$REMORA__NCFile_8cpp.html#aaa5a20305e771e7b0e25ee04fceb9781" title="Offset, in days, that puts a file&#39;s time variable onto the model clock." alt="" coords="231,116,439,144"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="469,128,440,131,439,126,474,127"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="256,23,157,22,155,17,260,19"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="519,58,397,36,397,31,524,57"/>
+<area shape="rect" id="Node000006" href="$REMORA__NCFile_8cpp.html#aaa5a20305e771e7b0e25ee04fceb9781" title="Offset, in days, that puts a file&#39;s time variable onto the model clock." alt="" coords="231,117,439,145"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="469,130,440,132,439,127,474,129"/>
 <area shape="rect" id="Node000007" href="$classNCTimeSeries.html#a5377c65e30685bb7963b6b613d63ffa9" title="Read in time array from file and allocate data arrays." alt="" coords="5,57,183,85"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="258,113,154,88,154,83,263,110"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="260,115,153,88,153,83,264,112"/>
 <area shape="rect" id="Node000008" href="$classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63" title="Read in time array from file and allocate data arrays." alt="" coords="6,109,182,154"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="212,131,183,133,182,128,218,130"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="213,132,183,134,182,129,217,130"/>
 <area shape="rect" id="Node000009" href="$classNCTimeSeriesRiver.html#aeff5c70b433d0f1b70c4e170f9e424c3" title=" " alt="" coords="16,178,172,223"/>
-<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="273,148,173,180,171,175,267,149"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="267,151,173,181,171,176,272,148"/>
+<area shape="rect" id="Node000010" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="6,248,182,292"/>
+<area shape="poly" id="edge10_Node000006_Node000010" title=" " alt="" coords="306,153,250,197,184,238,159,249,157,244,181,233,247,192,302,156"/>
 </map>

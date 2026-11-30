@@ -1,0 +1,59 @@
+<map id="NCTimeSeriesBoundary::InitializeTides" name="NCTimeSeriesBoundary::InitializeTides">
+<area shape="rect" id="Node000001" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="5,233,181,278"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a8ceebc489a3e3a1edd334ee54b9b1535" title="spatially interpolate the level&#45;0 strip of side ori (read in) to this level&#39;s" alt="" coords="245,71,420,115"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,231,162,182,227,132,253,120,249,124,230,137,166,186,117,234"/>
+<area shape="rect" id="Node000005" href="$classncutils_1_1NCFile.html#a8e04513f7fd62f322b30e2edec623de0" title=" " alt="" coords="521,152,675,197"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="122,231,170,200,198,186,228,176,300,162,373,156,443,156,508,162,503,164,443,161,373,161,300,167,229,181,200,191,173,205,126,235"/>
+<area shape="rect" id="Node000008" href="$REMORA__NCFile_8cpp.html#a4249e844e315ed3cb1e750d3798a7baf" title="Helper function for testing whether a file carries every named variable." alt="" coords="251,190,414,218"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="180,234,253,219,249,223,183,239"/>
+<area shape="rect" id="Node000009" href="$REMORA__NCFile_8H.html#a3e720d7f1573b1b0c7cb9a0b7b8bb871" title="Read in data from netcdf file and save to data arrays." alt="" coords="269,242,396,270"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="180,253,256,254,252,257,182,258"/>
+<area shape="rect" id="Node000010" href="$REMORA__NCFile_8cpp.html#aaa5a20305e771e7b0e25ee04fceb9781" title="Offset, in days, that puts a file&#39;s time variable onto the model clock." alt="" coords="229,294,437,322"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="181,272,254,289,249,291,182,277"/>
+<area shape="rect" id="Node000024" href="$REMORA__TideMath_8H.html#a6d00b4a732426572f1c678710f6cbdfd" title="Convert a phase lag in degrees to the cosine/sine coefficients of A*cos(omega*t&#45;phase),..." alt="" coords="242,346,424,374"/>
+<area shape="poly" id="edge31_Node000001_Node000024" title=" " alt="" coords="127,276,176,304,230,331,253,340,248,342,228,335,173,309,128,281"/>
+<area shape="rect" id="Node000025" href="$classNCTimeSeriesBoundary.html#a1b613532597151fdbd18491e02c347bd" title="The strip one point thick just outside horizontal side ori of dom, at this field&#39;s index type." alt="" coords="245,397,420,442"/>
+<area shape="poly" id="edge32_Node000001_Node000025" title=" " alt="" coords="113,276,163,330,195,358,230,383,241,390,235,391,227,387,192,362,160,333,112,281"/>
+<area shape="rect" id="Node000003" href="$namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550" title=" " alt="" coords="519,5,677,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="420,69,506,49,502,52,422,74"/>
+<area shape="rect" id="Node000004" href="$namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8" title=" " alt="" coords="512,75,684,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="420,92,499,94,494,97,422,97"/>
+<area shape="rect" id="Node000006" href="$classncutils_1_1NCFile.html#aec0e1a7f0f93f2f806c0a0abaae66423" title=" " alt="" coords="1008,135,1172,163"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="675,157,759,146,880,141,994,144,989,146,880,147,760,152,676,162"/>
+<area shape="rect" id="Node000007" href="$classncutils_1_1NCFile.html#af2716d5bd568c6b56c0756a593e8378d" title="Open an existing file." alt="" coords="776,160,931,188"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="675,172,763,174,758,175,677,177"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="930,164,995,159,990,160,931,169"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="414,192,508,183,503,186,416,197"/>
+<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="394,239,436,226,484,207,509,200,504,203,486,211,438,232,397,244"/>
+<area shape="poly" id="edge13_Node000010_Node000005" title=" " alt="" coords="413,291,435,279,451,262,459,244,467,225,483,207,509,195,504,198,487,211,471,228,464,246,456,265,439,283,416,295"/>
+<area shape="rect" id="Node000011" href="$REMORA__TimeUnits_8H.html#a0dffe91d072fa27c2835a7718fc7eab4" title="Whether a CF calendar attribute names the calendar time_ref selects." alt="" coords="501,221,695,266"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="392,291,490,269,485,271,394,296"/>
+<area shape="rect" id="Node000013" href="$REMORA__TimeUnits_8H.html#a18f342902ffb9bfa00c6a0fe3d2a98af" title="Parse a CF time&#45;units attribute." alt="" coords="504,290,692,318"/>
+<area shape="poly" id="edge16_Node000010_Node000013" title=" " alt="" coords="437,304,492,304,487,306,438,309"/>
+<area shape="rect" id="Node000017" href="$REMORA__DateClock_8H.html#aa60c96ed488ba0dfb35614d4d27b8c96" title="CF calendar name for time_ref. ROMS ref_clock&#39;s Rclockcalendar." alt="" coords="520,342,676,370"/>
+<area shape="poly" id="edge22_Node000010_Node000017" title=" " alt="" coords="413,319,507,338,502,340,414,325"/>
+<area shape="rect" id="Node000018" href="$REMORA__DateClock_8H.html#a2bf7942da8b3b8b13cb387b96ea74ca1" title="Reference date as YYYY&#45;MM&#45;DD hh:mm:ss. ROMS ref_clock&#39;s Rclockstring." alt="" coords="767,470,940,498"/>
+<area shape="poly" id="edge23_Node000010_Node000018" title=" " alt="" coords="409,319,438,332,454,344,463,356,472,368,486,379,518,393,546,402,596,408,648,413,678,418,712,429,737,442,760,456,779,465,774,464,758,461,734,447,710,434,677,424,648,418,596,414,545,407,516,398,484,383,468,372,459,359,450,348,436,337,409,325"/>
+<area shape="rect" id="Node000020" href="$REMORA__TimeUnits_8H.html#a640da5f105c589de8f369486aff47afa" title="The reference date of units as YYYY&#45;MM&#45;DD hh:mm:ss." alt="" coords="508,444,688,489"/>
+<area shape="poly" id="edge25_Node000010_Node000020" title=" " alt="" coords="416,319,439,332,457,355,464,378,470,401,487,423,503,437,498,436,483,427,466,403,459,380,452,357,435,336,416,325"/>
+<area shape="rect" id="Node000021" href="$REMORA__TimeUnits_8H.html#a8407e24e830c9927ae16683959900b5a" title="Days to add to a time counted from units&#39; reference date to count it from the date time_ref names ins..." alt="" coords="485,522,711,550"/>
+<area shape="poly" id="edge26_Node000010_Node000021" title=" " alt="" coords="420,319,439,332,455,353,463,375,464,417,465,459,472,479,487,499,505,515,500,514,483,503,467,481,460,460,459,417,458,376,450,356,435,336,420,325"/>
+<area shape="rect" id="Node000012" href="$namespaceremora__time__units__detail.html#a33e5f125b3348e491928b8e581b26bb4" title=" " alt="" coords="759,212,948,257"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="695,238,746,238,741,239,696,243"/>
+<area shape="poly" id="edge18_Node000013_Node000012" title=" " alt="" coords="666,287,711,276,771,261,766,263,712,281,668,292"/>
+<area shape="rect" id="Node000014" href="$namespaceremora__time__units__detail.html#a86103624959e4d1b0d8c218711cc8129" title="A time&#45;zone designator that means UTC." alt="" coords="759,281,948,326"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="692,301,746,303,741,304,693,306"/>
+<area shape="rect" id="Node000015" href="$namespaceremora__time__units__detail.html#a3b1855feaa62972ff1a896c4a1a2d1eb" title="hh:mm[:ss[.s]], optionally suffixed z. Fills the time fields on success." alt="" coords="996,372,1184,417"/>
+<area shape="poly" id="edge19_Node000013_Node000015" title=" " alt="" coords="663,315,760,336,983,377,977,378,759,341,663,321"/>
+<area shape="rect" id="Node000016" href="$namespaceremora__time__units__detail.html#acd1c63ee52658e214ff9628afdb6f52f" title=" " alt="" coords="759,401,948,446"/>
+<area shape="poly" id="edge20_Node000013_Node000016" title=" " alt="" coords="684,315,713,328,729,341,738,354,747,367,761,380,780,394,775,394,758,384,743,370,734,357,725,344,710,333,684,321"/>
+<area shape="poly" id="edge21_Node000016_Node000015" title=" " alt="" coords="948,409,983,408,978,408,949,415"/>
+<area shape="rect" id="Node000019" href="$REMORA__DateClock_8H.html#a0ac5f2a94709e2340b074de0c2e9de81" title="Reference date the model clock counts from, implied by time_ref." alt="" coords="1023,482,1157,510"/>
+<area shape="poly" id="edge24_Node000018_Node000019" title=" " alt="" coords="940,485,1010,491,1004,492,941,491"/>
+<area shape="rect" id="Node000022" href="$REMORA__DateClock_8H.html#a2176a2e87eaaedaae188fa21a9ed42aa" title="Fractional day number for a calendar date. ROMS datenum." alt="" coords="1023,547,1156,575"/>
+<area shape="poly" id="edge27_Node000021_Node000022" title=" " alt="" coords="675,547,760,558,890,563,1005,565,1010,564,890,569,759,564,675,553"/>
+<area shape="rect" id="Node000023" href="$REMORA__DateClock_8H.html#a5be87e427cd8023198a489fa6007fb18" title="Day number of the reference date implied by time_ref." alt="" coords="774,522,933,550"/>
+<area shape="poly" id="edge28_Node000021_Node000023" title=" " alt="" coords="712,533,762,536,756,536,712,538"/>
+<area shape="poly" id="edge30_Node000023_Node000019" title=" " alt="" coords="933,520,1005,510,1010,509,934,525"/>
+<area shape="poly" id="edge29_Node000023_Node000022" title=" " alt="" coords="933,542,1010,552,1005,552,933,547"/>
+</map>

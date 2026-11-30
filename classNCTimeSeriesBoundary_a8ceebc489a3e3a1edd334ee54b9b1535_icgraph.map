@@ -1,5 +1,7 @@
 <map id="NCTimeSeriesBoundary::interp_fab" name="NCTimeSeriesBoundary::interp_fab">
-<area shape="rect" id="Node000001" title="spatially interpolate the level&#45;0 strip of side ori (read in) to this level&#39;s" alt="" coords="229,14,404,58"/>
-<area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="5,5,181,67"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,36,181,39,181,34,216,36"/>
+<area shape="rect" id="Node000001" title="spatially interpolate the level&#45;0 strip of side ori (read in) to this level&#39;s" alt="" coords="229,44,404,89"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="5,5,181,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,49,181,46,181,40,216,48"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="5,74,181,136"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,85,182,92,180,87,216,83"/>
 </map>

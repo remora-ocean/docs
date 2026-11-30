@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['vertmixingtype_0',['VertMixingType',['../REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856',1,'REMORA_DataStruct.H']]]
+  ['tidetype_0',['TideType',['../REMORA__DataStruct_8H.html#a22ff9bf2ec155228f3a3ec532abd167f',1,'REMORA_DataStruct.H']]]
 ];

@@ -1,0 +1,7 @@
+<map id="remora_tide_argument" name="remora_tide_argument">
+<area shape="rect" id="Node000001" title="Harmonic time argument on the model clock, as in ROMS set_tides.F." alt="" coords="452,22,622,50"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a82096251638ec083e0a185454a6a7acf" title="Add the harmonic sum to freshly interpolated subtidal data." alt="" coords="229,14,404,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="434,36,404,39,404,34,439,36"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="5,5,181,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,36,181,39,181,34,216,36"/>
+</map>

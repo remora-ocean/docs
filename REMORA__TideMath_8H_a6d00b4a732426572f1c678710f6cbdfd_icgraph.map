@@ -1,0 +1,5 @@
+<map id="remora_tide_coefficients" name="remora_tide_coefficients">
+<area shape="rect" id="Node000001" title="Convert a phase lag in degrees to the cosine/sine coefficients of A*cos(omega*t&#45;phase),..." alt="" coords="229,14,411,42"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="5,5,181,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,28,181,30,181,25,216,27"/>
+</map>

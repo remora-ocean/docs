@@ -1,5 +1,8 @@
 var NAVTREEINDEX3 =
 {
+"REMORA__PC_8H.html":[3,0,0,4,1],
+"REMORA__PC_8H.html#a0383d8a3a7d0bce173b4ee7d5c5f463b":[3,0,0,4,1,9],
+"REMORA__PC_8H.html#a47651b206c7945bb9f035f08da2a0a20":[3,0,0,4,1,8],
 "REMORA__PC_8H.html#a60e97f730a0473a2abcbde04d1920fd1":[3,0,0,4,1,14],
 "REMORA__PC_8H.html#aa363c241c96b323e3cd83b9f33553731":[3,0,0,4,1,11],
 "REMORA__PC_8H.html#aae66844028ea79c7e9cb113e2c20696c":[3,0,0,4,1,13],
@@ -67,6 +70,10 @@ var NAVTREEINDEX3 =
 "REMORA__SumIQ_8cpp_source.html":[3,0,0,20],
 "REMORA__Tagging_8cpp.html":[3,0,0,21],
 "REMORA__Tagging_8cpp_source.html":[3,0,0,21],
+"REMORA__TideMath_8H.html":[3,0,0,3,23],
+"REMORA__TideMath_8H.html#a6d00b4a732426572f1c678710f6cbdfd":[3,0,0,3,23,1],
+"REMORA__TideMath_8H.html#a8bcaca3ed24d6ca6fb07796871246c70":[3,0,0,3,23,0],
+"REMORA__TideMath_8H_source.html":[3,0,0,3,23],
 "REMORA__TimeInterpolatedData_8H.html":[3,0,0,1,10],
 "REMORA__TimeInterpolatedData_8H_source.html":[3,0,0,1,10],
 "REMORA__TimeStepML_8cpp.html":[3,0,0,6,26],
@@ -183,9 +190,9 @@ var NAVTREEINDEX3 =
 "REMORA__vert__mean__3d_8cpp_source.html":[3,0,0,6,29],
 "REMORA__vert__visc__3d_8cpp.html":[3,0,0,6,30],
 "REMORA__vert__visc__3d_8cpp_source.html":[3,0,0,6,30],
-"REMORA__writeJobInfo_8cpp.html":[3,0,0,3,23],
-"REMORA__writeJobInfo_8cpp.html#aabaa127a3a319c1b86090d6c88568965":[3,0,0,3,23,0],
-"REMORA__writeJobInfo_8cpp_source.html":[3,0,0,3,23],
+"REMORA__writeJobInfo_8cpp.html":[3,0,0,3,24],
+"REMORA__writeJobInfo_8cpp.html#aabaa127a3a319c1b86090d6c88568965":[3,0,0,3,24,0],
+"REMORA__writeJobInfo_8cpp_source.html":[3,0,0,3,24],
 "annotated.html":[2,0],
 "classBoxLocalLoops.html":[2,0,8],
 "classBoxLocalLoops.html#a1a98436b3b126ca0a4cfc46f62b92500":[2,0,8,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX3 =
 "classNCTimeSeries.html#a136899176ac75c379a5ebd12e3d68d84":[2,0,15,25],
 "classNCTimeSeries.html#a1fa969bceaf0c79f6b70ebaf9d93c113":[2,0,15,26],
 "classNCTimeSeries.html#a262a38e7a42d1e61897e2d8c4cabb3f5":[2,0,15,28],
-"classNCTimeSeries.html#a2906c98db6ce85fcd9f099e6534ed165":[2,0,15,42],
-"classNCTimeSeries.html#a297437358973471709cbec9de11a24bb":[2,0,15,8],
-"classNCTimeSeries.html#a2b76bfa7cb8dabde8d24b623da0045f4":[2,0,15,19],
-"classNCTimeSeries.html#a2bb45e41770a284db8ae1f0f2275cb5b":[2,0,15,46],
-"classNCTimeSeries.html#a2fa9d406d0c45782fb0b1270972da906":[2,0,15,31],
-"classNCTimeSeries.html#a3a23706bd2fa863aaf3b8981b8e280c6":[2,0,15,9],
-"classNCTimeSeries.html#a4b095a6194ec36360a4f69a67565429c":[2,0,15,3],
-"classNCTimeSeries.html#a4deece011c7472c2bd7a1d0cd5cb8e5e":[2,0,15,27]
+"classNCTimeSeries.html#a2906c98db6ce85fcd9f099e6534ed165":[2,0,15,42]
 };

@@ -67,18 +67,18 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "REMORA_8H.html",
-"REMORA__IndexDefines_8H.html#a9b3470d187fb5c8b5eb826568bba2617",
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html",
-"REMORA__PC_8H.html#a60e97f730a0473a2abcbde04d1920fd1",
-"classNCTimeSeries.html#a4ed7adc73ef3fe627a375ddb7240d66d",
-"classREMORA.html#a2585dd62a973e4f7eb8cef3c8a057a85",
-"classREMORA.html#a88ffd23fe5df7ee95eb7ed00b69d2943",
-"classREMORA.html#aedae6fd90cb13271f63ea80e59a2aacb",
-"classncutils_1_1NCFile.html#ab7d9364399a0b72494254df36863478a",
-"namespaceREMORABCType.html#ac0d18d4bb218d5950db1000ef1abf346aea4ae070ce07bfe352f3c5ac8e82a00e",
-"structREMORABiology_1_1ECBParameters.html",
-"structREMORAMaskedAvgDown_1_1FieldWeight.html",
-"structmod__param_1_1t__bounds.html#a2016a41257cf3607deda6b57efab110d"
+"REMORA__IndexDefines_8H.html#a60c648f46c84bf0dd5dc30d399d55903a5a317d3dd3f7a2f675975a6d0c11c629",
+"REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#ac4c4116a86fc50f40ef9815982d9267d",
+"REMORA__PC_8H.html",
+"classNCTimeSeries.html#a297437358973471709cbec9de11a24bb",
+"classREMORA.html#a1eef83c89b5b470bac43eaff53860fe0",
+"classREMORA.html#a81cc67c1d9d130d134ec352df04b99bb",
+"classREMORA.html#ae93f8e25df2113523e45b69a522b70f3",
+"classncutils_1_1NCFile.html#aa3f98453011f8a3eb46762fb846a2bbf",
+"namespaceMetricR.html",
+"structREMORABiology_1_1BiologyDeclaration.html#a77c349b1a6baa5aa98bc81e598b6f578",
+"structREMORABiology_1_1SchmidtCoefficients.html#ad205d4de719a9a0906a655e36f55ab76",
+"structmod__grid_1_1t__grid.html#a0d99049166004c5009fa4175401de0ec"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

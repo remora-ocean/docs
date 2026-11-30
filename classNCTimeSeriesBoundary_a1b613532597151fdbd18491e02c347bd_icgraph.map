@@ -1,7 +1,9 @@
 <map id="NCTimeSeriesBoundary::strip_box" name="NCTimeSeriesBoundary::strip_box">
-<area shape="rect" id="Node000001" title="The strip one point thick just outside horizontal side ori of dom, at this field&#39;s index type." alt="" coords="229,44,404,89"/>
+<area shape="rect" id="Node000001" title="The strip one point thick just outside horizontal side ori of dom, at this field&#39;s index type." alt="" coords="229,75,404,119"/>
 <area shape="rect" id="Node000002" href="$classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63" title="Read in time array from file and allocate data arrays." alt="" coords="5,5,181,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,49,181,46,181,40,216,48"/>
-<area shape="rect" id="Node000003" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="5,74,181,136"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,85,182,92,180,87,216,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,71,168,53,167,48,230,69"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="5,75,181,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,98,182,100,180,94,216,96"/>
+<area shape="rect" id="Node000004" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="5,144,181,205"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="237,124,182,146,180,141,232,126"/>
 </map>

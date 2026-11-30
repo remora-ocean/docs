@@ -1,5 +1,8 @@
 var NAVTREEINDEX2 =
 {
+"REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#ac4c4116a86fc50f40ef9815982d9267d":[3,0,0,5,31,17],
+"REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#ade2a0e6d3b4be87f76ca850f1f594add":[3,0,0,5,31,9],
+"REMORA__InitAnalyticProb__DoublyPeriodic_8H_source.html":[3,0,0,5,31],
 "REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html":[3,0,0,5,32],
 "REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a030282eee99c8d4edae8d18fe6de0dc4":[3,0,0,5,32,6],
 "REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a055aef9870fdf5d505cc9ad2d0d861c4":[3,0,0,5,32,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX2 =
 "REMORA__NCVectorTimeSeries_8cpp_source.html":[3,0,0,3,18],
 "REMORA__NonperiodicGeometry_8H.html":[3,0,0,7,5],
 "REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b":[3,0,0,7,5,0],
-"REMORA__NonperiodicGeometry_8H_source.html":[3,0,0,7,5],
-"REMORA__PC_8H.html":[3,0,0,4,1],
-"REMORA__PC_8H.html#a0383d8a3a7d0bce173b4ee7d5c5f463b":[3,0,0,4,1,9],
-"REMORA__PC_8H.html#a47651b206c7945bb9f035f08da2a0a20":[3,0,0,4,1,8]
+"REMORA__NonperiodicGeometry_8H_source.html":[3,0,0,7,5]
 };
