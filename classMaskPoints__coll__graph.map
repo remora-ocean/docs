@@ -1,0 +1,13 @@
+<map id="MaskPoints" name="MaskPoints">
+<area shape="rect" id="Node000001" title=" " alt="" coords="321,123,417,151"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,170,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,55,224,97,274,112,323,126,318,126,272,117,223,101,136,60"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="194,14,304,42"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="264,52,281,76,300,97,339,123,333,122,297,101,277,79,262,57"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="328,14,410,42"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="371,55,371,124,367,121,367,59"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="434,14,587,42"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="484,50,420,101,388,125,386,120,417,97,479,52"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="610,14,677,42"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="610,49,561,77,506,102,418,128,417,122,504,96,558,72,605,50"/>
+</map>

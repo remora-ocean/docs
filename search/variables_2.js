@@ -12,7 +12,7 @@ var searchData=
   ['cf_5favgdown_5fperimeter_9',['cf_avgdown_perimeter',['../classREMORA.html#a536805c65636d412442fce0d9fe13de3',1,'REMORA']]],
   ['cf_5favgdown_5fstencil_10',['cf_avgdown_stencil',['../classREMORA.html#ad20240198e4a0c1ab1cb66e84612ea60',1,'REMORA']]],
   ['cf_5favgdown_5fvolume_5fweighted_11',['cf_avgdown_volume_weighted',['../classREMORA.html#aac99073d9c3b113b17a04362c3bd0ed8',1,'REMORA']]],
-  ['cf_5fband_12',['cf_band',['../classREMORA.html#a5edae51b94785bb1117af33d5d816c0a',1,'REMORA']]],
+  ['cf_5fband_12',['cf_band',['../classREMORA.html#a0f35f280b4c142043cab56a6f2f8b3b7',1,'REMORA']]],
   ['cf_5fcrse_5fgen_13',['cf_crse_gen',['../classREMORA.html#a81c54f0506151e9b1ebb166db79c239d',1,'REMORA']]],
   ['cf_5ffill_5fall_5fkcomp_14',['cf_fill_all_kcomp',['../classREMORA.html#aeab077ff1f533b822f0d509182f03578',1,'REMORA']]],
   ['cf_5ffill_5fvel_5fafter_15',['cf_fill_vel_after',['../classREMORA.html#aa65dacb08590c666b3f387c0441abb17',1,'REMORA']]],

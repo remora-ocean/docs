@@ -1,0 +1,7 @@
+<map id="REMORA::cf_ghost_band" name="REMORA::cf_ghost_band">
+<area shape="rect" id="Node000001" title="The cells of the coarse&#45;fine ghost band of a fine level&#39;s ubar (slot 0), vbar (1) or zeta (2),..." alt="" coords="5,32,186,60"/>
+<area shape="rect" id="Node000002" href="$classMaskPoints.html#a631f72005e1d6765ebcc9a9df29823b5" title="List the cells of every local box of mask where it equals val." alt="" coords="242,5,386,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,32,229,29,224,30,186,37"/>
+<area shape="rect" id="Node000003" href="$classMaskPoints.html#a5c156148ed4ddac4fd1fc29d28f336a1" title="Whether the list was built from a mask with fab&#39;s layout and ghost cells." alt="" coords="234,57,394,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,54,221,60,215,60,186,59"/>
+</map>

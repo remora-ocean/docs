@@ -7,7 +7,7 @@ var searchData=
   ['cf_5f2d_5fcache_5fentry_4',['cf_2d_cache_entry',['../classREMORA.html#ab52009e4ac333635b4fcefb1068e7ed8',1,'REMORA']]],
   ['cf_5f2d_5fcacheable_5',['cf_2d_cacheable',['../classREMORA.html#a03d6ea593f4ea371f1f7c4ddb4f9a719',1,'REMORA']]],
   ['cf_5f2d_5finterior_6',['cf_2d_interior',['../classREMORA.html#a76d32a87b042303a275056cc3e40130d',1,'REMORA']]],
-  ['cf_5fghost_5fband_7',['cf_ghost_band',['../classREMORA.html#aa8db8fae28d7bf5d533965b8d885d129',1,'REMORA']]],
+  ['cf_5fghost_5fband_7',['cf_ghost_band',['../classREMORA.html#a25bfd3363b71e9d34df2f88b1c1c1fa5',1,'REMORA']]],
   ['cf_5finterface_5fflux_8',['cf_interface_flux',['../classREMORA.html#adb616395f1240f6fbc54ace2faa43284',1,'REMORA']]],
   ['check_5fcf_5fmetrics_9',['check_cf_metrics',['../classREMORA.html#a3b4294bba1b8e40b7cfa0048d4ebd2f3',1,'REMORA']]],
   ['check_5fdropped_5flevel0_5fmask_10',['check_dropped_level0_mask',['../classREMORA.html#a618d1a783d571f39f1e908a0ecc98f8d',1,'REMORA']]],

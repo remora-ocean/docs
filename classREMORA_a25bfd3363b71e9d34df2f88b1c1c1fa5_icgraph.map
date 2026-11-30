@@ -1,5 +1,5 @@
 <map id="REMORA::cf_ghost_band" name="REMORA::cf_ghost_band">
-<area shape="rect" id="Node000001" title="The coarse&#45;fine ghost band of a fine level&#39;s ubar (slot 0), vbar (1) or zeta (2), where fill_ghost_kc..." alt="" coords="1168,56,1349,84"/>
+<area shape="rect" id="Node000001" title="The cells of the coarse&#45;fine ghost band of a fine level&#39;s ubar (slot 0), vbar (1) or zeta (2),..." alt="" coords="1168,56,1349,84"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#ab987b72e13f0dc83db716c5b0decee29" title="Perform a 2D predictor (predictor_2d_step=True) or corrector (predictor_2d_step=False) step." alt="" coords="956,56,1120,84"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1150,70,1121,72,1121,67,1156,70"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#a67b92f7c5b82933e953e447bdfc9074c" title="2D advance, one predictor/corrector step" alt="" coords="744,48,908,92"/>

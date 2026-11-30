@@ -38,5 +38,6 @@ var classREMORAFillPatcher =
     [ "m_reg_count", "classREMORAFillPatcher.html#a71201f3f92fd68f9fb8122fd6ddf8535", null ],
     [ "m_relax_mask", "classREMORAFillPatcher.html#a72d57d6939b9f422d03704d78c8a9d8f", null ],
     [ "m_set_mask", "classREMORAFillPatcher.html#a17d1f03244c3ecaabefff1cdf006d578", null ],
+    [ "m_set_pts", "classREMORAFillPatcher.html#a6452dd788d6205d2872781ee90295ba3", null ],
     [ "m_set_pure", "classREMORAFillPatcher.html#aa62f1328d56c574d125cf27e7129c93a", null ]
 ];

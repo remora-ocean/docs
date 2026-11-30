@@ -1,0 +1,5 @@
+<map id="MaskPoints::size" name="MaskPoints::size">
+<area shape="rect" id="Node000001" title="Number of listed cells of the box mfi points at." alt="" coords="207,14,337,42"/>
+<area shape="rect" id="Node000002" href="$classREMORAFillPatcher.html#adb90774535572f95207391d8f643c204" title="FillSet without a coarse boundary condition, keeping the values it writes so that the next call for t..." alt="" coords="5,5,159,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,28,159,30,159,25,193,27"/>
+</map>

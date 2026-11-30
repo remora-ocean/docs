@@ -29,6 +29,7 @@ var hierarchy =
     [ "LatLonRegrid", "classLatLonRegrid.html", null ],
     [ "LatLonRegridOptions", "structLatLonRegridOptions.html", null ],
     [ "LevelIndex", "structLevelIndex.html", null ],
+    [ "MaskPoints", "classMaskPoints.html", null ],
     [ "REMORAMaskedAvgDown::MaskWeight", "structREMORAMaskedAvgDown_1_1MaskWeight.html", null ],
     [ "ncutils::NCDim", "structncutils_1_1NCDim.html", null ],
     [ "ncutils::NCDType", "structncutils_1_1NCDType.html", null ],

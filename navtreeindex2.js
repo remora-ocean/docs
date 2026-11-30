@@ -189,6 +189,8 @@ var NAVTREEINDEX2 =
 "REMORA__MOAB_8H_source.html":[3,0,0,19],
 "REMORA__MOAB_8cpp.html":[3,0,0,18],
 "REMORA__MOAB_8cpp_source.html":[3,0,0,18],
+"REMORA__MaskPoints_8H.html":[3,0,0,7,5],
+"REMORA__MaskPoints_8H_source.html":[3,0,0,7,5],
 "REMORA__MaskedAverageDown_8H.html":[3,0,0,7,4],
 "REMORA__MaskedAverageDown_8H_source.html":[3,0,0,7,4],
 "REMORA__NCFile_8H.html":[3,0,0,3,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX2 =
 "REMORA__NCVectorTimeSeries_8H_source.html":[3,0,0,3,19],
 "REMORA__NCVectorTimeSeries_8cpp.html":[3,0,0,3,18],
 "REMORA__NCVectorTimeSeries_8cpp_source.html":[3,0,0,3,18],
-"REMORA__NonperiodicGeometry_8H.html":[3,0,0,7,5],
-"REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b":[3,0,0,7,5,0],
-"REMORA__NonperiodicGeometry_8H_source.html":[3,0,0,7,5]
+"REMORA__NonperiodicGeometry_8H.html":[3,0,0,7,6]
 };
