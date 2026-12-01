@@ -1,14 +1,15 @@
 var searchData=
 [
-  ['remora_0',['REMORA',['../classREMORA.html',1,'']]],
-  ['remoraerrortag_1',['REMORAErrorTag',['../classREMORAErrorTag.html',1,'']]],
-  ['remorafillpatcher_2',['REMORAFillPatcher',['../classREMORAFillPatcher.html',1,'']]],
-  ['remoraparticlesassignor_3',['REMORAParticlesAssignor',['../structREMORAParticlesAssignor.html',1,'']]],
-  ['remoraparticlesintidxaos_4',['REMORAParticlesIntIdxAoS',['../structREMORAParticlesIntIdxAoS.html',1,'']]],
-  ['remoraparticlesintidxsoa_5',['REMORAParticlesIntIdxSoA',['../structREMORAParticlesIntIdxSoA.html',1,'']]],
-  ['remoraparticlesrealidxaos_6',['REMORAParticlesRealIdxAoS',['../structREMORAParticlesRealIdxAoS.html',1,'']]],
-  ['remoraparticlesrealidxsoa_7',['REMORAParticlesRealIdxSoA',['../structREMORAParticlesRealIdxSoA.html',1,'']]],
-  ['remorapc_8',['REMORAPC',['../classREMORAPC.html',1,'']]],
-  ['remoraphysbcfunct_9',['REMORAPhysBCFunct',['../classREMORAPhysBCFunct.html',1,'']]],
-  ['remoratimeunits_10',['REMORATimeUnits',['../structREMORATimeUnits.html',1,'']]]
+  ['ncdim_0',['NCDim',['../structncutils_1_1NCDim.html',1,'ncutils']]],
+  ['ncdtype_1',['NCDType',['../structncutils_1_1NCDType.html',1,'ncutils']]],
+  ['ncfile_2',['NCFile',['../classncutils_1_1NCFile.html',1,'ncutils']]],
+  ['nchistoryfile_3',['NCHistoryFile',['../structREMORA_1_1NCHistoryFile.html',1,'REMORA']]],
+  ['nclocalfab_4',['NCLocalFab',['../structNCLocalFab.html',1,'']]],
+  ['ncreadsession_5',['NCReadSession',['../classNCReadSession.html',1,'']]],
+  ['nctimeseries_6',['NCTimeSeries',['../classNCTimeSeries.html',1,'']]],
+  ['nctimeseriesboundary_7',['NCTimeSeriesBoundary',['../classNCTimeSeriesBoundary.html',1,'']]],
+  ['nctimeseriesriver_8',['NCTimeSeriesRiver',['../classNCTimeSeriesRiver.html',1,'']]],
+  ['ncvar_9',['NCVar',['../structncutils_1_1NCVar.html',1,'ncutils']]],
+  ['ncvectortimeseries_10',['NCVectorTimeSeries',['../classNCVectorTimeSeries.html',1,'']]],
+  ['ndarray_11',['NDArray',['../structNDArray.html',1,'']]]
 ];

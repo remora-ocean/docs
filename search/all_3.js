@@ -1,12 +1,12 @@
 var searchData=
 [
   ['c_0',['C',['../structREMORABiology_1_1SchmidtCoefficients.html#a3c74aa288b26b4f14e3c1a9f0240d905',1,'REMORABiology::SchmidtCoefficients']]],
-  ['c1_1',['C1',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada1a2ddc2db4693cfd16d534cde5572cc1',1,'REMORA_DataStruct.H']]],
+  ['c1_1',['C1',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada1a2ddc2db4693cfd16d534cde5572cc1',1,'REMORA_Shortwave.H']]],
   ['c1_2',['c1',['../REMORA__InitAnalyticGridScale__BoundaryLayer_8H.html#a7c40036a02138715cc2f1e107a0852b9',1,'REMORA_InitAnalyticGridScale_BoundaryLayer.H']]],
   ['c2_3',['c2',['../REMORA__InitAnalyticGridScale__BoundaryLayer_8H.html#ac7b82f314e8fcc53939234ee6ca035ae',1,'REMORA_InitAnalyticGridScale_BoundaryLayer.H']]],
-  ['c3_4',['C3',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada3abe124ecc82bf2c2e22e6058f38c50c',1,'REMORA_DataStruct.H']]],
-  ['c5_5',['C5',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eadafea813d4ddba3c46cf8b8e664b92cdaa',1,'REMORA_DataStruct.H']]],
-  ['c7_6',['C7',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada517d42f048d2dd422533522c796aaf37',1,'REMORA_DataStruct.H']]],
+  ['c3_4',['C3',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada3abe124ecc82bf2c2e22e6058f38c50c',1,'REMORA_Shortwave.H']]],
+  ['c5_5',['C5',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eadafea813d4ddba3c46cf8b8e664b92cdaa',1,'REMORA_Shortwave.H']]],
+  ['c7_6',['C7',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada517d42f048d2dd422533522c796aaf37',1,'REMORA_Shortwave.H']]],
   ['calc_5fstretch_5fcoeffs_7',['calc_stretch_coeffs',['../classREMORA.html#a8cd1019868a513474f04070e618fae63',1,'REMORA']]],
   ['calculate_5fnodal_5fmasks_8',['calculate_nodal_masks',['../classREMORA.html#a12b2ff45daac2a7355a7adcc800ce75e',1,'REMORA']]],
   ['caldate_9',['caldate',['../namespacedateclock__mod.html#a2c5d7cadae693e0a68f247c53b7f6643',1,'dateclock_mod']]],

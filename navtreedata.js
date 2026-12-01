@@ -29,7 +29,7 @@ var NAVTREE =
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
-        [ "All", "namespacemembers.html", null ],
+        [ "All", "namespacemembers.html", "namespacemembers_dup" ],
         [ "Functions", "namespacemembers_func.html", null ],
         [ "Variables", "namespacemembers_vars.html", null ],
         [ "Typedefs", "namespacemembers_type.html", null ],
@@ -67,18 +67,18 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "REMORA_8H.html",
-"REMORA__IndexDefines_8H.html#a60c648f46c84bf0dd5dc30d399d55903a5a317d3dd3f7a2f675975a6d0c11c629",
-"REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#ac4c4116a86fc50f40ef9815982d9267d",
-"REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b",
-"classNCReadSession.html#a74d912883427d6d84bc3d637d3236b78",
-"classREMORA.html#a18ff6d97c0e15c441ba20bb9b9ab34cf",
-"classREMORA.html#a7b79b15b3444d138afc8abb5112e33ce",
-"classREMORA.html#ae3d31fecc901585ca386040fdffe2a67",
-"classncutils_1_1NCFile.html#a813ff70b34dd5bc2b091bdb6a395c56d",
-"namespaceBdyVars.html",
-"structREMORABiology_1_1BiologyAdvanceContext.html#ac351896048494db0e1e40e9c17fdbea1",
-"structREMORABiology_1_1Fennel_1_1Components.html#afc6bd253ee2c951908af6ffadaa96ab6",
-"structmod__forces_1_1t__forces.html"
+"REMORA__InitAnalyticBathymetry__Advection_8H.html#a8a679062f388e820893598db05e40897",
+"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a6c0bc42d46657bc132aba83440019983",
+"REMORA__PC_8H.html#aae66844028ea79c7e9cb113e2c20696c",
+"classMaskPoints.html#ad19610b215382a01e2988f90f2ebae46",
+"classREMORA.html#a16c0ecb29fa9848bdf12fa014753907e",
+"classREMORA.html#a783db1b357863608197eccb6fe7d4c52",
+"classREMORA.html#ae0210ec9d6bce4d3b094af94226ee9df",
+"classncutils_1_1NCFile.html#a6cd26d681dd5e9509b91c58cf6ed4464",
+"namespaceBCVars.html#a8dcbbf2e4270729cc954c73a9d050483",
+"structNDArray.html#a0d3be2b45f3fb008d12ec17dfd6abf09",
+"structREMORABiology_1_1FennelParameters.html#ac20dced0a8bcc404e2dd116fd7dd99db",
+"structSolverChoice.html#adf794a5c46091855482e4ea44e2db0f8"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

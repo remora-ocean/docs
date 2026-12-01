@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['c1_0',['C1',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada1a2ddc2db4693cfd16d534cde5572cc1',1,'REMORA_DataStruct.H']]],
-  ['c3_1',['C3',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada3abe124ecc82bf2c2e22e6058f38c50c',1,'REMORA_DataStruct.H']]],
-  ['c5_2',['C5',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eadafea813d4ddba3c46cf8b8e664b92cdaa',1,'REMORA_DataStruct.H']]],
-  ['c7_3',['C7',['../REMORA__DataStruct_8H.html#a9681a821258db223d808869534720eada517d42f048d2dd422533522c796aaf37',1,'REMORA_DataStruct.H']]],
+  ['c1_0',['C1',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada1a2ddc2db4693cfd16d534cde5572cc1',1,'REMORA_Shortwave.H']]],
+  ['c3_1',['C3',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada3abe124ecc82bf2c2e22e6058f38c50c',1,'REMORA_Shortwave.H']]],
+  ['c5_2',['C5',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eadafea813d4ddba3c46cf8b8e664b92cdaa',1,'REMORA_Shortwave.H']]],
+  ['c7_3',['C7',['../REMORA__Shortwave_8H.html#a9681a821258db223d808869534720eada517d42f048d2dd422533522c796aaf37',1,'REMORA_Shortwave.H']]],
   ['canuto_5fa_4',['Canuto_A',['../REMORA__DataStruct_8H.html#ad18d1e0933941f14a7dec3d68b783288a8752ba8da7216b0a7672aa17547764ae',1,'REMORA_DataStruct.H']]],
   ['canuto_5fb_5',['Canuto_B',['../REMORA__DataStruct_8H.html#ad18d1e0933941f14a7dec3d68b783288a27c48847521be5c2f9d5b80d174d8492',1,'REMORA_DataStruct.H']]],
   ['cellbilinear_6',['CellBilinear',['../namespaceInterpType.html#a23e906ed99e63bd6fdfd849fe1db6aa9a39d869532e57e69c15b845ee6e38a9de',1,'InterpType']]],

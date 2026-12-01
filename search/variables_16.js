@@ -11,10 +11,12 @@ var searchData=
   ['windamp_8',['windamp',['../REMORA__InitAnalyticSMFlux__DoubleGyre_8H.html#ad098e045a6e76817ad6cfda4f29e1d3a',1,'windamp:&#160;REMORA_InitAnalyticSMFlux_DoubleGyre.H'],['../REMORA__InitAnalyticSMFlux__DoublyPeriodic_8H.html#a454034ba6a7f00d0cdff201b065b9f89',1,'windamp:&#160;REMORA_InitAnalyticSMFlux_DoublyPeriodic.H'],['../REMORA__InitAnalyticSMFlux__ParticleAdvectionFlat_8H.html#a454034ba6a7f00d0cdff201b065b9f89',1,'windamp:&#160;REMORA_InitAnalyticSMFlux_ParticleAdvectionFlat.H'],['../REMORA__InitAnalyticSMFlux__Upwelling_8H.html#a454034ba6a7f00d0cdff201b065b9f89',1,'windamp:&#160;REMORA_InitAnalyticSMFlux_Upwelling.H'],['../REMORA__InitAnalyticSMFlux__UpwellingML_8H.html#a454034ba6a7f00d0cdff201b065b9f89',1,'windamp:&#160;REMORA_InitAnalyticSMFlux_UpwellingML.H']]],
   ['windamp_5fu_9',['windamp_u',['../REMORA__InitAnalyticSMFlux__ChannelTest_8H.html#a4d913aefc5cd3273cf810d3e54619036',1,'REMORA_InitAnalyticSMFlux_ChannelTest.H']]],
   ['wldet_10',['wLDet',['../structREMORABiology_1_1ECBParameters.html#a0cc1b0801495999ca71dbbf6c8d7e9e6',1,'REMORABiology::ECBParameters::wLDet'],['../structREMORABiology_1_1FennelParameters.html#a4234897db89073b035b6fdd632e81fa7',1,'REMORABiology::FennelParameters::wLDet']]],
-  ['wphy_11',['wPhy',['../structREMORABiology_1_1ECBParameters.html#a1d11d4a45abf0f50df9a97c53cfc0d00',1,'REMORABiology::ECBParameters::wPhy'],['../structREMORABiology_1_1FennelParameters.html#a5fe62379b1181c1e45a9ce9ed4e37363',1,'REMORABiology::FennelParameters::wPhy']]],
-  ['write_5fhistory_5ffile_12',['write_history_file',['../classREMORA.html#a1eef83c89b5b470bac43eaff53860fe0',1,'REMORA']]],
-  ['wsdet_13',['wSDet',['../structREMORABiology_1_1ECBParameters.html#a96eddba198eccdc7aaa5dd44b9174c04',1,'REMORABiology::ECBParameters::wSDet'],['../structREMORABiology_1_1FennelParameters.html#ab9f4370f4a72a6e563a86216da60ffbb',1,'REMORABiology::FennelParameters::wSDet']]],
-  ['wvel_5fcurrent_14',['wvel_current',['../classREMORA.html#a4859862c6db53144d0641bc0d56c6e74',1,'REMORA']]],
-  ['wvel_5fevery_5fsubstep_15',['wvel_every_substep',['../classREMORA.html#a3801f85182fb1893e8d7cbe6048cf996',1,'REMORA']]],
-  ['wvel_5fold_5fcurrent_16',['wvel_old_current',['../classREMORA.html#ae93f8e25df2113523e45b69a522b70f3',1,'REMORA']]]
+  ['wm_11',['wm',['../structKPPVelocityScales.html#a3c27211248a853a76c69481bb71e96db',1,'KPPVelocityScales']]],
+  ['wphy_12',['wPhy',['../structREMORABiology_1_1ECBParameters.html#a1d11d4a45abf0f50df9a97c53cfc0d00',1,'REMORABiology::ECBParameters::wPhy'],['../structREMORABiology_1_1FennelParameters.html#a5fe62379b1181c1e45a9ce9ed4e37363',1,'REMORABiology::FennelParameters::wPhy']]],
+  ['write_5fhistory_5ffile_13',['write_history_file',['../classREMORA.html#a1eef83c89b5b470bac43eaff53860fe0',1,'REMORA']]],
+  ['ws_14',['ws',['../structKPPVelocityScales.html#a168b080ad0a5a5086352b479f563d537',1,'KPPVelocityScales']]],
+  ['wsdet_15',['wSDet',['../structREMORABiology_1_1ECBParameters.html#a96eddba198eccdc7aaa5dd44b9174c04',1,'REMORABiology::ECBParameters::wSDet'],['../structREMORABiology_1_1FennelParameters.html#ab9f4370f4a72a6e563a86216da60ffbb',1,'REMORABiology::FennelParameters::wSDet']]],
+  ['wvel_5fcurrent_16',['wvel_current',['../classREMORA.html#a4859862c6db53144d0641bc0d56c6e74',1,'REMORA']]],
+  ['wvel_5fevery_5fsubstep_17',['wvel_every_substep',['../classREMORA.html#a3801f85182fb1893e8d7cbe6048cf996',1,'REMORA']]],
+  ['wvel_5fold_5fcurrent_18',['wvel_old_current',['../classREMORA.html#ae93f8e25df2113523e45b69a522b70f3',1,'REMORA']]]
 ];

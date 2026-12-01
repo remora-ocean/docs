@@ -26,6 +26,8 @@ var hierarchy =
     [ "amrex::Interpolater", null, [
       [ "StaggeredBilinear", "classStaggeredBilinear.html", null ]
     ] ],
+    [ "JerlovCoefficients", "structJerlovCoefficients.html", null ],
+    [ "KPPVelocityScales", "structKPPVelocityScales.html", null ],
     [ "LatLonRegrid", "classLatLonRegrid.html", null ],
     [ "LatLonRegridOptions", "structLatLonRegridOptions.html", null ],
     [ "LevelIndex", "structLevelIndex.html", null ],
