@@ -1,5 +1,7 @@
 var NAVTREEINDEX9 =
 {
+"namespaceBCVars.html#a522f8ff10745e0030bc4b65246bc7e6d":[1,0,3,11],
+"namespaceBCVars.html#a783242d2f8ade7bba97dcf8a64b56c1b":[1,0,3,15],
 "namespaceBCVars.html#a7fae82d9515fc9ee5461831e233e6a81":[1,0,3,9],
 "namespaceBCVars.html#a8dcbbf2e4270729cc954c73a9d050483":[1,0,3,7],
 "namespaceBCVars.html#a8e86c2c491901bd3883145763ad6cada":[1,0,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX9 =
 "structNCReadSession_1_1Entry.html#a6c06974ae1c72e28ebd903022109ecf3":[2,0,17,0,0],
 "structNCReadSession_1_1Entry.html#ab26a06a6e31c731341c6cbe1174f9ae6":[2,0,17,0,1],
 "structNCReadSession_1_1Entry.html#ac5d43dc94b0b52e586a996e0642136a5":[2,0,17,0,2],
-"structNCReadSession_1_1State.html":[2,0,17,1],
-"structNCReadSession_1_1State.html#a19073e66d69bac362f6c7e270f31a189":[2,0,17,1,1],
-"structNCReadSession_1_1State.html#aabb5286bef45c770316b9cfde4370f8a":[2,0,17,1,0]
+"structNCReadSession_1_1State.html":[2,0,17,1]
 };

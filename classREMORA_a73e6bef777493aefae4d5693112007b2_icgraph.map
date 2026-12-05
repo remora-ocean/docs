@@ -1,0 +1,17 @@
+<map id="REMORA::print_load_balance" name="REMORA::print_load_balance">
+<area shape="rect" id="Node000001" title="Print the balance of level lev&#39;s new layout, if MakeDistributionMap made dm." alt="" coords="1001,75,1152,119"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="735,5,953,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="983,70,921,53,922,48,989,70"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="735,75,953,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="983,97,953,100,953,94,988,97"/>
+<area shape="rect" id="Node000008" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="757,143,931,171"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="989,122,954,134,909,145,908,140,952,129,983,123"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="471,83,687,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="717,97,687,100,687,94,722,97"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="294,83,423,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="453,97,424,100,423,94,458,97"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="108,83,246,111"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="276,97,247,100,246,94,281,97"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,83,60,111"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="90,99,61,100,59,94,94,95"/>
+</map>

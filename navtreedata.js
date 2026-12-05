@@ -72,13 +72,13 @@ var NAVTREEINDEX =
 "REMORA__PC_8H.html#aae66844028ea79c7e9cb113e2c20696c",
 "classMaskPoints.html#ad19610b215382a01e2988f90f2ebae46",
 "classREMORA.html#a16c0ecb29fa9848bdf12fa014753907e",
-"classREMORA.html#a783db1b357863608197eccb6fe7d4c52",
-"classREMORA.html#adf95d782ac2e4465b520adf36bbbbee4",
-"classncutils_1_1NCFile.html#a6cd26d681dd5e9509b91c58cf6ed4464",
-"namespaceBCVars.html#a7fae82d9515fc9ee5461831e233e6a81",
-"structNDArray.html",
-"structREMORABiology_1_1FennelParameters.html#abf5052d8a21dd70b55acb7968236c58a",
-"structSolverChoice.html#aded9b0671b2b6d80993d029e977c730a"
+"classREMORA.html#a7723e6a25f311c63a5c9379e6db7843d",
+"classREMORA.html#addf7142c4f2b2c18468e6c17d587f9c4",
+"classncutils_1_1NCFile.html#a69b90d38b2ac2adf1610a0e8443743fb",
+"namespaceBCVars.html#a522f8ff10745e0030bc4b65246bc7e6d",
+"structNCReadSession_1_1State.html#a19073e66d69bac362f6c7e270f31a189",
+"structREMORABiology_1_1FennelParameters.html#ab9f4370f4a72a6e563a86216da60ffbb",
+"structSolverChoice.html#ad9e492a86d9c69d92530dfbcd15626f3"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
