@@ -73,12 +73,12 @@ var NAVTREEINDEX =
 "classMaskPoints.html#ad19610b215382a01e2988f90f2ebae46",
 "classREMORA.html#a16c0ecb29fa9848bdf12fa014753907e",
 "classREMORA.html#a783db1b357863608197eccb6fe7d4c52",
-"classREMORA.html#ae0210ec9d6bce4d3b094af94226ee9df",
+"classREMORA.html#adf95d782ac2e4465b520adf36bbbbee4",
 "classncutils_1_1NCFile.html#a6cd26d681dd5e9509b91c58cf6ed4464",
-"namespaceBCVars.html#a8dcbbf2e4270729cc954c73a9d050483",
-"structNDArray.html#a0d3be2b45f3fb008d12ec17dfd6abf09",
-"structREMORABiology_1_1FennelParameters.html#ac20dced0a8bcc404e2dd116fd7dd99db",
-"structSolverChoice.html#adf794a5c46091855482e4ea44e2db0f8"
+"namespaceBCVars.html#a7fae82d9515fc9ee5461831e233e6a81",
+"structNDArray.html",
+"structREMORABiology_1_1FennelParameters.html#abf5052d8a21dd70b55acb7968236c58a",
+"structSolverChoice.html#aded9b0671b2b6d80993d029e977c730a"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

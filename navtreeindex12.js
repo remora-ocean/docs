@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"structSolverChoice.html#aded9b0671b2b6d80993d029e977c730a":[2,0,37,53],
 "structSolverChoice.html#adf794a5c46091855482e4ea44e2db0f8":[2,0,37,103],
 "structSolverChoice.html#ae492274577f959e481e90e5f4a462cc8":[2,0,37,68],
 "structSolverChoice.html#ae568262315a345c704367ffc4f2da584":[2,0,37,31],
