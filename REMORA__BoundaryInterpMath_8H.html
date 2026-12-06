@@ -111,9 +111,11 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="REMORA__BoundaryInterpMath_8H__dep__incl.png" border="0" usemap="#a_2home_2runner_2work_2REMORA_2REMORA_2Source_2IO_2REMORA__BoundaryInterpMath_8Hdep" loading="lazy" alt=""/></div>
 <map name="a_2home_2runner_2work_2REMORA_2REMORA_2Source_2IO_2REMORA__BoundaryInterpMath_8Hdep" id="a_2home_2runner_2work_2REMORA_2REMORA_2Source_2IO_2REMORA__BoundaryInterpMath_8Hdep">
-<area shape="rect" title=" " alt="" coords="5,5,215,67"/>
-<area shape="rect" href="REMORA__NCTimeSeriesBoundary_8cpp.html" title=" " alt="" coords="5,115,215,177"/>
-<area shape="poly" title=" " alt="" coords="112,80,113,115,107,114,108,85"/>
+<area shape="rect" title=" " alt="" coords="185,5,394,67"/>
+<area shape="rect" href="REMORA__BoundaryConditions__netcdf_8cpp.html" title=" " alt="" coords="5,115,300,177"/>
+<area shape="poly" title=" " alt="" coords="242,76,192,117,189,112,237,78"/>
+<area shape="rect" href="REMORA__NCTimeSeriesBoundary_8cpp.html" title=" " alt="" coords="324,115,533,177"/>
+<area shape="poly" title=" " alt="" coords="342,74,392,115,387,114,340,79"/>
 </map>
 </div>
 </div>
@@ -127,9 +129,10 @@ Namespaces</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a159f0cc21b399eaf523410f2cfb09550" id="r_a159f0cc21b399eaf523410f2cfb09550"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">boundary_interp::cell_centered_weight</a> (int f, int r, int &amp;c, amrex::Real &amp;w)</td></tr>
 <tr class="memitem:a09dec84ce0e3dffd18fcf00d7590aaf8" id="r_a09dec84ce0e3dffd18fcf00d7590aaf8"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">boundary_interp::nodal_weight</a> (int f, int r, int &amp;c, amrex::Real &amp;w)</td></tr>
+<tr class="memitem:a98d1db6a24ebc05bb9dae1652650bcd7" id="r_a98d1db6a24ebc05bb9dae1652650bcd7"><td class="memItemLeft" align="right" valign="top">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceboundary__interp.html#a98d1db6a24ebc05bb9dae1652650bcd7">boundary_interp::clamped_ghost_interior_weight</a> (int r)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Index arithmetic for interpolating boundary data along a boundary strip onto a refined level (<a class="el" href="classNCTimeSeriesBoundary.html#a8ceebc489a3e3a1edd334ee54b9b1535" title="spatially interpolate the level-0 strip of side ori (read in) to this level&#39;s">NCTimeSeriesBoundary::interp_fab</a>), for data that is cell-centered or nodal along the strip. Nothing here depends on REMORA_USE_NETCDF, so Tests/Unit can check it directly. </p>
+<div class="textblock"><p>Arithmetic for placing boundary data on a refined level: interpolation along a boundary strip (<a class="el" href="classNCTimeSeriesBoundary.html#a8ceebc489a3e3a1edd334ee54b9b1535" title="spatially interpolate the level-0 strip of side ori (read in) to this level&#39;s">NCTimeSeriesBoundary::interp_fab</a>), for data that is cell-centered or nodal along the strip, and the placement of clamped values across the boundary (<a class="el" href="classREMORA.html#a425c2c168db69fb8ba98c6221bc1ddc2" title="Fill boundary data from netcdf file.">REMORA::fill_from_bdyfiles</a>). Nothing here depends on REMORA_USE_NETCDF, so Tests/Unit can check it directly. </p>
 
 <p class="definition">Definition in file <a class="el" href="REMORA__BoundaryInterpMath_8H_source.html">REMORA_BoundaryInterpMath.H</a>.</p>
 </div></div><!-- contents -->

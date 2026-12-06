@@ -41,6 +41,7 @@ var namespaces_dup =
     [ "biology_mod", "namespacebiology__mod.html", null ],
     [ "boundary_interp", "namespaceboundary__interp.html", [
       [ "cell_centered_weight", "namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550", null ],
+      [ "clamped_ghost_interior_weight", "namespaceboundary__interp.html#a98d1db6a24ebc05bb9dae1652650bcd7", null ],
       [ "nodal_weight", "namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8", null ]
     ] ],
     [ "BulkFlux", "namespaceBulkFlux.html", null ],

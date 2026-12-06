@@ -98,70 +98,91 @@ $(function(){initNavTree('REMORA__BoundaryInterpMath_8H_source.html','',''); });
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment">/**</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * \file REMORA_BoundaryInterpMath.H</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> *</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * Index arithmetic for interpolating boundary data along a boundary strip onto a refined level</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * (NCTimeSeriesBoundary::interp_fab), for data that is cell-centered or nodal along the strip.</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * Nothing here depends on REMORA_USE_NETCDF, so Tests/Unit can check it directly.</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;AMReX_GpuQualifiers.H&gt;</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;AMReX_REAL.H&gt;</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
-<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html">   15</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceboundary__interp.html">boundary_interp</a> {</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"></span> </div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">/**</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> * For fine cell f along a cell-centered strip refined by r, find the coarse cell c below it</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * and the weight w of coarse cell c+1, so that the fine value is</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * crse[c] + w*(crse[c+1] - crse[c]). Fine cell f is centered at (f+0.5)/r coarse cell widths</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * and coarse cell c at c+0.5. When w is zero, crse[c+1] need not exist.</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> *</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * @param[in   ] f  fine cell index</span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * @param[in   ] r  refinement ratio along the strip</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * @param[  out] c  lower coarse cell index</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * @param[  out] w  weight of coarse cell c+1, in [0, 1)</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">   30</a></span><a class="code hl_function" href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">cell_centered_weight</a> (<span class="keywordtype">int</span> f, <span class="keywordtype">int</span> r, <span class="keywordtype">int</span>&amp; c, amrex::Real&amp; w)</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="comment">// 2r times the fine center&#39;s position, measured in coarse cells from the center of</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="comment">// coarse cell 0. Integer arithmetic gives the coarse index exactly, and the weight with a</span></div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="comment">// single rounding.</span></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> num = 2*f + 1 - r;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> den = 2*r;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    c = (num &gt;= 0) ? num / den : -((-num + den - 1) / den);</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    w = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(num - c*den) / <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(den);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * Arithmetic for placing boundary data on a refined level: interpolation along a boundary strip</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * (NCTimeSeriesBoundary::interp_fab), for data that is cell-centered or nodal along the strip,</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * and the placement of clamped values across the boundary (REMORA::fill_from_bdyfiles).</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * Nothing here depends on REMORA_USE_NETCDF, so Tests/Unit can check it directly.</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;AMReX_GpuQualifiers.H&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;AMReX_REAL.H&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html">   16</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceboundary__interp.html">boundary_interp</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"></span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * For fine cell f along a cell-centered strip refined by r, find the coarse cell c below it</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * and the weight w of coarse cell c+1, so that the fine value is</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * crse[c] + w*(crse[c+1] - crse[c]). Fine cell f is centered at (f+0.5)/r coarse cell widths</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> * and coarse cell c at c+0.5. When w is zero, crse[c+1] need not exist.</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * @param[in   ] f  fine cell index</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * @param[in   ] r  refinement ratio along the strip</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * @param[  out] c  lower coarse cell index</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * @param[  out] w  weight of coarse cell c+1, in [0, 1)</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">   31</a></span><a class="code hl_function" href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">cell_centered_weight</a> (<span class="keywordtype">int</span> f, <span class="keywordtype">int</span> r, <span class="keywordtype">int</span>&amp; c, amrex::Real&amp; w)</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="comment">// 2r times the fine center&#39;s position, measured in coarse cells from the center of</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="comment">// coarse cell 0. Integer arithmetic gives the coarse index exactly, and the weight with a</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="comment">// single rounding.</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> num = 2*f + 1 - r;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> den = 2*r;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    c = (num &gt;= 0) ? num / den : -((-num + den - 1) / den);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    w = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(num - c*den) / <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(den);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
 </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment"></span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment">/**</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> * For fine node f along a nodal strip refined by r, find the coarse node c at or below it and</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * the weight w of coarse node c+1, as for cell_centered_weight. Fine node f lies at f/r coarse</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * cell widths and coarse node c at c, so w is zero where the nodes coincide.</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> *</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * @param[in   ] f  fine node index</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> * @param[in   ] r  refinement ratio along the strip</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * @param[  out] c  lower coarse node index</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> * @param[  out] w  weight of coarse node c+1, in [0, 1)</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">   53</a></span><a class="code hl_function" href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">nodal_weight</a> (<span class="keywordtype">int</span> f, <span class="keywordtype">int</span> r, <span class="keywordtype">int</span>&amp; c, amrex::Real&amp; w)</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>{</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    c = (f &gt;= 0) ? f / r : -((-f + r - 1) / r);</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    w = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(f - c*r) * (amrex::Real(1.0) / <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(r));</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"></span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * For fine node f along a nodal strip refined by r, find the coarse node c at or below it and</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * the weight w of coarse node c+1, as for cell_centered_weight. Fine node f lies at f/r coarse</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> * cell widths and coarse node c at c, so w is zero where the nodes coincide.</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> * @param[in   ] f  fine node index</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * @param[in   ] r  refinement ratio along the strip</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> * @param[  out] c  lower coarse node index</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> * @param[  out] w  weight of coarse node c+1, in [0, 1)</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">   54</a></span><a class="code hl_function" href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">nodal_weight</a> (<span class="keywordtype">int</span> f, <span class="keywordtype">int</span> r, <span class="keywordtype">int</span>&amp; c, amrex::Real&amp; w)</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    c = (f &gt;= 0) ? f / r : -((-f + r - 1) / r);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    w = <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(f - c*r) * (amrex::Real(1.0) / <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(r));</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
 </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>} <span class="comment">// namespace boundary_interp</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment"></span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment"> * Weight of the first interior cell when a clamped boundary value, which lies at the center of</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment"> * the level-0 ghost cell, is placed at the center of a ghost cell refined by r across the</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="comment"> * boundary. Measured from the boundary face in level-0 cell widths, the boundary value lies at</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment"> * -1/2, the fine ghost-cell center at -1/(2r) and the first fine interior center at +1/(2r).</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment"> * Linear interpolation between the boundary value and the interior gives the ghost value</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="comment"> * (1-w)*boundary + w*interior; w is zero for r = 1.</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment"> * @param[in   ] r  refinement ratio across the boundary, relative to level 0</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>amrex::Real</div>
+<div class="foldopen" id="foldopen00072" data-start="{" data-end="}">
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="namespaceboundary__interp.html#a98d1db6a24ebc05bb9dae1652650bcd7">   72</a></span><a class="code hl_function" href="namespaceboundary__interp.html#a98d1db6a24ebc05bb9dae1652650bcd7">clamped_ghost_interior_weight</a> (<span class="keywordtype">int</span> r)</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>{</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(r - 1) / <span class="keyword">static_cast&lt;</span>amrex::Real<span class="keyword">&gt;</span>(r + 1);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
 </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="anamespaceboundary__interp_html"><div class="ttname"><a href="namespaceboundary__interp.html">boundary_interp</a></div><div class="ttdef"><b>Definition</b> <a href="#l00015">REMORA_BoundaryInterpMath.H:15</a></div></div>
-<div class="ttc" id="anamespaceboundary__interp_html_a09dec84ce0e3dffd18fcf00d7590aaf8"><div class="ttname"><a href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">boundary_interp::nodal_weight</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void nodal_weight(int f, int r, int &amp;c, amrex::Real &amp;w)</div><div class="ttdef"><b>Definition</b> <a href="#l00053">REMORA_BoundaryInterpMath.H:53</a></div></div>
-<div class="ttc" id="anamespaceboundary__interp_html_a159f0cc21b399eaf523410f2cfb09550"><div class="ttname"><a href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">boundary_interp::cell_centered_weight</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void cell_centered_weight(int f, int r, int &amp;c, amrex::Real &amp;w)</div><div class="ttdef"><b>Definition</b> <a href="#l00030">REMORA_BoundaryInterpMath.H:30</a></div></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>} <span class="comment">// namespace boundary_interp</span></div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="anamespaceboundary__interp_html"><div class="ttname"><a href="namespaceboundary__interp.html">boundary_interp</a></div><div class="ttdef"><b>Definition</b> <a href="#l00016">REMORA_BoundaryInterpMath.H:16</a></div></div>
+<div class="ttc" id="anamespaceboundary__interp_html_a09dec84ce0e3dffd18fcf00d7590aaf8"><div class="ttname"><a href="namespaceboundary__interp.html#a09dec84ce0e3dffd18fcf00d7590aaf8">boundary_interp::nodal_weight</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void nodal_weight(int f, int r, int &amp;c, amrex::Real &amp;w)</div><div class="ttdef"><b>Definition</b> <a href="#l00054">REMORA_BoundaryInterpMath.H:54</a></div></div>
+<div class="ttc" id="anamespaceboundary__interp_html_a159f0cc21b399eaf523410f2cfb09550"><div class="ttname"><a href="namespaceboundary__interp.html#a159f0cc21b399eaf523410f2cfb09550">boundary_interp::cell_centered_weight</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE void cell_centered_weight(int f, int r, int &amp;c, amrex::Real &amp;w)</div><div class="ttdef"><b>Definition</b> <a href="#l00031">REMORA_BoundaryInterpMath.H:31</a></div></div>
+<div class="ttc" id="anamespaceboundary__interp_html_a98d1db6a24ebc05bb9dae1652650bcd7"><div class="ttname"><a href="namespaceboundary__interp.html#a98d1db6a24ebc05bb9dae1652650bcd7">boundary_interp::clamped_ghost_interior_weight</a></div><div class="ttdeci">AMREX_GPU_HOST_DEVICE AMREX_FORCE_INLINE amrex::Real clamped_ghost_interior_weight(int r)</div><div class="ttdef"><b>Definition</b> <a href="#l00072">REMORA_BoundaryInterpMath.H:72</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

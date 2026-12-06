@@ -76,9 +76,9 @@ var NAVTREEINDEX =
 "classREMORA.html#addf7142c4f2b2c18468e6c17d587f9c4",
 "classncutils_1_1NCFile.html#a69b90d38b2ac2adf1610a0e8443743fb",
 "namespaceBCVars.html#a522f8ff10745e0030bc4b65246bc7e6d",
-"structNCReadSession_1_1State.html#a19073e66d69bac362f6c7e270f31a189",
+"structNCReadSession_1_1State.html",
 "structREMORABiology_1_1FennelParameters.html#ab9f4370f4a72a6e563a86216da60ffbb",
-"structSolverChoice.html#ad9e492a86d9c69d92530dfbcd15626f3"
+"structSolverChoice.html#ad9d9df9ab0d6419488c9a06b29fcc174"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

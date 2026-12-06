@@ -1,5 +1,7 @@
 <map id="/home/runner/work/REMORA/REMORA/Source/IO/REMORA_BoundaryInterpMath.H" name="/home/runner/work/REMORA/REMORA/Source/IO/REMORA_BoundaryInterpMath.H">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,215,67"/>
-<area shape="rect" id="Node000002" href="$REMORA__NCTimeSeriesBoundary_8cpp.html" title=" " alt="" coords="5,115,215,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,80,113,115,107,114,108,85"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="185,5,394,67"/>
+<area shape="rect" id="Node000002" href="$REMORA__BoundaryConditions__netcdf_8cpp.html" title=" " alt="" coords="5,115,300,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="242,76,192,117,189,112,237,78"/>
+<area shape="rect" id="Node000003" href="$REMORA__NCTimeSeriesBoundary_8cpp.html" title=" " alt="" coords="324,115,533,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="342,74,392,115,387,114,340,79"/>
 </map>
