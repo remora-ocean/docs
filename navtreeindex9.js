@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,0,8,0],
 "main_8cpp.html#aabaa127a3a319c1b86090d6c88568965":[3,0,0,8,3],
 "main_8cpp_source.html":[3,0,0,8],
 "namespaceAtmosFluxes.html":[1,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "structHorizontalStencil.html#a0fbb90d429b780ec8a407403f5f32e10":[2,0,9,3],
 "structHorizontalStencil.html#a47e5d32d047148deff2f84aeaed7c223":[2,0,9,2],
 "structHorizontalStencil.html#ae10d376f5acacd8ff613fec2b724fca9":[2,0,9,0],
-"structHorizontalStencil.html#aef75c8c915243fe081db98e71bb50b90":[2,0,9,1],
-"structJerlovCoefficients.html":[2,0,10]
+"structHorizontalStencil.html#aef75c8c915243fe081db98e71bb50b90":[2,0,9,1]
 };

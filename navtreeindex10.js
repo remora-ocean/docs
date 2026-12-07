@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"structJerlovCoefficients.html":[2,0,10],
 "structJerlovCoefficients.html#a558291b838db4da71f774706aa4de6ea":[2,0,10,1],
 "structJerlovCoefficients.html#a756e4e4a2eccab1f585333765b775f20":[2,0,10,0],
 "structJerlovCoefficients.html#a95077a74b0885e2fa7a14f757cf01f3a":[2,0,10,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX10 =
 "structREMORABiology_1_1FennelParameters.html#a64c41745e536ef8bc02efc4976721d2e":[1,0,33,10,44],
 "structREMORABiology_1_1FennelParameters.html#a64c41745e536ef8bc02efc4976721d2e":[2,0,6,9,44],
 "structREMORABiology_1_1FennelParameters.html#a669905a8f2c2bd2b387b7dda628db313":[1,0,33,10,33],
-"structREMORABiology_1_1FennelParameters.html#a669905a8f2c2bd2b387b7dda628db313":[2,0,6,9,33],
-"structREMORABiology_1_1FennelParameters.html#a6b57119caa4662e615e35fe4756ed3e9":[1,0,33,10,25]
+"structREMORABiology_1_1FennelParameters.html#a669905a8f2c2bd2b387b7dda628db313":[2,0,6,9,33]
 };

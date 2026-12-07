@@ -72,13 +72,13 @@ var NAVTREEINDEX =
 "REMORA__PC_8H.html#a60e97f730a0473a2abcbde04d1920fd1",
 "classMaskPoints.html#a5c156148ed4ddac4fd1fc29d28f336a1",
 "classREMORA.html#a15b7ca3e79155dde5c648ac78d64e6c7",
-"classREMORA.html#a7595b63fdb3f613a189cd20936290d2b",
-"classREMORA.html#adae44083d68fc160078289ba6cd51fdc",
-"classncutils_1_1NCFile.html#a32f59732fe788fd03b5fe9969eebd3fd",
-"main_8cpp.html#aabaa127a3a319c1b86090d6c88568965",
-"structJerlovCoefficients.html#a558291b838db4da71f774706aa4de6ea",
+"classREMORA.html#a7518865e876ed9ed39b11dcf219281e7",
+"classREMORA.html#ada1c39552865ff6ee17e3356b6865171",
+"classncutils_1_1NCFile.html#a2c14c8dc8c0be8e9f7455f0e40fb0b8e",
+"main_8cpp.html#a183e783116d02836167ccbed3b28c1d3",
+"structJerlovCoefficients.html",
 "structREMORABiology_1_1FennelParameters.html#a6b57119caa4662e615e35fe4756ed3e9",
-"structSolverChoice.html#a9e86533aa6df5bf6408d91f0dfd23606"
+"structSolverChoice.html#a9bac76aba9ac72cb682a20428d0eece8"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

@@ -97,6 +97,7 @@ var classREMORA =
     [ "extrapolate_metric_to_physical_boundaries", "classREMORA.html#a2db07c02489b68d7a25c23a126ca8bb0", null ],
     [ "fill_2d_from_parent", "classREMORA.html#a53ee68982e80483f7af86317b60db74c", null ],
     [ "fill_3d_masks", "classREMORA.html#a76e34895632b3a7d83882ddf38c92a23", null ],
+    [ "fill_driver_fields_on_finer_levels", "classREMORA.html#a74733cd18ca9d0cc1a5cb636f5700926", null ],
     [ "fill_finer_levels_from_driver", "classREMORA.html#a7db1ac08b16b3bfd97ce20b474d5cdaf", null ],
     [ "fill_from_bdyfiles", "classREMORA.html#a425c2c168db69fb8ba98c6221bc1ddc2", null ],
     [ "fill_rho_mask_from_netcdf", "classREMORA.html#abb7789656b412cf7e757f5c37063ba11", null ],
