@@ -9,6 +9,7 @@ var searchData=
   ['maskpoints_6',['MaskPoints',['../classMaskPoints.html#a2396b2c63d8a2dbe8e41780fb22d90ec',1,'MaskPoints']]],
   ['massdensity_7',['massDensity',['../classREMORAPC.html#a3d05b3716b42dc91eaa4b63b8f44b61b',1,'REMORAPC']]],
   ['matches_8',['matches',['../classMaskPoints.html#a5c156148ed4ddac4fd1fc29d28f336a1',1,'MaskPoints']]],
-  ['meshplotvarnames_9',['meshPlotVarNames',['../classREMORAPC.html#a6ef7e1db8117abf74a6d4a1afd1ed70d',1,'REMORAPC']]],
-  ['model_5ftime_10',['model_time',['../classREMORA.html#ae961006ec86eda2d7dd6496c3bbd4486',1,'REMORA']]]
+  ['max_5fgravity_5fwave_5frate_9',['max_gravity_wave_rate',['../classREMORA.html#a95a9c76ca00341bf7fc795a0518347d7',1,'REMORA']]],
+  ['meshplotvarnames_10',['meshPlotVarNames',['../classREMORAPC.html#a6ef7e1db8117abf74a6d4a1afd1ed70d',1,'REMORAPC']]],
+  ['model_5ftime_11',['model_time',['../classREMORA.html#ae961006ec86eda2d7dd6496c3bbd4486',1,'REMORA']]]
 ];

@@ -1,0 +1,5 @@
+<map id="REMORA::estTimeStep" name="REMORA::estTimeStep">
+<area shape="rect" id="Node000001" title="compute dt from CFL considerations" alt="" coords="5,14,174,42"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a95a9c76ca00341bf7fc795a0518347d7" title="Largest sqrt(g*|h|) * sqrt(pm^2 + pn^2) over the wet cells of a level." alt="" coords="222,5,390,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,25,209,27,203,28,174,30"/>
+</map>

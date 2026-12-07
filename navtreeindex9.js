@@ -1,5 +1,9 @@
 var NAVTREEINDEX9 =
 {
+"index.html#getting_started":[0,2],
+"main_8cpp.html":[3,0,0,8],
+"main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97":[3,0,0,8,1],
+"main_8cpp.html#a17da766c5225682a4b13c3cc1094490a":[3,0,0,8,2],
 "main_8cpp.html#a183e783116d02836167ccbed3b28c1d3":[3,0,0,8,0],
 "main_8cpp.html#aabaa127a3a319c1b86090d6c88568965":[3,0,0,8,3],
 "main_8cpp_source.html":[3,0,0,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX9 =
 "namespaceremora__time__units__detail.html#acd1c63ee52658e214ff9628afdb6f52f":[1,0,31,3],
 "namespaces.html":[1,0],
 "pages.html":[],
-"structHorizontalStencil.html":[2,0,9],
-"structHorizontalStencil.html#a0fbb90d429b780ec8a407403f5f32e10":[2,0,9,3],
-"structHorizontalStencil.html#a47e5d32d047148deff2f84aeaed7c223":[2,0,9,2],
-"structHorizontalStencil.html#ae10d376f5acacd8ff613fec2b724fca9":[2,0,9,0],
-"structHorizontalStencil.html#aef75c8c915243fe081db98e71bb50b90":[2,0,9,1]
+"structHorizontalStencil.html":[2,0,9]
 };
