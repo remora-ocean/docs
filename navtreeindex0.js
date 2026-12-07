@@ -168,6 +168,7 @@ var NAVTREEINDEX0 =
 "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856":[3,0,0,13,19],
 "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856a07351bfe713bfebc506f0660ff44b7bf":[3,0,0,13,19,1],
 "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856a0747ffd2ec4a506ee2b993a044b370c9":[3,0,0,13,19,0],
+"REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856af6190952570edce4211cbe9503cb2707":[3,0,0,13,19,2],
 "REMORA__DataStruct_8H.html#ae3ced2280da8e808314b6ece3f71034d":[3,0,0,13,12],
 "REMORA__DataStruct_8H.html#ae3ced2280da8e808314b6ece3f71034da0747ffd2ec4a506ee2b993a044b370c9":[3,0,0,13,12,0],
 "REMORA__DataStruct_8H.html#ae3ced2280da8e808314b6ece3f71034dac2e0f73e7b066a47b743d6ce8213e684":[3,0,0,13,12,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "REMORA__IndexDefines_8H.html#ae756e62f4a5c0cf3430741733214246c":[3,0,0,17,8],
 "REMORA__IndexDefines_8H_source.html":[3,0,0,17],
 "REMORA__InitAnalyticBathymetry__Advection_8H.html":[3,0,0,5,0],
-"REMORA__InitAnalyticBathymetry__Advection_8H.html#a080157b623900f009235b6841003d229":[3,0,0,5,0,2],
-"REMORA__InitAnalyticBathymetry__Advection_8H.html#a66adf2fe2df8c7e124123e3e0327213a":[3,0,0,5,0,0]
+"REMORA__InitAnalyticBathymetry__Advection_8H.html#a080157b623900f009235b6841003d229":[3,0,0,5,0,2]
 };

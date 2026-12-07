@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['kppvelocityscales_0',['KPPVelocityScales',['../structKPPVelocityScales.html',1,'']]]
+  ['kppdoublediffusion_0',['KPPDoubleDiffusion',['../structKPPDoubleDiffusion.html',1,'']]],
+  ['kppvelocityscales_1',['KPPVelocityScales',['../structKPPVelocityScales.html',1,'']]]
 ];

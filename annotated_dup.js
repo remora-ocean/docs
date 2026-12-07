@@ -43,6 +43,7 @@ var annotated_dup =
     [ "BoxLocalLoops", "classBoxLocalLoops.html", "classBoxLocalLoops" ],
     [ "HorizontalStencil", "structHorizontalStencil.html", "structHorizontalStencil" ],
     [ "JerlovCoefficients", "structJerlovCoefficients.html", "structJerlovCoefficients" ],
+    [ "KPPDoubleDiffusion", "structKPPDoubleDiffusion.html", "structKPPDoubleDiffusion" ],
     [ "KPPVelocityScales", "structKPPVelocityScales.html", "structKPPVelocityScales" ],
     [ "LatLonRegrid", "classLatLonRegrid.html", "classLatLonRegrid" ],
     [ "LatLonRegridOptions", "structLatLonRegridOptions.html", "structLatLonRegridOptions" ],

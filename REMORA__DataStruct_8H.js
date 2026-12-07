@@ -82,7 +82,8 @@ var REMORA__DataStruct_8H =
     ] ],
     [ "VertMixingType", "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856", [
       [ "analytic", "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856a0747ffd2ec4a506ee2b993a044b370c9", null ],
-      [ "GLS", "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856a07351bfe713bfebc506f0660ff44b7bf", null ]
+      [ "GLS", "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856a07351bfe713bfebc506f0660ff44b7bf", null ],
+      [ "kpp", "REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856af6190952570edce4211cbe9503cb2707", null ]
     ] ],
     [ "WindType", "REMORA__DataStruct_8H.html#ab8e8b71b471dbb9aeba77602dcf6240a", [
       [ "analytic", "REMORA__DataStruct_8H.html#ab8e8b71b471dbb9aeba77602dcf6240aa0747ffd2ec4a506ee2b993a044b370c9", null ],

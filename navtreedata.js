@@ -67,18 +67,18 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "REMORA_8H.html",
-"REMORA__InitAnalyticBathymetry__Advection_8H.html#a8a679062f388e820893598db05e40897",
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a6c0bc42d46657bc132aba83440019983",
-"REMORA__PC_8H.html#aae66844028ea79c7e9cb113e2c20696c",
-"classMaskPoints.html#ad19610b215382a01e2988f90f2ebae46",
-"classREMORA.html#a16c0ecb29fa9848bdf12fa014753907e",
-"classREMORA.html#a7723e6a25f311c63a5c9379e6db7843d",
-"classREMORA.html#addf7142c4f2b2c18468e6c17d587f9c4",
-"classncutils_1_1NCFile.html#a69b90d38b2ac2adf1610a0e8443743fb",
-"namespaceBCVars.html#a522f8ff10745e0030bc4b65246bc7e6d",
-"structNCReadSession_1_1State.html",
-"structREMORABiology_1_1FennelParameters.html#ab9f4370f4a72a6e563a86216da60ffbb",
-"structSolverChoice.html#ad9d9df9ab0d6419488c9a06b29fcc174"
+"REMORA__InitAnalyticBathymetry__Advection_8H.html#a66adf2fe2df8c7e124123e3e0327213a",
+"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a427f1cb3c773239041b790dee84c4182",
+"REMORA__PC_8H.html#a60e97f730a0473a2abcbde04d1920fd1",
+"classMaskPoints.html#a5c156148ed4ddac4fd1fc29d28f336a1",
+"classREMORA.html#a15b7ca3e79155dde5c648ac78d64e6c7",
+"classREMORA.html#a7595b63fdb3f613a189cd20936290d2b",
+"classREMORA.html#adae44083d68fc160078289ba6cd51fdc",
+"classncutils_1_1NCFile.html#a32f59732fe788fd03b5fe9969eebd3fd",
+"main_8cpp.html#aabaa127a3a319c1b86090d6c88568965",
+"structJerlovCoefficients.html#a558291b838db4da71f774706aa4de6ea",
+"structREMORABiology_1_1FennelParameters.html#a6b57119caa4662e615e35fe4756ed3e9",
+"structSolverChoice.html#a9e86533aa6df5bf6408d91f0dfd23606"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

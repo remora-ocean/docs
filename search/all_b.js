@@ -7,7 +7,16 @@ var searchData=
   ['k_5fpo4_4',['K_PO4',['../structREMORABiology_1_1ECBParameters.html#ad37fc7e87a791c8f4b436a49bf6f0d1d',1,'REMORABiology::ECBParameters::K_PO4'],['../structREMORABiology_1_1FennelParameters.html#a2914c611576d86c3ca50e436971db4a4',1,'REMORABiology::FennelParameters::K_PO4']]],
   ['khi_5',['khi',['../REMORA__InitAnalyticProb__Advection_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Advection.H'],['../REMORA__InitAnalyticProb__BoundaryLayer_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_BoundaryLayer.H'],['../REMORA__InitAnalyticProb__ChannelTest_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_ChannelTest.H'],['../REMORA__InitAnalyticProb__DogboneAnalytic_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DogboneAnalytic.H'],['../REMORA__InitAnalyticProb__DoubleGyre_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DoubleGyre.H'],['../REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DoublyPeriodic.H'],['../REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_ParticleAdvectionFlat.H'],['../REMORA__InitAnalyticProb__Seamount_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Seamount.H'],['../REMORA__InitAnalyticProb__Upwelling_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Upwelling.H'],['../REMORA__InitAnalyticProb__Upwelling__Coupling_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Upwelling_Coupling.H']]],
   ['knapsack_6',['knapsack',['../classREMORA.html#a27961c017051f59014248dac19d3b53eadba645ebd83eae56a0f1cf788d0ebbbb',1,'REMORA']]],
-  ['kpp_7',['kpp',['../namespacekpp.html',1,'']]],
-  ['kpp_5fvelocity_5fscales_8',['kpp_velocity_scales',['../REMORA__KPP_8H.html#a7c91573c9a2972f52a0c65f263da6df0',1,'REMORA_KPP.H']]],
-  ['kppvelocityscales_9',['KPPVelocityScales',['../structKPPVelocityScales.html',1,'']]]
+  ['kpp_7',['kpp',['../namespacekpp.html',1,'kpp'],['../REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856af6190952570edce4211cbe9503cb2707',1,'kpp:&#160;REMORA_DataStruct.H']]],
+  ['kpp_5fconvec_8',['kpp_convec',['../structSolverChoice.html#add7fe502115206d8affb987d1eb1853a',1,'SolverChoice']]],
+  ['kpp_5fddmix_9',['kpp_ddmix',['../structSolverChoice.html#ac2305257439c4e532450236ae8eb7f6e',1,'SolverChoice']]],
+  ['kpp_5fdouble_5fdiffusion_10',['kpp_double_diffusion',['../REMORA__KPP_8H.html#aaae6fc993e6583aac45dab35c97afcf3',1,'REMORA_KPP.H']]],
+  ['kpp_5fri_5fhoravg_11',['kpp_ri_horavg',['../structSolverChoice.html#ad443d6fa064aa39945fdf6ec2201bb53',1,'SolverChoice']]],
+  ['kpp_5fri_5fsplines_12',['kpp_ri_splines',['../structSolverChoice.html#a5e4fcb86217a8b1e906feadbc4e79ab8',1,'SolverChoice']]],
+  ['kpp_5fri_5fveravg_13',['kpp_ri_veravg',['../structSolverChoice.html#a70c7e071802c41b2eaf487ff274501c5',1,'SolverChoice']]],
+  ['kpp_5frimix_14',['kpp_rimix',['../structSolverChoice.html#aef6ebc29c4d623c813dcad8254de335e',1,'SolverChoice']]],
+  ['kpp_5fvelocity_5fscales_15',['kpp_velocity_scales',['../REMORA__KPP_8H.html#a7c91573c9a2972f52a0c65f263da6df0',1,'REMORA_KPP.H']]],
+  ['kpp_5fvmix_16',['kpp_vmix',['../classREMORA.html#a1c51a9a85cc4cd361868407537a35fc0',1,'REMORA']]],
+  ['kppdoublediffusion_17',['KPPDoubleDiffusion',['../structKPPDoubleDiffusion.html',1,'']]],
+  ['kppvelocityscales_18',['KPPVelocityScales',['../structKPPVelocityScales.html',1,'']]]
 ];
