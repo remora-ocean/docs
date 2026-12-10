@@ -1,0 +1,11 @@
+<map id="REMORA::gls_fields" name="REMORA::gls_fields">
+<area shape="rect" id="Node000001" title="Describe the fields carried through a GLS regrid." alt="" coords="5,32,153,60"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a20e2cb42fa40efb871fd6fdf956a7609" title=" " alt="" coords="204,5,332,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,33,192,30,186,31,154,38"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a0e864b31bb0f6f26dc4d8ad93ce13324" title=" " alt="" coords="201,57,336,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="153,53,188,60,183,60,153,58"/>
+<area shape="rect" id="Node000003" href="$namespaceBCVars.html#acb6a409721d6814ef5f897b37584f61e" title=" " alt="" coords="388,5,505,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="333,17,375,19,369,19,333,22"/>
+<area shape="rect" id="Node000005" href="$namespaceBCVars.html#a522f8ff10745e0030bc4b65246bc7e6d" title=" " alt="" coords="384,57,508,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="336,69,371,71,366,71,336,74"/>
+</map>

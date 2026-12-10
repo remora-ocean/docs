@@ -1,9 +1,14 @@
 var searchData=
 [
-  ['schmidtcoefficients_0',['SchmidtCoefficients',['../structREMORABiology_1_1SchmidtCoefficients.html',1,'REMORABiology']]],
-  ['solverchoice_1',['SolverChoice',['../structSolverChoice.html',1,'']]],
-  ['staggeredbilinear_2',['StaggeredBilinear',['../classStaggeredBilinear.html',1,'']]],
-  ['state_3',['State',['../structNCReadSession_1_1State.html',1,'NCReadSession']]],
-  ['stencil_4',['Stencil',['../structlatlon__regrid_1_1Stencil.html',1,'latlon_regrid']]],
-  ['surfacegasexchange_5',['SurfaceGasExchange',['../structREMORABiology_1_1SurfaceGasExchange.html',1,'REMORABiology']]]
+  ['remora_0',['REMORA',['../classREMORA.html',1,'']]],
+  ['remoraerrortag_1',['REMORAErrorTag',['../classREMORAErrorTag.html',1,'']]],
+  ['remorafillpatcher_2',['REMORAFillPatcher',['../classREMORAFillPatcher.html',1,'']]],
+  ['remoraparticlesassignor_3',['REMORAParticlesAssignor',['../structREMORAParticlesAssignor.html',1,'']]],
+  ['remoraparticlesintidxaos_4',['REMORAParticlesIntIdxAoS',['../structREMORAParticlesIntIdxAoS.html',1,'']]],
+  ['remoraparticlesintidxsoa_5',['REMORAParticlesIntIdxSoA',['../structREMORAParticlesIntIdxSoA.html',1,'']]],
+  ['remoraparticlesrealidxaos_6',['REMORAParticlesRealIdxAoS',['../structREMORAParticlesRealIdxAoS.html',1,'']]],
+  ['remoraparticlesrealidxsoa_7',['REMORAParticlesRealIdxSoA',['../structREMORAParticlesRealIdxSoA.html',1,'']]],
+  ['remorapc_8',['REMORAPC',['../classREMORAPC.html',1,'']]],
+  ['remoraphysbcfunct_9',['REMORAPhysBCFunct',['../classREMORAPhysBCFunct.html',1,'']]],
+  ['remoratimeunits_10',['REMORATimeUnits',['../structREMORATimeUnits.html',1,'']]]
 ];

@@ -1,6 +1,7 @@
 var classREMORA =
 [
     [ "CFInterfaceFlux", "structREMORA_1_1CFInterfaceFlux.html", "structREMORA_1_1CFInterfaceFlux" ],
+    [ "GLSField", "structREMORA_1_1GLSField.html", "structREMORA_1_1GLSField" ],
     [ "CF2DCache", "structREMORA_1_1CF2DCache.html", "structREMORA_1_1CF2DCache" ],
     [ "CrseInterpEntry", "structREMORA_1_1CrseInterpEntry.html", "structREMORA_1_1CrseInterpEntry" ],
     [ "NCHistoryFile", "structREMORA_1_1NCHistoryFile.html", "structREMORA_1_1NCHistoryFile" ],
@@ -126,6 +127,7 @@ var classREMORA =
     [ "GetLandSeaMasks", "classREMORA.html#a17e7f29b155b7bde8c98e011c8882bb0", null ],
     [ "GetRhoLonLat", "classREMORA.html#afdd48591237f498f1ac398e41ab46caf", null ],
     [ "gls_corrector", "classREMORA.html#afded54aef57ded67542a888a911b67b0", null ],
+    [ "gls_fields", "classREMORA.html#aec6fd9827e3acaa76913ad38f4080398", null ],
     [ "gls_prestep", "classREMORA.html#a6122490d3208c33fce7fc1896baece42", null ],
     [ "GotoNextLine", "classREMORA.html#a03e3346471b528f47454cd969393786d", null ],
     [ "history_restart_record", "classREMORA.html#ad96cf5c7c0d2eb30ca56e99fcee3624d", null ],
@@ -160,7 +162,7 @@ var classREMORA =
     [ "init_scalar_metadata", "classREMORA.html#a613dac4977d4663e98afb8e8613c44f5", null ],
     [ "init_scalars_from_netcdf", "classREMORA.html#a6e29cc9deafc7d09ce713b17e1c2edfb", null ],
     [ "init_scalars_full_domain_from_netcdf", "classREMORA.html#a5237648bc290306f08bdf96a5b32478c", null ],
-    [ "init_set_vmix", "classREMORA.html#a4175e7337fbfeea833aa451d9bb851d6", null ],
+    [ "init_set_vmix", "classREMORA.html#abdeab2dad60c57f054bc880166175408", null ],
     [ "init_stretch_coeffs", "classREMORA.html#aa7c503a639d51cf9ff9b6f2254d23702", null ],
     [ "init_stuff", "classREMORA.html#a98ad64e4a964e4748ebae07a26405286", null ],
     [ "init_zeta_from_netcdf", "classREMORA.html#a9147d37874b2c7e11f94c1600b57a1c0", null ],
@@ -223,6 +225,7 @@ var classREMORA =
     [ "register_coarse_data", "classREMORA.html#a51ae7ae897467430350d353e3cb447e4", null ],
     [ "regrid", "classREMORA.html#a72bc1d63e5bbca5e837f0bf6250bde43", null ],
     [ "RemakeLevel", "classREMORA.html#a73eb64a4ad24a247692981eae835caf2", null ],
+    [ "remap_gls_state", "classREMORA.html#af8c4afc00d363b4d31b8cae32536f66b", null ],
     [ "remora_advance", "classREMORA.html#a6f50a7999b5955331392139cfb09ad27", null ],
     [ "replay_cf_2d_fills", "classREMORA.html#ac5a9acb46a3f48b557fa35cc045d3666", null ],
     [ "reset_uvbar_exchanged", "classREMORA.html#af82e26545bd64753b0026f5c8773e14e", null ],

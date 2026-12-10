@@ -1,75 +1,83 @@
 <map id="REMORA::FillCoarsePatchMap" name="REMORA::FillCoarsePatchMap">
-<area shape="rect" id="Node000001" title="fill an entire multifab by interpolating from the coarser level, explicitly specifying interpolator t..." alt="" coords="2000,348,2214,376"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#a783d5be4d993d2ae820e412a9d7b43f1" title="fill an entire multifab by interpolating from the coarser level" alt="" coords="1758,348,1944,376"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1982,371,1944,374,1944,368,1987,371"/>
-<area shape="rect" id="Node000025" href="$classREMORA.html#ab842fb8ede1422c9cb99d2f7c1848986" title="fill an entire multifab by interpolating from the coarser level using the piecewise constant interpol..." alt="" coords="1750,222,1952,250"/>
-<area shape="poly" id="edge38_Node000001_Node000025" title=" " alt="" coords="2061,341,1881,253,1882,247,2066,342"/>
-<area shape="poly" id="edge15_Node000002_Node000001" title=" " alt="" coords="1959,351,2002,353,1997,354,1959,356"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#a7db1ac08b16b3bfd97ce20b474d5cdaf" title="Fill a driver&#45;supplied surface field on levels above 0 from the level below." alt="" coords="1536,60,1686,105"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1818,338,1782,305,1748,262,1732,229,1725,200,1718,173,1700,143,1680,123,1658,108,1659,103,1683,119,1704,139,1723,171,1730,199,1737,227,1752,260,1786,302,1823,339"/>
-<area shape="rect" id="Node000013" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1032,375,1175,403"/>
-<area shape="poly" id="edge16_Node000002_Node000013" title=" " alt="" coords="1824,386,1770,429,1703,466,1641,491,1591,504,1473,520,1362,536,1313,535,1253,519,1208,496,1168,464,1136,432,1115,406,1117,401,1140,428,1172,460,1211,491,1255,515,1314,530,1361,531,1472,514,1590,499,1640,486,1701,461,1767,424,1819,387"/>
-<area shape="rect" id="Node000018" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1254,256,1473,301"/>
-<area shape="poly" id="edge22_Node000002_Node000018" title=" " alt="" coords="1799,342,1753,328,1701,314,1584,295,1473,285,1473,280,1585,290,1703,309,1754,323,1804,343"/>
-<area shape="rect" id="Node000019" href="$classREMORA.html#a97de693d117772818b80fb566720d4c1" title="Initialize bathymetry from file or analytic." alt="" coords="1269,478,1458,506"/>
-<area shape="poly" id="edge23_Node000002_Node000019" title=" " alt="" coords="1801,381,1703,417,1563,453,1439,480,1438,475,1562,448,1701,412,1796,383"/>
-<area shape="rect" id="Node000020" href="$classREMORA.html#a43ebfe013ec1e2d1d0a8faaba3ebbbb6" title="Initialize Coriolis factor from file or analytic." alt="" coords="1531,323,1692,351"/>
-<area shape="poly" id="edge25_Node000002_Node000020" title=" " alt="" coords="1741,351,1692,348,1692,343,1746,351"/>
-<area shape="rect" id="Node000022" href="$classREMORA.html#a439f8f03125dcd44558f1d34e9c45d4b" title="Set pm and pn arrays and x/y coords on level lev." alt="" coords="1522,375,1701,403"/>
-<area shape="poly" id="edge29_Node000002_Node000022" title=" " alt="" coords="1740,375,1702,382,1701,376,1746,374"/>
-<area shape="rect" id="Node000024" href="$classREMORA.html#a8bea1c2033283ac78b162e0de2d11c7e" title="Initialize zeta from file or analytic." alt="" coords="1293,579,1434,607"/>
-<area shape="poly" id="edge36_Node000002_Node000024" title=" " alt="" coords="1840,389,1820,432,1791,480,1752,526,1729,546,1703,563,1671,579,1636,591,1564,604,1495,607,1435,605,1435,599,1495,602,1564,599,1635,585,1669,574,1701,559,1725,542,1748,522,1786,476,1816,429,1836,392"/>
-<area shape="rect" id="Node000004" href="$classREMORA.html#a74733cd18ca9d0cc1a5cb636f5700926" title=" " alt="" coords="1279,35,1448,79"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1518,73,1449,68,1448,63,1523,73"/>
-<area shape="rect" id="Node000005" href="$classREMORA.html#a343cd579393296f6bd5f1d5ee33e7a7a" title="Receives atmospheric flux lanes from the driver and assembles REMORA flux inputs." alt="" coords="1001,125,1206,170"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1282,86,1207,116,1174,127,1172,122,1205,110,1287,84"/>
-<area shape="rect" id="Node000006" href="$classREMORA.html#aa8d92cad90026002f74faa5da3b4d09a" title="Receives atmospheric states from the driver and applies unit conversions." alt="" coords="1001,5,1206,50"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="1261,46,1207,42,1207,37,1267,45"/>
-<area shape="rect" id="Node000007" href="$classREMORA.html#a72bc1d63e5bbca5e837f0bf6250bde43" title="Regrid (overrides AmrCore), then check that level 1 stays clear of dropped level&#45;0 boxes." alt="" coords="1042,74,1166,102"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="1261,69,1167,83,1166,78,1266,68"/>
-<area shape="rect" id="Node000008" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="771,150,916,178"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1024,107,1002,116,888,152,886,147,1000,110,1029,105"/>
-<area shape="rect" id="Node000012" href="$classREMORA.html#acf259537f6d9c23a0edcf6641381a9d0" title="advance all levels by dt, loops over finer levels" alt="" coords="762,74,926,102"/>
-<area shape="poly" id="edge12_Node000007_Node000012" title=" " alt="" coords="1024,88,927,90,926,85,1029,87"/>
-<area shape="poly" id="edge11_Node000008_Node000008" title=" " alt="" coords="887,135,873,131,844,128,817,130,802,135,798,141,805,150,799,149,792,141,798,131,816,125,844,123,874,126,892,134"/>
-<area shape="rect" id="Node000009" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="514,150,644,178"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="753,165,645,166,644,161,758,163"/>
-<area shape="rect" id="Node000011" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="486,86,672,114"/>
-<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="766,146,640,117,639,111,772,145"/>
-<area shape="rect" id="Node000010" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,180,60,208"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="498,171,60,195,59,190,500,166"/>
-<area shape="poly" id="edge13_Node000012_Node000009" title=" " alt="" coords="764,107,735,117,624,152,622,147,734,112,769,105"/>
-<area shape="poly" id="edge14_Node000012_Node000011" title=" " alt="" coords="744,93,673,98,671,93,749,91"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="735,269,953,314"/>
-<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="1048,369,905,317,906,312,1053,369"/>
-<area shape="rect" id="Node000015" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="471,206,687,234"/>
-<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="742,265,633,237,633,231,747,264"/>
-<area shape="rect" id="Node000016" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="294,206,423,234"/>
-<area shape="poly" id="edge19_Node000015_Node000016" title=" " alt="" coords="453,221,424,222,423,217,458,219"/>
-<area shape="rect" id="Node000017" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="108,206,246,234"/>
-<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="276,221,248,222,245,217,281,218"/>
-<area shape="poly" id="edge21_Node000017_Node000010" title=" " alt="" coords="90,206,62,201,59,197,94,203"/>
-<area shape="poly" id="edge24_Node000019_Node000013" title=" " alt="" coords="1277,473,1253,467,1184,436,1129,406,1130,401,1186,432,1255,463,1282,473"/>
-<area shape="poly" id="edge26_Node000020_Node000013" title=" " alt="" coords="1513,345,1255,373,1176,382,1175,377,1254,368,1519,345"/>
-<area shape="poly" id="edge27_Node000020_Node000018" title=" " alt="" coords="1533,319,1460,304,1461,299,1538,319"/>
-<area shape="rect" id="Node000021" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="1276,204,1451,232"/>
-<area shape="poly" id="edge28_Node000020_Node000021" title=" " alt="" coords="1579,313,1531,279,1472,246,1442,235,1442,230,1474,241,1534,275,1584,314"/>
-<area shape="poly" id="edge32_Node000022_Node000013" title=" " alt="" coords="1504,389,1175,392,1175,386,1509,389"/>
-<area shape="poly" id="edge33_Node000022_Node000018" title=" " alt="" coords="1538,370,1520,365,1456,335,1402,304,1403,299,1458,330,1522,360,1544,370"/>
-<area shape="poly" id="edge35_Node000022_Node000019" title=" " alt="" coords="1578,411,1529,441,1474,467,1435,480,1434,475,1472,463,1526,437,1573,412"/>
-<area shape="poly" id="edge34_Node000022_Node000021" title=" " alt="" coords="1523,366,1519,364,1506,349,1499,334,1494,303,1490,273,1483,259,1471,246,1451,233,1451,228,1474,242,1488,256,1495,272,1500,302,1504,332,1511,346,1523,360,1529,367"/>
-<area shape="rect" id="Node000023" href="$classREMORA.html#abaf362ee14357b8dc0091e3ac3e98cef" title="Initialize initial problem data from analytic functions." alt="" coords="1280,426,1447,454"/>
-<area shape="poly" id="edge30_Node000022_Node000023" title=" " alt="" coords="1528,406,1435,428,1434,423,1523,407"/>
-<area shape="poly" id="edge31_Node000023_Node000013" title=" " alt="" coords="1271,422,1175,406,1175,400,1277,422"/>
-<area shape="poly" id="edge37_Node000024_Node000013" title=" " alt="" coords="1276,573,1253,563,1205,525,1164,480,1132,437,1112,406,1115,401,1137,434,1168,477,1209,521,1256,559,1281,574"/>
-<area shape="rect" id="Node000026" href="$classREMORA.html#ae3f7a29a7dddee62d1ecd454a8b29d7e" title="Wrapper to initialize climatology nudging coefficient." alt="" coords="1521,153,1702,198"/>
-<area shape="poly" id="edge39_Node000025_Node000026" title=" " alt="" coords="1776,218,1702,201,1702,196,1781,218"/>
-<area shape="rect" id="Node000027" href="$classREMORA.html#aa9638e2581502265dc5d9df5e30c9ee7" title="Initialize land&#45;sea masks from file or analytic." alt="" coords="1533,222,1690,250"/>
-<area shape="poly" id="edge43_Node000025_Node000027" title=" " alt="" coords="1732,236,1690,238,1690,233,1737,235"/>
-<area shape="poly" id="edge40_Node000026_Node000013" title=" " alt="" coords="1521,149,1461,140,1392,135,1321,141,1288,151,1256,165,1225,185,1199,211,1176,241,1156,272,1127,332,1111,377,1107,373,1123,330,1151,269,1171,238,1195,208,1222,181,1253,160,1286,146,1320,136,1392,129,1462,135,1526,149"/>
-<area shape="poly" id="edge41_Node000026_Node000018" title=" " alt="" coords="1534,204,1522,213,1498,229,1474,246,1446,258,1445,253,1471,241,1495,225,1519,208,1529,206"/>
-<area shape="poly" id="edge42_Node000026_Node000021" title=" " alt="" coords="1503,194,1448,206,1447,201,1508,193"/>
-<area shape="poly" id="edge44_Node000027_Node000013" title=" " alt="" coords="1540,217,1520,213,1496,203,1472,196,1410,183,1360,173,1312,175,1286,182,1256,195,1228,213,1203,234,1161,286,1131,337,1112,377,1109,372,1126,334,1156,283,1199,231,1224,208,1253,191,1284,177,1311,170,1360,168,1411,177,1473,190,1498,198,1522,208,1545,217"/>
-<area shape="poly" id="edge45_Node000027_Node000018" title=" " alt="" coords="1515,252,1474,262,1473,257,1520,251"/>
-<area shape="poly" id="edge46_Node000027_Node000021" title=" " alt="" coords="1515,229,1451,227,1451,222,1521,229"/>
+<area shape="rect" id="Node000001" title="fill an entire multifab by interpolating from the coarser level, explicitly specifying interpolator t..." alt="" coords="2450,429,2663,457"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a783d5be4d993d2ae820e412a9d7b43f1" title="fill an entire multifab by interpolating from the coarser level" alt="" coords="2217,429,2402,457"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2432,452,2403,455,2402,449,2437,452"/>
+<area shape="rect" id="Node000027" href="$classREMORA.html#ab842fb8ede1422c9cb99d2f7c1848986" title="fill an entire multifab by interpolating from the coarser level using the piecewise constant interpol..." alt="" coords="1506,652,1708,680"/>
+<area shape="poly" id="edge44_Node000001_Node000027" title=" " alt="" coords="2502,462,2351,512,2169,563,1917,617,1703,654,1702,649,1916,612,2168,558,2350,507,2497,463"/>
+<area shape="poly" id="edge24_Node000002_Node000001" title=" " alt="" coords="2418,432,2452,434,2447,434,2418,437"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#a7db1ac08b16b3bfd97ce20b474d5cdaf" title="Fill a driver&#45;supplied surface field on levels above 0 from the level below." alt="" coords="1996,242,2147,287"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="2280,418,2229,375,2167,325,2113,290,2114,285,2170,321,2233,371,2285,420"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1039,353,1181,381"/>
+<area shape="poly" id="edge25_Node000002_Node000009" title=" " alt="" coords="2251,424,2168,403,2043,388,1834,368,1626,344,1549,332,1503,319,1487,306,1479,291,1470,278,1455,267,1405,249,1363,245,1321,252,1268,267,1226,285,1186,309,1128,355,1125,351,1183,304,1223,280,1266,262,1320,247,1363,240,1406,244,1458,262,1474,274,1483,288,1491,302,1506,314,1550,327,1626,339,1834,363,2044,383,2169,398,2256,424"/>
+<area shape="rect" id="Node000015" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1001,613,1219,658"/>
+<area shape="poly" id="edge26_Node000002_Node000015" title=" " alt="" coords="2271,464,2218,504,2195,533,2171,562,2090,643,2024,708,1989,734,1949,753,1902,766,1844,770,1606,770,1509,769,1433,764,1359,750,1266,723,1199,693,1144,661,1145,655,1202,689,1268,718,1360,745,1434,759,1509,764,1606,765,1843,765,1901,760,1948,748,1986,729,2021,704,2086,639,2167,559,2191,530,2215,500,2266,466"/>
+<area shape="rect" id="Node000021" href="$classREMORA.html#af8c4afc00d363b4d31b8cae32536f66b" title="Transfer GLS history and coefficients when a fine layout changes." alt="" coords="1974,480,2169,508"/>
+<area shape="poly" id="edge27_Node000002_Node000021" title=" " alt="" coords="2229,460,2140,482,2139,477,2224,461"/>
+<area shape="rect" id="Node000022" href="$classREMORA.html#a97de693d117772818b80fb566720d4c1" title="Initialize bathymetry from file or analytic." alt="" coords="1267,276,1457,304"/>
+<area shape="poly" id="edge29_Node000002_Node000022" title=" " alt="" coords="2199,429,2168,427,2022,418,1832,411,1735,405,1644,396,1565,382,1504,363,1488,353,1478,341,1469,330,1455,319,1429,307,1429,302,1458,314,1473,326,1482,338,1491,349,1506,358,1567,377,1645,391,1736,400,1832,406,2022,413,2169,422,2204,428"/>
+<area shape="rect" id="Node000023" href="$classREMORA.html#a43ebfe013ec1e2d1d0a8faaba3ebbbb6" title="Initialize Coriolis factor from file or analytic." alt="" coords="1282,532,1442,560"/>
+<area shape="poly" id="edge31_Node000002_Node000023" title=" " alt="" coords="2279,465,2229,498,2169,522,2070,544,1967,559,1864,568,1764,572,1581,568,1442,558,1442,552,1581,563,1764,566,1864,563,1967,554,2069,539,2168,517,2226,493,2274,467"/>
+<area shape="rect" id="Node000024" href="$classREMORA.html#a439f8f03125dcd44558f1d34e9c45d4b" title="Set pm and pn arrays and x/y coords on level lev." alt="" coords="1518,429,1697,457"/>
+<area shape="poly" id="edge35_Node000002_Node000024" title=" " alt="" coords="2198,444,1697,446,1697,441,2204,443"/>
+<area shape="rect" id="Node000026" href="$classREMORA.html#a8bea1c2033283ac78b162e0de2d11c7e" title="Initialize zeta from file or analytic." alt="" coords="1772,131,1913,158"/>
+<area shape="poly" id="edge42_Node000002_Node000026" title=" " alt="" coords="2295,414,2276,374,2249,325,2212,274,2167,232,2105,197,2038,174,1972,159,1913,151,1913,146,1972,154,2039,169,2108,192,2170,228,2216,271,2253,322,2281,372,2300,416"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a74733cd18ca9d0cc1a5cb636f5700926" title=" " alt="" coords="1758,225,1926,270"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1979,258,1927,256,1927,251,1984,257"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#a343cd579393296f6bd5f1d5ee33e7a7a" title="Receives atmospheric flux lanes from the driver and assembles REMORA flux inputs." alt="" coords="1505,260,1710,304"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1740,262,1711,269,1710,264,1745,261"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#aa8d92cad90026002f74faa5da3b4d09a" title="Receives atmospheric states from the driver and applies unit conversions." alt="" coords="1505,190,1710,235"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="1740,233,1710,230,1710,225,1745,232"/>
+<area shape="rect" id="Node000007" href="$classREMORA.html#a72bc1d63e5bbca5e837f0bf6250bde43" title="Regrid (overrides AmrCore), then check that level 1 stays clear of dropped level&#45;0 boxes." alt="" coords="1545,139,1670,166"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="1788,217,1709,180,1670,168,1670,163,1711,175,1793,217"/>
+<area shape="rect" id="Node000008" href="$classREMORA.html#abdeab2dad60c57f054bc880166175408" title="Initialize vertical mixing, or transfer it during regridding." alt="" coords="1275,480,1449,508"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1533,160,1506,180,1489,202,1479,223,1475,244,1474,266,1474,313,1469,340,1459,368,1440,402,1419,433,1378,482,1375,477,1414,430,1436,399,1454,366,1464,338,1469,313,1469,266,1470,244,1474,221,1484,199,1503,176,1528,163"/>
+<area shape="rect" id="Node000017" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="1289,81,1435,109"/>
+<area shape="poly" id="edge16_Node000007_Node000017" title=" " alt="" coords="1527,135,1425,112,1424,107,1533,134"/>
+<area shape="rect" id="Node000020" href="$classREMORA.html#acf259537f6d9c23a0edcf6641381a9d0" title="advance all levels by dt, loops over finer levels" alt="" coords="1280,5,1444,33"/>
+<area shape="poly" id="edge21_Node000007_Node000020" title=" " alt="" coords="1576,128,1523,89,1455,48,1425,36,1425,31,1458,43,1526,84,1581,129"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1317,473,1139,384,1140,379,1322,473"/>
+<area shape="poly" id="edge14_Node000008_Node000015" title=" " alt="" coords="1282,513,1269,523,1254,534,1245,546,1235,559,1221,573,1157,615,1155,610,1218,569,1231,556,1240,543,1250,531,1266,518,1277,515"/>
+<area shape="rect" id="Node000016" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="1023,532,1197,560"/>
+<area shape="poly" id="edge15_Node000008_Node000016" title=" " alt="" coords="1279,511,1182,534,1180,529,1274,512"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="735,298,953,343"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1021,352,954,342,953,337,1026,352"/>
+<area shape="rect" id="Node000011" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="471,304,687,332"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="717,320,688,321,686,316,722,318"/>
+<area shape="rect" id="Node000012" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="294,243,423,270"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="510,300,412,274,411,268,515,298"/>
+<area shape="rect" id="Node000013" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="108,239,246,266"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="276,256,248,256,245,252,281,253"/>
+<area shape="rect" id="Node000014" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,213,60,241"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="90,239,62,234,59,230,94,236"/>
+<area shape="poly" id="edge20_Node000017_Node000017" title=" " alt="" coords="1403,66,1389,62,1362,60,1336,62,1322,67,1319,72,1325,81,1320,80,1313,72,1319,63,1335,57,1362,55,1391,57,1408,66"/>
+<area shape="rect" id="Node000018" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="1045,81,1175,109"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="1271,96,1177,98,1175,93,1277,94"/>
+<area shape="rect" id="Node000019" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="1018,17,1203,45"/>
+<area shape="poly" id="edge19_Node000017_Node000019" title=" " alt="" coords="1288,78,1168,48,1167,43,1293,77"/>
+<area shape="poly" id="edge18_Node000018_Node000014" title=" " alt="" coords="1028,108,827,132,704,141,580,144,357,144,314,147,271,153,187,172,114,196,62,217,58,214,112,191,186,167,270,147,314,141,357,139,580,139,704,136,826,127,1033,105"/>
+<area shape="poly" id="edge22_Node000020_Node000018" title=" " alt="" coords="1292,39,1268,48,1157,83,1155,78,1267,43,1297,37"/>
+<area shape="poly" id="edge23_Node000020_Node000019" title=" " alt="" coords="1262,25,1204,29,1203,24,1267,23"/>
+<area shape="poly" id="edge28_Node000021_Node000008" title=" " alt="" coords="1956,494,1450,496,1450,491,1961,493"/>
+<area shape="poly" id="edge30_Node000022_Node000009" title=" " alt="" coords="1292,309,1268,319,1155,355,1154,350,1267,314,1297,308"/>
+<area shape="poly" id="edge32_Node000023_Node000009" title=" " alt="" coords="1278,526,1266,521,1219,488,1177,449,1121,384,1123,379,1181,446,1222,484,1269,517,1283,526"/>
+<area shape="poly" id="edge33_Node000023_Node000015" title=" " alt="" coords="1291,564,1268,574,1164,615,1162,610,1266,569,1286,565"/>
+<area shape="poly" id="edge34_Node000023_Node000016" title=" " alt="" coords="1264,546,1198,548,1198,543,1269,546"/>
+<area shape="poly" id="edge38_Node000024_Node000009" title=" " alt="" coords="1499,428,1182,381,1182,375,1505,427"/>
+<area shape="poly" id="edge39_Node000024_Node000015" title=" " alt="" coords="1596,470,1533,596,1495,656,1476,679,1458,693,1419,710,1377,717,1335,717,1293,711,1214,688,1152,661,1153,655,1216,683,1294,706,1335,711,1377,712,1417,705,1455,689,1472,675,1490,653,1529,593,1591,473"/>
+<area shape="poly" id="edge40_Node000024_Node000016" title=" " alt="" coords="1499,441,1388,450,1327,458,1268,471,1230,484,1194,501,1135,534,1133,529,1191,496,1228,479,1267,466,1326,453,1388,444,1505,440"/>
+<area shape="poly" id="edge41_Node000024_Node000022" title=" " alt="" coords="1519,422,1503,413,1485,389,1478,364,1472,341,1455,318,1436,307,1437,302,1458,315,1477,338,1483,363,1490,387,1507,409,1524,423"/>
+<area shape="rect" id="Node000025" href="$classREMORA.html#abaf362ee14357b8dc0091e3ac3e98cef" title="Initialize initial problem data from analytic functions." alt="" coords="1279,328,1445,356"/>
+<area shape="poly" id="edge36_Node000024_Node000025" title=" " alt="" coords="1531,424,1503,413,1479,395,1455,376,1415,359,1416,354,1458,372,1482,391,1506,409,1537,424"/>
+<area shape="poly" id="edge37_Node000025_Node000009" title=" " alt="" coords="1261,352,1182,363,1181,357,1266,351"/>
+<area shape="poly" id="edge43_Node000026_Node000009" title=" " alt="" coords="1754,130,1636,121,1570,122,1505,130,1435,145,1381,161,1330,186,1269,223,1224,256,1183,292,1125,355,1122,351,1180,289,1221,251,1266,218,1328,181,1379,157,1433,140,1504,125,1570,117,1637,116,1759,129"/>
+<area shape="rect" id="Node000028" href="$classREMORA.html#ae3f7a29a7dddee62d1ecd454a8b29d7e" title="Wrapper to initialize climatology nudging coefficient." alt="" coords="1271,584,1453,628"/>
+<area shape="poly" id="edge45_Node000027_Node000028" title=" " alt="" coords="1530,648,1453,631,1453,625,1536,648"/>
+<area shape="rect" id="Node000029" href="$classREMORA.html#aa9638e2581502265dc5d9df5e30c9ee7" title="Initialize land&#45;sea masks from file or analytic." alt="" coords="1284,652,1440,680"/>
+<area shape="poly" id="edge49_Node000027_Node000029" title=" " alt="" coords="1488,666,1441,668,1441,663,1493,666"/>
+<area shape="poly" id="edge46_Node000028_Node000009" title=" " alt="" coords="1271,575,1266,573,1230,537,1188,483,1120,384,1122,379,1192,480,1234,534,1269,569,1276,576"/>
+<area shape="poly" id="edge47_Node000028_Node000015" title=" " alt="" coords="1253,619,1220,625,1219,620,1258,618"/>
+<area shape="poly" id="edge48_Node000028_Node000016" title=" " alt="" coords="1253,581,1171,563,1172,558,1258,581"/>
+<area shape="poly" id="edge50_Node000029_Node000009" title=" " alt="" coords="1269,643,1265,642,1243,614,1235,586,1230,556,1217,522,1166,442,1123,384,1124,379,1171,439,1222,519,1235,554,1240,585,1248,612,1269,639,1274,644"/>
+<area shape="poly" id="edge51_Node000029_Node000015" title=" " alt="" coords="1266,654,1220,651,1220,646,1271,654"/>
+<area shape="poly" id="edge52_Node000029_Node000016" title=" " alt="" coords="1277,646,1266,643,1241,623,1218,603,1144,563,1145,558,1221,598,1245,619,1269,638,1282,647"/>
 </map>

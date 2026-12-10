@@ -1,5 +1,5 @@
 <map id="REMORA::init_set_vmix" name="REMORA::init_set_vmix">
-<area shape="rect" id="Node000001" title="Initialize vertical mixing coefficients from file or analytic." alt="" coords="1267,74,1442,102"/>
+<area shape="rect" id="Node000001" title="Initialize vertical mixing, or transfer it during regridding." alt="" coords="1267,74,1442,102"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1039,14,1181,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1281,69,1219,56,1174,45,1174,40,1220,50,1287,70"/>
 <area shape="rect" id="Node000008" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1001,65,1219,110"/>

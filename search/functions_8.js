@@ -50,7 +50,7 @@ var searchData=
   ['init_5fscalar_5fstate_5ffrom_5fnetcdf_47',['init_scalar_state_from_netcdf',['../REMORA__init__from__netcdf_8cpp.html#a8f9285ab8d575e4a2414b751e97f5a00',1,'REMORA_init_from_netcdf.cpp']]],
   ['init_5fscalars_5ffrom_5fnetcdf_48',['init_scalars_from_netcdf',['../classREMORA.html#a6e29cc9deafc7d09ce713b17e1c2edfb',1,'REMORA']]],
   ['init_5fscalars_5ffull_5fdomain_5ffrom_5fnetcdf_49',['init_scalars_full_domain_from_netcdf',['../classREMORA.html#a5237648bc290306f08bdf96a5b32478c',1,'REMORA']]],
-  ['init_5fset_5fvmix_50',['init_set_vmix',['../classREMORA.html#a4175e7337fbfeea833aa451d9bb851d6',1,'REMORA']]],
+  ['init_5fset_5fvmix_50',['init_set_vmix',['../classREMORA.html#abdeab2dad60c57f054bc880166175408',1,'REMORA']]],
   ['init_5fstate_5ffrom_5fnetcdf_51',['init_state_from_netcdf',['../REMORA__init__from__netcdf_8cpp.html#ad4365805539a2be2a4599d21062a5f3f',1,'REMORA_init_from_netcdf.cpp']]],
   ['init_5fstretch_5fcoeffs_52',['init_stretch_coeffs',['../classREMORA.html#aa7c503a639d51cf9ff9b6f2254d23702',1,'REMORA']]],
   ['init_5fstuff_53',['init_stuff',['../classREMORA.html#a98ad64e4a964e4748ebae07a26405286',1,'REMORA']]],

@@ -22,6 +22,7 @@ var hierarchy =
     [ "NCReadSession::Entry", "structNCReadSession_1_1Entry.html", null ],
     [ "REMORABiology::FennelParameters", "structREMORABiology_1_1FennelParameters.html", null ],
     [ "REMORAMaskedAvgDown::FieldWeight", "structREMORAMaskedAvgDown_1_1FieldWeight.html", null ],
+    [ "REMORA::GLSField", "structREMORA_1_1GLSField.html", null ],
     [ "HorizontalStencil", "structHorizontalStencil.html", null ],
     [ "amrex::Interpolater", null, [
       [ "StaggeredBilinear", "classStaggeredBilinear.html", null ]

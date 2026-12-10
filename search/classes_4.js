@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['horizontalstencil_0',['HorizontalStencil',['../structHorizontalStencil.html',1,'']]]
+  ['glsfield_0',['GLSField',['../structREMORA_1_1GLSField.html',1,'REMORA']]]
 ];

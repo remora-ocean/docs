@@ -1,7 +1,9 @@
 <map id="REMORA::init_gls_vmix" name="REMORA::init_gls_vmix">
-<area shape="rect" id="Node000001" title="Initialize GLS variables." alt="" coords="1490,74,1663,102"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#a4175e7337fbfeea833aa451d9bb851d6" title="Initialize vertical mixing coefficients from file or analytic." alt="" coords="1267,74,1442,102"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1471,88,1442,90,1442,85,1476,88"/>
+<area shape="rect" id="Node000001" title="Initialize GLS variables." alt="" coords="1732,74,1905,102"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#abdeab2dad60c57f054bc880166175408" title="Initialize vertical mixing, or transfer it during regridding." alt="" coords="1267,74,1442,102"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1714,88,1442,90,1442,85,1719,88"/>
+<area shape="rect" id="Node000011" href="$classREMORA.html#af8c4afc00d363b4d31b8cae32536f66b" title="Transfer GLS history and coefficients when a fine layout changes." alt="" coords="1490,99,1684,127"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1719,99,1685,105,1684,100,1713,99"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1039,14,1181,42"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1281,69,1219,56,1174,45,1174,40,1220,50,1287,70"/>
 <area shape="rect" id="Node000009" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1001,65,1219,110"/>
@@ -18,4 +20,5 @@
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="276,28,247,30,246,25,281,27"/>
 <area shape="rect" id="Node000008" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,14,60,42"/>
 <area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="90,29,61,30,59,25,94,26"/>
+<area shape="poly" id="edge11_Node000011_Node000002" title=" " alt="" coords="1472,101,1442,100,1442,95,1477,101"/>
 </map>
