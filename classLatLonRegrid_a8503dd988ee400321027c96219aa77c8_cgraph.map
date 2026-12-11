@@ -1,5 +1,5 @@
 <map id="LatLonRegrid::apply" name="LatLonRegrid::apply">
-<area shape="rect" id="Node000001" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring...." alt="" coords="5,160,156,188"/>
+<area shape="rect" id="Node000001" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring,..." alt="" coords="5,160,156,188"/>
 <area shape="rect" id="Node000002" href="$classncutils_1_1NCFile.html#af2c4a20c38edb3fae69087a80875b8b9" title="Close file object." alt="" coords="218,5,374,33"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,158,134,103,166,71,202,44,218,37,214,41,205,48,169,75,138,106,94,161"/>
 <area shape="rect" id="Node000003" href="$structncutils_1_1NCVar.html#ab5087bd7d6abbebda59b6b177988519a" title="Read a chunk of data from the file, collective." alt="" coords="214,57,378,85"/>

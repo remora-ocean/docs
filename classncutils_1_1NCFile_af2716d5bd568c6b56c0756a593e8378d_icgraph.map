@@ -1,6 +1,6 @@
 <map id="ncutils::NCFile::open" name="ncutils::NCFile::open">
 <area shape="rect" id="Node000001" title="Open an existing file." alt="" coords="1428,551,1583,579"/>
-<area shape="rect" id="Node000002" href="$classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring...." alt="" coords="1210,440,1360,468"/>
+<area shape="rect" id="Node000002" href="$classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring,..." alt="" coords="1210,440,1360,468"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1470,542,1428,516,1379,489,1337,471,1336,466,1381,484,1431,511,1475,542"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#ad96cf5c7c0d2eb30ca56e99fcee3624d" title="Record at which a restarted run continues a history file." alt="" coords="1194,543,1376,587"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1410,566,1377,568,1375,562,1415,564"/>

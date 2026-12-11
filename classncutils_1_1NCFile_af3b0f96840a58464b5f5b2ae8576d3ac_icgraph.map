@@ -1,6 +1,6 @@
 <map id="ncutils::NCFile::var" name="ncutils::NCFile::var">
 <area shape="rect" id="Node000001" title="Get the variable instance by name." alt="" coords="1431,1034,1575,1062"/>
-<area shape="rect" id="Node000002" href="$classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring...." alt="" coords="1196,500,1346,528"/>
+<area shape="rect" id="Node000002" href="$classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8" title="Read record itime of the variable and interpolate it into dst, over the domain and its one&#45;cell ring,..." alt="" coords="1196,500,1346,528"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1497,1017,1484,913,1460,769,1445,697,1426,632,1405,579,1381,543,1365,531,1346,523,1346,517,1367,526,1385,539,1410,576,1431,630,1450,696,1466,768,1489,912,1501,1020"/>
 <area shape="rect" id="Node000003" href="$REMORA__NCFile_8H.html#a6b98f5da511e2a91716b951d3659f025" title="Read the part of each variable that this rank needs, collectively." alt="" coords="1158,552,1383,580"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1486,1019,1277,583,1280,579,1491,1020"/>
