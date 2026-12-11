@@ -1,7 +1,0 @@
-<map id="REMORA::rho_eos" name="REMORA::rho_eos">
-<area shape="rect" id="Node000001" title="Wrapper around equation of state calculation." alt="" coords="5,32,143,60"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#aab0abb6863ab4872d3a81939962a72be" title="Calculate density and related quantities from linear equation of state." alt="" coords="203,5,335,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,34,190,30,185,31,144,39"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#a6191c47af9df0056e8df5ee065334ad0" title="Calculate density and related quantities from nonlinear equation of state." alt="" coords="191,57,347,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="143,52,178,59,173,59,143,57"/>
-</map>

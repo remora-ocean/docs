@@ -69,7 +69,7 @@ var searchData=
   ['restart_66',['Restart',['../classParticleData.html#a38ec81440f10e1c4de0078080a384c28',1,'ParticleData::Restart()'],['../classREMORAPC.html#ac425ac3c97b571e628807a959af780b3',1,'REMORAPC::Restart()']]],
   ['restart_67',['restart',['../classREMORA.html#af82928444cae433cc744c0cf7427e8eb',1,'REMORA']]],
   ['restore_5fperimeter_5ffaces_68',['restore_perimeter_faces',['../classREMORA.html#abbd80b412cba00a7ac76a54d5f09d79b',1,'REMORA']]],
-  ['rho_5feos_69',['rho_eos',['../classREMORA.html#a67bb37922afc08661470dfe98dd6fb4b',1,'REMORA']]],
+  ['rho_5feos_69',['rho_eos',['../classREMORA.html#a30988dcb7dc4cc4f45b642ae921b4499',1,'REMORA']]],
   ['rho_5fvector_5fto_5fgrid_5faxes_70',['rho_vector_to_grid_axes',['../classREMORA.html#a977806fac76300584b59916389b19c27',1,'REMORA']]],
   ['rhs_5fper_5farea_5fcopy_71',['rhs_per_area_copy',['../classREMORA.html#a199789bccf11152ee1eddeedc31f8104',1,'REMORA']]],
   ['rhs_5ft_5f3d_72',['rhs_t_3d',['../classREMORA.html#a36b75d2f50e6a142541263d0f4db9e89',1,'REMORA']]],

@@ -8,8 +8,11 @@ var searchData=
   ['khi_5',['khi',['../REMORA__InitAnalyticProb__Advection_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Advection.H'],['../REMORA__InitAnalyticProb__BoundaryLayer_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_BoundaryLayer.H'],['../REMORA__InitAnalyticProb__ChannelTest_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_ChannelTest.H'],['../REMORA__InitAnalyticProb__DogboneAnalytic_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DogboneAnalytic.H'],['../REMORA__InitAnalyticProb__DoubleGyre_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DoubleGyre.H'],['../REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_DoublyPeriodic.H'],['../REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_ParticleAdvectionFlat.H'],['../REMORA__InitAnalyticProb__Seamount_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Seamount.H'],['../REMORA__InitAnalyticProb__Upwelling_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Upwelling.H'],['../REMORA__InitAnalyticProb__Upwelling__Coupling_8H.html#a0e309d9162590f5d8287ae33be5c24ff',1,'khi:&#160;REMORA_InitAnalyticProb_Upwelling_Coupling.H']]],
   ['kpp_5fconvec_6',['kpp_convec',['../structSolverChoice.html#add7fe502115206d8affb987d1eb1853a',1,'SolverChoice']]],
   ['kpp_5fddmix_7',['kpp_ddmix',['../structSolverChoice.html#ac2305257439c4e532450236ae8eb7f6e',1,'SolverChoice']]],
-  ['kpp_5fri_5fhoravg_8',['kpp_ri_horavg',['../structSolverChoice.html#ad443d6fa064aa39945fdf6ec2201bb53',1,'SolverChoice']]],
-  ['kpp_5fri_5fsplines_9',['kpp_ri_splines',['../structSolverChoice.html#a5e4fcb86217a8b1e906feadbc4e79ab8',1,'SolverChoice']]],
-  ['kpp_5fri_5fveravg_10',['kpp_ri_veravg',['../structSolverChoice.html#a70c7e071802c41b2eaf487ff274501c5',1,'SolverChoice']]],
-  ['kpp_5frimix_11',['kpp_rimix',['../structSolverChoice.html#aef6ebc29c4d623c813dcad8254de335e',1,'SolverChoice']]]
+  ['kpp_5fnonlocal_8',['kpp_nonlocal',['../structSolverChoice.html#aa73027de71a58eac3506bfe4fc4133a2',1,'SolverChoice']]],
+  ['kpp_5fri_5fhoravg_9',['kpp_ri_horavg',['../structSolverChoice.html#ad443d6fa064aa39945fdf6ec2201bb53',1,'SolverChoice']]],
+  ['kpp_5fri_5fsplines_10',['kpp_ri_splines',['../structSolverChoice.html#a5e4fcb86217a8b1e906feadbc4e79ab8',1,'SolverChoice']]],
+  ['kpp_5fri_5fveravg_11',['kpp_ri_veravg',['../structSolverChoice.html#a70c7e071802c41b2eaf487ff274501c5',1,'SolverChoice']]],
+  ['kpp_5frimix_12',['kpp_rimix',['../structSolverChoice.html#aef6ebc29c4d623c813dcad8254de335e',1,'SolverChoice']]],
+  ['kpp_5fshapiro_13',['kpp_shapiro',['../structSolverChoice.html#a08dff006dc85f8655268498436ef4a14',1,'SolverChoice']]],
+  ['kpp_5fsurface_5flayer_14',['kpp_surface_layer',['../structSolverChoice.html#a75cbdfc266e78052b20c01fe17e98d01',1,'SolverChoice']]]
 ];

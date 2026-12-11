@@ -1,5 +1,5 @@
 <map id="REMORA::kpp_vmix" name="REMORA::kpp_vmix">
-<area shape="rect" id="Node000001" title="Set vertical mixing coefficients from the KPP interior scheme." alt="" coords="949,56,1099,84"/>
+<area shape="rect" id="Node000001" title="Set vertical mixing coefficients from the KPP scheme." alt="" coords="949,56,1099,84"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#ad9ee5aba5b9cb8e020e6cbc8ff3cff74" title="Set everything up for a step on a level." alt="" coords="744,56,901,84"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="931,70,902,72,902,67,936,70"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#a9a67a95c1bc1f744268a245f4ca4c446" title="advance a single level for a single time step" alt="" coords="553,31,696,58"/>

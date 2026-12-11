@@ -74,7 +74,7 @@
 <area shape="poly" id="edge31_Node000017_Node000012" title=" " alt="" coords="840,550,829,559,814,575,807,593,799,611,781,626,737,642,678,653,608,660,531,663,375,662,247,656,246,651,375,657,531,657,607,654,677,648,736,637,778,622,794,608,802,591,810,572,826,555,835,553"/>
 <area shape="poly" id="edge33_Node000017_Node000015" title=" " alt="" coords="834,537,754,544,753,538,839,536"/>
 <area shape="poly" id="edge34_Node000017_Node000016" title=" " alt="" coords="834,518,768,512,767,507,839,517"/>
-<area shape="rect" id="Node000020" href="$classREMORA.html#a1c51a9a85cc4cd361868407537a35fc0" title="Set vertical mixing coefficients from the KPP interior scheme." alt="" coords="1610,448,1760,475"/>
+<area shape="rect" id="Node000020" href="$classREMORA.html#a1c51a9a85cc4cd361868407537a35fc0" title="Set vertical mixing coefficients from the KPP scheme." alt="" coords="1610,448,1760,475"/>
 <area shape="poly" id="edge37_Node000019_Node000020" title=" " alt="" coords="1845,496,1755,478,1755,473,1850,496"/>
 <area shape="rect" id="Node000022" href="$classREMORA.html#a816b9966899d512c4b24b6955d8ec8fc" title="Set vertical mixing coefficients from analytic." alt="" coords="1583,500,1788,527"/>
 <area shape="poly" id="edge41_Node000019_Node000022" title=" " alt="" coords="1817,514,1789,516,1788,511,1823,513"/>

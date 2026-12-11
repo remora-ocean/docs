@@ -14,6 +14,7 @@ var dir_759b90b1f3ea3c20e13693c83a3534b7 =
     [ "REMORA_curvilinear.cpp", "REMORA__curvilinear_8cpp.html", null ],
     [ "REMORA_gls.cpp", "REMORA__gls_8cpp.html", null ],
     [ "REMORA_kpp.cpp", "REMORA__kpp_8cpp.html", null ],
+    [ "REMORA_kpp_surface.cpp", "REMORA__kpp__surface_8cpp.html", null ],
     [ "REMORA_prestep.cpp", "REMORA__prestep_8cpp.html", null ],
     [ "REMORA_prestep_diffusion.cpp", "REMORA__prestep__diffusion_8cpp.html", null ],
     [ "REMORA_prestep_t_advection.cpp", "REMORA__prestep__t__advection_8cpp.html", null ],
