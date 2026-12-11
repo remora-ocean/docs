@@ -50,10 +50,11 @@ var searchData=
   ['contains_47',['contains',['../classParticleData.html#a20071f2a5b7c25c20f10d844822df943',1,'ParticleData']]],
   ['convert_5finv_5fdays_5fto_5finv_5fs_48',['convert_inv_days_to_inv_s',['../classREMORA.html#af9f49b7bb02986c3efb85bb25b7dc65a',1,'REMORA']]],
   ['copy_5fto_49',['copy_to',['../structNCLocalFab.html#a81f5a51d2330ae66e67eba93a813ead4',1,'NCLocalFab']]],
-  ['coriolis_50',['coriolis',['../classREMORA.html#af28f51401edd36aa6014d9536e1393da',1,'REMORA']]],
-  ['count_5fbitwise_5fdiff_51',['count_bitwise_diff',['../REMORA__BitwiseDiff_8H.html#a8530441f8e227d3a90897e3c053599d2',1,'REMORA_BitwiseDiff.H']]],
-  ['create_52',['create',['../classncutils_1_1NCFile.html#abddb0caca9a60c01a48beeafaff0b899',1,'ncutils::NCFile']]],
-  ['crse_5finterp_5fentry_53',['crse_interp_entry',['../classREMORA.html#ada1c39552865ff6ee17e3356b6865171',1,'REMORA']]],
-  ['cumulative_5fref_5fratio_54',['cumulative_ref_ratio',['../classNCTimeSeries.html#a9c5564b742da3bc36719af38f8df4fa8',1,'NCTimeSeries']]],
-  ['curvilinear_55',['curvilinear',['../classREMORA.html#ad2f25a8f87ee53ce3acb01550318e3a0',1,'REMORA']]]
+  ['copy_5fto_5fzeroing_5fmissing_50',['copy_to_zeroing_missing',['../structNCLocalFab.html#ab84ab4f2f1ee0419bd8a3fb32c25eb4f',1,'NCLocalFab']]],
+  ['coriolis_51',['coriolis',['../classREMORA.html#af28f51401edd36aa6014d9536e1393da',1,'REMORA']]],
+  ['count_5fbitwise_5fdiff_52',['count_bitwise_diff',['../REMORA__BitwiseDiff_8H.html#a8530441f8e227d3a90897e3c053599d2',1,'REMORA_BitwiseDiff.H']]],
+  ['create_53',['create',['../classncutils_1_1NCFile.html#abddb0caca9a60c01a48beeafaff0b899',1,'ncutils::NCFile']]],
+  ['crse_5finterp_5fentry_54',['crse_interp_entry',['../classREMORA.html#ada1c39552865ff6ee17e3356b6865171',1,'REMORA']]],
+  ['cumulative_5fref_5fratio_55',['cumulative_ref_ratio',['../classNCTimeSeries.html#a9c5564b742da3bc36719af38f8df4fa8',1,'NCTimeSeries']]],
+  ['curvilinear_56',['curvilinear',['../classREMORA.html#ad2f25a8f87ee53ce3acb01550318e3a0',1,'REMORA']]]
 ];

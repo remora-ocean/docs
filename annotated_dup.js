@@ -50,6 +50,8 @@ var annotated_dup =
     [ "LevelIndex", "structLevelIndex.html", "structLevelIndex" ],
     [ "MaskPoints", "classMaskPoints.html", "classMaskPoints" ],
     [ "NCLocalFab", "structNCLocalFab.html", "structNCLocalFab" ],
+    [ "NCMissingCount", "structNCMissingCount.html", "structNCMissingCount" ],
+    [ "NCMissingMarkers", "structNCMissingMarkers.html", "structNCMissingMarkers" ],
     [ "NCReadSession", "classNCReadSession.html", "classNCReadSession" ],
     [ "NCTimeSeries", "classNCTimeSeries.html", "classNCTimeSeries" ],
     [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html", "classNCTimeSeriesBoundary" ],

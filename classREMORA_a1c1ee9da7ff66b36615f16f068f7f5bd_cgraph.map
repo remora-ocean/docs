@@ -1,31 +1,33 @@
 <map id="REMORA::init_zeta_full_domain_from_netcdf" name="REMORA::init_zeta_full_domain_from_netcdf">
-<area shape="rect" id="Node000001" title="Full&#45;domain high res sea&#45;surface height data initialization from NetCDF file." alt="" coords="5,393,176,438"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#ae3d31fecc901585ca386040fdffe2a67" title="Average down from level lev+1 to lev in mf, including grow cells." alt="" coords="224,358,405,403"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,399,210,396,206,398,177,404"/>
-<area shape="rect" id="Node000007" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5c502b74b98d2e4f249f50d0d3eb73f4" title="helper function checking that a high&#45;resolution file covers the refined domain plus grow cells" alt="" coords="227,428,402,472"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="176,426,214,433,209,435,176,431"/>
-<area shape="rect" id="Node000011" href="$REMORA__NCFile_8H.html#a799ce47c137539766b397c4ca4334f81" title="The boxes, cell&#45;centered and with ghost cells, of every FAB this rank owns in each of mfs: the region..." alt="" coords="253,496,376,524"/>
-<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="130,435,175,459,225,482,243,491,238,491,223,487,173,464,130,441"/>
-<area shape="rect" id="Node000012" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a63d3c81ba917df943834a3977265e633" title="helper function to read high&#45;resolution full&#45;domain sea surface height from netcdf" alt="" coords="230,248,399,292"/>
-<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="125,390,267,298,265,303,128,395"/>
+<area shape="rect" id="Node000001" title="Full&#45;domain high res sea&#45;surface height data initialization from NetCDF file." alt="" coords="5,416,176,460"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#ae3d31fecc901585ca386040fdffe2a67" title="Average down from level lev+1 to lev in mf, including grow cells." alt="" coords="224,356,405,400"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,413,216,403,211,406,177,417"/>
+<area shape="rect" id="Node000007" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5c502b74b98d2e4f249f50d0d3eb73f4" title="helper function checking that a high&#45;resolution file covers the refined domain plus grow cells" alt="" coords="478,485,653,530"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="176,438,286,445,405,461,481,480,475,480,405,466,285,450,176,443"/>
+<area shape="rect" id="Node000011" href="$REMORA__NCFile_8H.html#a799ce47c137539766b397c4ca4334f81" title="The boxes, cell&#45;centered and with ghost cells, of every FAB this rank owns in each of mfs: the region..." alt="" coords="253,475,376,502"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="176,454,240,471,235,472,176,460"/>
+<area shape="rect" id="Node000012" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a63d3c81ba917df943834a3977265e633" title="helper function to read high&#45;resolution full&#45;domain sea surface height from netcdf" alt="" coords="230,245,399,290"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="119,413,272,296,272,302,123,417"/>
+<area shape="rect" id="Node000023" href="$REMORA__NCFile_8H.html#a3409d32c55596b7da85fc1eb53b6e7a8" title="Report the missing values found in a field read from a file: print how many land points were set to z..." alt="" coords="230,527,398,554"/>
+<area shape="poly" id="edge27_Node000001_Node000023" title=" " alt="" coords="127,458,173,486,225,511,246,522,240,521,223,516,171,490,126,463"/>
 <area shape="rect" id="Node000003" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="730,367,912,394"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,378,717,379,712,382,405,383"/>
-<area shape="rect" id="Node000004" href="$namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4" title=" " alt="" coords="471,298,660,343"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="405,356,458,346,453,348,406,361"/>
-<area shape="rect" id="Node000005" href="$namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b" title=" " alt="" coords="471,418,660,463"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="406,399,459,414,453,414,405,405"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,376,717,379,712,381,405,381"/>
+<area shape="rect" id="Node000004" href="$namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4" title=" " alt="" coords="471,296,660,340"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="405,354,458,343,453,345,406,359"/>
+<area shape="rect" id="Node000005" href="$namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b" title=" " alt="" coords="471,416,660,460"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="405,397,458,411,453,412,405,402"/>
 <area shape="rect" id="Node000006" href="$namespaceREMORAMaskedAvgDown.html#a8d164fe7492a284e4be5243428eee247" title=" " alt="" coords="726,418,916,463"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="661,438,713,440,708,441,661,443"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="661,436,713,439,708,440,661,441"/>
 <area shape="rect" id="Node000008" href="$classncutils_1_1NCFile.html#a8e04513f7fd62f322b30e2edec623de0" title=" " alt="" coords="982,397,1136,442"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="403,466,453,473,584,486,685,494,787,491,915,473,957,461,996,449,1001,448,959,466,916,478,787,497,685,499,583,491,453,478,402,471"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="654,503,778,495,847,486,915,473,993,449,998,448,916,478,848,491,779,500,654,509"/>
 <area shape="rect" id="Node000009" href="$classncutils_1_1NCFile.html#aec0e1a7f0f93f2f806c0a0abaae66423" title=" " alt="" coords="1404,380,1569,408"/>
 <area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1136,412,1392,399,1386,400,1137,417"/>
 <area shape="rect" id="Node000010" href="$classncutils_1_1NCFile.html#af2716d5bd568c6b56c0756a593e8378d" title="Open an existing file." alt="" coords="1202,355,1356,382"/>
 <area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1136,399,1198,387,1203,386,1137,404"/>
 <area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="1357,375,1391,382,1386,382,1357,381"/>
 <area shape="rect" id="Node000013" href="$REMORA__NCFile_8H.html#a6b98f5da511e2a91716b951d3659f025" title="Read the part of each variable that this rank needs, collectively." alt="" coords="453,213,678,241"/>
-<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="399,253,468,243,463,245,400,258"/>
-<area shape="poly" id="edge16_Node000013_Node000003" title=" " alt="" coords="604,239,643,258,680,284,696,302,704,320,712,336,728,352,738,360,733,359,725,356,708,339,699,322,691,305,677,288,640,263,604,244"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="399,251,462,243,457,245,400,256"/>
+<area shape="poly" id="edge16_Node000013_Node000003" title=" " alt="" coords="607,239,645,257,680,281,696,300,704,318,712,335,728,352,738,360,733,359,725,356,708,338,699,321,691,303,677,285,642,261,607,244"/>
 <area shape="rect" id="Node000014" href="$classNCReadSession.html#ac98b0b562cb68d813c6cff33a27587eb" title="Whether a session is open on this rank." alt="" coords="735,161,907,189"/>
 <area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="637,210,737,192,732,194,638,215"/>
 <area shape="rect" id="Node000016" href="$classNCReadSession.html#a74d912883427d6d84bc3d637d3236b78" title="The file, opened read&#45;only over comm the first time it is asked for." alt="" coords="745,213,897,241"/>
@@ -46,5 +48,5 @@
 <area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="889,239,978,260,973,260,889,244"/>
 <area shape="poly" id="edge19_Node000017_Node000010" title=" " alt="" coords="1095,290,1232,348,1227,348,1094,295"/>
 <area shape="rect" id="Node000021" href="$structncutils_1_1NCVar.html#ae0ab15dc4c1033271878c3bf5102f911" title="Number of array dimensions for this variable." alt="" coords="982,57,1136,85"/>
-<area shape="poly" id="edge25_Node000020_Node000021" title=" " alt="" coords="901,69,969,71,964,72,902,74"/>
+<area shape="poly" id="edge25_Node000020_Node000021" title=" " alt="" coords="901,69,969,70,964,72,902,74"/>
 </map>

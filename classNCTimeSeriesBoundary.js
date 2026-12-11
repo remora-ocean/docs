@@ -1,6 +1,6 @@
 var classNCTimeSeriesBoundary =
 [
-    [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html#af891b78de67b01453c3577c45942299f", null ],
+    [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html#ab017fe4956bc659c8fb331fd4816a5bd", null ],
     [ "add_tides", "classNCTimeSeriesBoundary.html#a82096251638ec083e0a185454a6a7acf", null ],
     [ "dat_interp", "classNCTimeSeriesBoundary.html#a8bb862f2b1aa05ab4f9f9534ffb32c24", null ],
     [ "Initialize", "classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63", null ],
@@ -10,6 +10,7 @@ var classNCTimeSeriesBoundary =
     [ "strip_box", "classNCTimeSeriesBoundary.html#a1b613532597151fdbd18491e02c347bd", null ],
     [ "update_interpolated_to_time", "classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb", null ],
     [ "var_names", "classNCTimeSeriesBoundary.html#a3838d0170d989e273d11b471bfc66f81", null ],
+    [ "zero_missing", "classNCTimeSeriesBoundary.html#a3a154dddf74c2a486c966e3a9649455e", null ],
     [ "bry_times", "classNCTimeSeriesBoundary.html#a2f0a4f7de11e6f6018a9b7f6b336e0d1", null ],
     [ "domain", "classNCTimeSeriesBoundary.html#ae24475b0f367f045b3821257bf5f9be7", null ],
     [ "field_name", "classNCTimeSeriesBoundary.html#a77260405cf9c3b04bff82c1cde2ac96c", null ],
@@ -26,6 +27,8 @@ var classNCTimeSeriesBoundary =
     [ "m_dat_interp", "classNCTimeSeriesBoundary.html#ab0338d52e205bac2bc319dc65f8c878b", null ],
     [ "m_geom", "classNCTimeSeriesBoundary.html#a8ca78813df73f0645f004c4818293cf7", null ],
     [ "m_lev", "classNCTimeSeriesBoundary.html#ac92b18b3a9482e01d913021b7eb9a894", null ],
+    [ "m_mskr", "classNCTimeSeriesBoundary.html#aafda8059e3a8784d6fd3798753c55ed2", null ],
+    [ "m_reported_missing", "classNCTimeSeriesBoundary.html#a102c29124508df22861c5f65c6c2a648", null ],
     [ "m_rx", "classNCTimeSeriesBoundary.html#adf3890ef58e8cf04e68ba2a55d493824", null ],
     [ "m_ry", "classNCTimeSeriesBoundary.html#a09dbc4ac0f047a57c8d29cefa61f6b0c", null ],
     [ "m_sides", "classNCTimeSeriesBoundary.html#ab6783c8b0f6fd30a22e86b835209639f", null ],

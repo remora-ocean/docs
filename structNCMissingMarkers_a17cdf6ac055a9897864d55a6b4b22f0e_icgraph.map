@@ -1,0 +1,17 @@
+<map id="NCMissingMarkers::is_missing" name="NCMissingMarkers::is_missing">
+<area shape="rect" id="Node000001" title="Whether v is missing. Compared in Real, as the data are stored." alt="" coords="907,44,1068,89"/>
+<area shape="rect" id="Node000002" href="$structNCLocalFab.html#ab84ab4f2f1ee0419bd8a3fb32c25eb4f" title="copy_to that sets a value the file marks as missing (NCMissingMarkers) to zero, as ROMS does on readi..." alt="" coords="693,9,849,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="889,51,849,47,849,41,894,51"/>
+<area shape="rect" id="Node000006" href="$classNCTimeSeriesBoundary.html#a3a154dddf74c2a486c966e3a9649455e" title="Set the missing values (NCMissingMarkers) in a level&#45;0 strip to zero, and count those next to this ra..." alt="" coords="683,79,859,123"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="894,81,859,90,859,84,889,82"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeries.html#a297437358973471709cbec9de11a24bb" title="Read in data from file at time index itime and fill into mf." alt="" coords="472,8,623,53"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="675,31,623,33,623,28,681,31"/>
+<area shape="rect" id="Node000004" href="$classNCTimeSeries.html#af31ecafe5c95ce1b3a0d1da2f3606853" title="Interpolate the records around l_time, the time within the series, into mf_interp_lev0,..." alt="" coords="220,5,412,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="454,30,413,31,412,26,460,29"/>
+<area shape="rect" id="Node000005" href="$classNCTimeSeries.html#adf5aedc7963f0a326084362439be00a8" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="5,5,172,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="202,29,173,30,172,25,207,27"/>
+<area shape="rect" id="Node000007" href="$classNCTimeSeriesBoundary.html#a6ebf3f5cebba426a40653796807157ef" title="Read in data from file at time index itime and fill into mf." alt="" coords="460,79,635,123"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="665,101,636,104,636,98,671,101"/>
+<area shape="rect" id="Node000008" href="$classNCTimeSeriesBoundary.html#a3c152f0a4cef6e25c049c844ec120ecb" title="Calculate interpolated values at time, in seconds on the model clock, reading in data as necessary...." alt="" coords="228,74,404,136"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="442,103,404,106,404,101,447,103"/>
+</map>

@@ -1,9 +1,9 @@
 var REMORA__init__from__netcdf_8cpp =
 [
     [ "check_hires_dims_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a5c502b74b98d2e4f249f50d0d3eb73f4", null ],
-    [ "init_biology_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#aeac4605f88ae5f2895ace496f20733ae", null ],
-    [ "init_scalar_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a8f9285ab8d575e4a2414b751e97f5a00", null ],
-    [ "init_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#ad4365805539a2be2a4599d21062a5f3f", null ],
+    [ "init_biology_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a005819fd49543c688e1c4b3aad6a69e4", null ],
+    [ "init_scalar_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a32b8c04b22b0a0b8bdba7de5d87b2f6b", null ],
+    [ "init_state_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a65de35ec3b74d87dabfa9fc65a1cf867", null ],
     [ "read_bathymetry_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#aad104248e3cd42ec26eea1bfede7e3eb", null ],
     [ "read_bathymetry_full_domain_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a5bbd9bba762cd0f6e2b0bddec40794c8", null ],
     [ "read_biology_from_netcdf", "REMORA__init__from__netcdf_8cpp.html#a66213847366a71d26ddeecc68ecf329b", null ],

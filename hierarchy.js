@@ -40,6 +40,8 @@ var hierarchy =
     [ "ncutils::NCFile", "classncutils_1_1NCFile.html", null ],
     [ "REMORA::NCHistoryFile", "structREMORA_1_1NCHistoryFile.html", null ],
     [ "NCLocalFab", "structNCLocalFab.html", null ],
+    [ "NCMissingCount", "structNCMissingCount.html", null ],
+    [ "NCMissingMarkers", "structNCMissingMarkers.html", null ],
     [ "NCReadSession", "classNCReadSession.html", null ],
     [ "NCTimeSeries", "classNCTimeSeries.html", null ],
     [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html", null ],

@@ -1,0 +1,7 @@
+<map id="NCTimeSeriesBoundary::zero_missing" name="NCTimeSeriesBoundary::zero_missing">
+<area shape="rect" id="Node000001" title="Set the missing values (NCMissingMarkers) in a level&#45;0 strip to zero, and count those next to this ra..." alt="" coords="5,36,181,81"/>
+<area shape="rect" id="Node000002" href="$structNCMissingMarkers.html#a17cdf6ac055a9897864d55a6b4b22f0e" title="Whether v is missing. Compared in Real, as the data are stored." alt="" coords="229,5,390,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,43,216,41,211,42,182,48"/>
+<area shape="rect" id="Node000003" href="$REMORA__NCFile_8H.html#a981a5114ac2ab134fe2a078e370174b8" title="Whether point (i,j) of a field is over water, by the rho&#45;point mask mskr. A u point (sx = 1) or v poi..." alt="" coords="249,74,370,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,68,236,77,231,78,181,73"/>
+</map>

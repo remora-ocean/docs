@@ -1,11 +1,13 @@
 <map id="REMORA::init_scalars_full_domain_from_netcdf" name="REMORA::init_scalars_full_domain_from_netcdf">
-<area shape="rect" id="Node000001" title="Full&#45;domain high&#45;res passive (dye) scalar initialization from NetCDF file." alt="" coords="5,65,197,110"/>
-<area shape="rect" id="Node000002" href="$REMORA__init__from__netcdf_8cpp.html#a8f9285ab8d575e4a2414b751e97f5a00" title="helper function to initialize passive (dye) scalar state from netcdf" alt="" coords="255,5,422,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,62,243,51,238,54,193,67"/>
+<area shape="rect" id="Node000001" title="Full&#45;domain high&#45;res passive (dye) scalar initialization from NetCDF file." alt="" coords="5,96,197,141"/>
+<area shape="rect" id="Node000002" href="$REMORA__init__from__netcdf_8cpp.html#a32b8c04b22b0a0b8bdba7de5d87b2f6b" title="helper function to initialize passive (dye) scalar state from netcdf" alt="" coords="255,5,422,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,93,244,60,264,55,259,57,246,65,161,98"/>
 <area shape="rect" id="Node000004" href="$REMORA__NCFile_8H.html#a799ce47c137539766b397c4ca4334f81" title="The boxes, cell&#45;centered and with ghost cells, of every FAB this rank owns in each of mfs: the region..." alt="" coords="277,74,400,102"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="197,85,264,87,259,88,197,90"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,103,264,96,260,99,198,109"/>
 <area shape="rect" id="Node000005" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a72e9665582337ba75842a3c202046b14" title="helper function for reading in full domain high&#45;resolution initial passive (dye) scalar data from net..." alt="" coords="245,125,432,170"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="192,108,235,121,230,121,192,113"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="197,128,232,134,227,135,197,133"/>
+<area shape="rect" id="Node000006" href="$REMORA__NCFile_8H.html#a3409d32c55596b7da85fc1eb53b6e7a8" title="Report the missing values found in a field read from a file: print how many land points were set to z..." alt="" coords="254,194,422,222"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="149,139,246,180,267,189,262,189,244,185,148,144"/>
 <area shape="rect" id="Node000003" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="480,14,662,42"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,25,467,27,462,28,422,30"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,25,467,27,462,28,423,30"/>
 </map>

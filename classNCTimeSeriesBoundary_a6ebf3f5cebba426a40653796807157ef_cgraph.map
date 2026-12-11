@@ -1,16 +1,25 @@
 <map id="NCTimeSeriesBoundary::read_in_at_time" name="NCTimeSeriesBoundary::read_in_at_time">
-<area shape="rect" id="Node000001" title="Read in data from file at time index itime and fill into mf." alt="" coords="5,49,181,94"/>
+<area shape="rect" id="Node000001" title="Read in data from file at time index itime and fill into mf." alt="" coords="5,125,181,170"/>
 <area shape="rect" id="Node000002" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="229,5,411,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,49,244,36,239,38,182,54"/>
-<area shape="rect" id="Node000003" href="$REMORA__NCFile_8H.html#a3e720d7f1573b1b0c7cb9a0b7b8bb871" title="Read in data from netcdf file and save to data arrays." alt="" coords="256,57,384,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,69,243,70,238,72,181,74"/>
-<area shape="rect" id="Node000007" href="$classNCTimeSeriesBoundary.html#a3838d0170d989e273d11b471bfc66f81" title="The file variables read, one per side in m_sides and in that order." alt="" coords="232,109,408,154"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="180,91,220,104,215,104,180,97"/>
-<area shape="rect" id="Node000004" href="$classncutils_1_1NCFile.html#a8e04513f7fd62f322b30e2edec623de0" title=" " alt="" coords="459,49,613,94"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="384,69,446,71,441,72,384,74"/>
-<area shape="rect" id="Node000005" href="$classncutils_1_1NCFile.html#aec0e1a7f0f93f2f806c0a0abaae66423" title=" " alt="" coords="864,57,1028,85"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="613,69,851,71,846,71,614,74"/>
-<area shape="rect" id="Node000006" href="$classncutils_1_1NCFile.html#af2716d5bd568c6b56c0756a593e8378d" title="Open an existing file." alt="" coords="661,83,816,110"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="614,78,649,85,644,85,614,83"/>
-<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="816,84,845,83,851,83,816,90"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,123,168,86,227,49,259,37,254,40,230,54,171,90,123,126"/>
+<area shape="rect" id="Node000003" href="$classncutils_1_1NCFile.html#a8e04513f7fd62f322b30e2edec623de0" title=" " alt="" coords="462,73,617,118"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,122,182,105,228,93,284,85,341,82,449,85,444,87,342,87,285,90,229,98,184,110,142,126"/>
+<area shape="rect" id="Node000006" href="$REMORA__NCFile_8H.html#a3e720d7f1573b1b0c7cb9a0b7b8bb871" title="Read in data from netcdf file and save to data arrays." alt="" coords="256,107,384,134"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="180,134,243,128,238,131,182,139"/>
+<area shape="rect" id="Node000007" href="$REMORA__NCFile_8H.html#a3409d32c55596b7da85fc1eb53b6e7a8" title="Report the missing values found in a field read from a file: print how many land points were set to z..." alt="" coords="236,159,404,186"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="180,154,222,160,218,162,182,160"/>
+<area shape="rect" id="Node000008" href="$classNCTimeSeriesBoundary.html#a3838d0170d989e273d11b471bfc66f81" title="The file variables read, one per side in m_sides and in that order." alt="" coords="232,210,408,255"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="154,167,247,203,242,205,154,173"/>
+<area shape="rect" id="Node000009" href="$classNCTimeSeriesBoundary.html#a3a154dddf74c2a486c966e3a9649455e" title="Set the missing values (NCMissingMarkers) in a level&#45;0 strip to zero, and count those next to this ra..." alt="" coords="232,280,408,324"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="115,167,166,216,197,242,230,265,240,272,235,272,227,269,194,246,162,220,114,172"/>
+<area shape="rect" id="Node000004" href="$classncutils_1_1NCFile.html#aec0e1a7f0f93f2f806c0a0abaae66423" title=" " alt="" coords="871,81,1035,109"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="617,93,858,94,852,96,618,98"/>
+<area shape="rect" id="Node000005" href="$classncutils_1_1NCFile.html#af2716d5bd568c6b56c0756a593e8378d" title="Open an existing file." alt="" coords="668,107,823,134"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="617,102,656,109,650,109,617,107"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="823,108,858,107,852,108,824,114"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="383,111,449,105,444,107,385,116"/>
+<area shape="rect" id="Node000010" href="$structNCMissingMarkers.html#a17cdf6ac055a9897864d55a6b4b22f0e" title="Whether v is missing. Compared in Real, as the data are stored." alt="" coords="459,249,620,294"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="407,287,441,285,446,284,408,292"/>
+<area shape="rect" id="Node000011" href="$REMORA__NCFile_8H.html#a981a5114ac2ab134fe2a078e370174b8" title="Whether point (i,j) of a field is over water, by the rho&#45;point mask mskr. A u point (sx = 1) or v poi..." alt="" coords="480,317,600,345"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="408,311,467,321,461,321,407,316"/>
 </map>

@@ -4,6 +4,8 @@ var REMORA__NCFile_8H =
     [ "NCReadSession", "classNCReadSession.html", "classNCReadSession" ],
     [ "NCReadSession::Entry", "structNCReadSession_1_1Entry.html", "structNCReadSession_1_1Entry" ],
     [ "NCReadSession::State", "structNCReadSession_1_1State.html", "structNCReadSession_1_1State" ],
+    [ "NCMissingMarkers", "structNCMissingMarkers.html", "structNCMissingMarkers" ],
+    [ "NCMissingCount", "structNCMissingCount.html", "structNCMissingCount" ],
     [ "NCLocalFab", "structNCLocalFab.html", "structNCLocalFab" ],
     [ "NCRegion", "REMORA__NCFile_8H.html#a9aae9b2d6bde40a2fc5442d63582d26b", null ],
     [ "PlaneVector", "REMORA__NCFile_8H.html#a60014a8d74bed0d5ae984e600c68dc85", null ],
@@ -23,9 +25,12 @@ var REMORA__NCFile_8H =
     [ "nc_local_region", "REMORA__NCFile_8H.html#af37eff900abcf93c768603a22076bab8", null ],
     [ "nc_local_region", "REMORA__NCFile_8H.html#a799ce47c137539766b397c4ca4334f81", null ],
     [ "nc_local_region", "REMORA__NCFile_8H.html#ab271d17b993e1e09487ad7ba83d7a648", null ],
+    [ "nc_mask_on_layout", "REMORA__NCFile_8H.html#ab4a300eff488135a4f64dfa48a9dccad", null ],
+    [ "nc_water_point", "REMORA__NCFile_8H.html#a981a5114ac2ab134fe2a078e370174b8", null ],
     [ "QueryNetCDFHasVars", "REMORA__NCFile_8H.html#a4249e844e315ed3cb1e750d3798a7baf", null ],
     [ "QueryNetCDFVarAttrStr", "REMORA__NCFile_8H.html#aa6354e0acb3f047d2772642bc3d5c06f", null ],
     [ "ReadNetCDFFile", "REMORA__NCFile_8H.html#a3e720d7f1573b1b0c7cb9a0b7b8bb871", null ],
     [ "ReadNetCDFTimeOffsetDays", "REMORA__NCFile_8H.html#aaa5a20305e771e7b0e25ee04fceb9781", null ],
-    [ "ReadNetCDFVarAttrStr", "REMORA__NCFile_8H.html#af8eb0b5eb41bbbf48a6dbced8cd0d6ea", null ]
+    [ "ReadNetCDFVarAttrStr", "REMORA__NCFile_8H.html#af8eb0b5eb41bbbf48a6dbced8cd0d6ea", null ],
+    [ "report_missing_values", "REMORA__NCFile_8H.html#a3409d32c55596b7da85fc1eb53b6e7a8", null ]
 ];
