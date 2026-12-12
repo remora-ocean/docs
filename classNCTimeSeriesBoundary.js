@@ -1,6 +1,6 @@
 var classNCTimeSeriesBoundary =
 [
-    [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html#ab017fe4956bc659c8fb331fd4816a5bd", null ],
+    [ "NCTimeSeriesBoundary", "classNCTimeSeriesBoundary.html#ae5065e29608496b239920bb939cbd6aa", null ],
     [ "add_tides", "classNCTimeSeriesBoundary.html#a82096251638ec083e0a185454a6a7acf", null ],
     [ "dat_interp", "classNCTimeSeriesBoundary.html#a8bb862f2b1aa05ab4f9f9534ffb32c24", null ],
     [ "Initialize", "classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63", null ],
@@ -27,7 +27,7 @@ var classNCTimeSeriesBoundary =
     [ "m_dat_interp", "classNCTimeSeriesBoundary.html#ab0338d52e205bac2bc319dc65f8c878b", null ],
     [ "m_geom", "classNCTimeSeriesBoundary.html#a8ca78813df73f0645f004c4818293cf7", null ],
     [ "m_lev", "classNCTimeSeriesBoundary.html#ac92b18b3a9482e01d913021b7eb9a894", null ],
-    [ "m_mskr", "classNCTimeSeriesBoundary.html#aafda8059e3a8784d6fd3798753c55ed2", null ],
+    [ "m_mskr", "classNCTimeSeriesBoundary.html#aa9f633680032745ccd6c87c3ce1f1820", null ],
     [ "m_reported_missing", "classNCTimeSeriesBoundary.html#a102c29124508df22861c5f65c6c2a648", null ],
     [ "m_rx", "classNCTimeSeriesBoundary.html#adf3890ef58e8cf04e68ba2a55d493824", null ],
     [ "m_ry", "classNCTimeSeriesBoundary.html#a09dbc4ac0f047a57c8d29cefa61f6b0c", null ],
