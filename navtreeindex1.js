@@ -21,6 +21,7 @@ var NAVTREEINDEX1 =
 "REMORA__InitAnalyticBathymetry__CoupleToERF_8H.html#a8a679062f388e820893598db05e40897":[3,0,0,5,3,1],
 "REMORA__InitAnalyticBathymetry__CoupleToERF_8H_source.html":[3,0,0,5,3],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html":[3,0,0,5,4],
+"REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a02d1471b21179240cacead6dde1e941b":[3,0,0,5,4,10],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a0544c3fe466e421738dae463968b70ba":[3,0,0,5,4,8],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a0ec6c7dc246d4555d185e69255b8189d":[3,0,0,5,4,5],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a12f5e9241fca7bd0a4898fde6e1c461d":[3,0,0,5,4,1],
@@ -29,6 +30,7 @@ var NAVTREEINDEX1 =
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a5e0c3ce5d39f0211898d0c90775ea002":[3,0,0,5,4,3],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a66adf2fe2df8c7e124123e3e0327213a":[3,0,0,5,4,0],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a7994805c4eda86a0e81b91ab38bab3f7":[3,0,0,5,4,9],
+"REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a9bcb1c3b74e7f2c219d9c58aa5a71bce":[3,0,0,5,4,11],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#ab3fa4c99a50f1243bf94c01124a17b0d":[3,0,0,5,4,2],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#af933472eaf102220549e29b229aab4a3":[3,0,0,5,4,6],
 "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H_source.html":[3,0,0,5,4],
@@ -137,6 +139,7 @@ var NAVTREEINDEX1 =
 "REMORA__InitAnalyticHMix__Upwelling__ML_8H.html#a2bbed4aad1c3a2edce2da60d5e2f23bb":[3,0,0,5,23,0],
 "REMORA__InitAnalyticHMix__Upwelling__ML_8H_source.html":[3,0,0,5,23],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html":[3,0,0,5,24],
+"REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a02d1471b21179240cacead6dde1e941b":[3,0,0,5,24,19],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a0d5622ed44115e7ffa777956e159b78b":[3,0,0,5,24,2],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a3ce988c160efcf7751e165dc57d0dd0a":[3,0,0,5,24,9],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a3d480c71a8d13543a4a79124b1b694e5":[3,0,0,5,24,11],
@@ -145,6 +148,7 @@ var NAVTREEINDEX1 =
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a650bb857649ef8d5894d632c5e976dad":[3,0,0,5,24,0],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a8d7e5de99ceed96f633ac321a6e22bc9":[3,0,0,5,24,16],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a8f51e2d520717d99a11e187e759d898a":[3,0,0,5,24,7],
+"REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a9bcb1c3b74e7f2c219d9c58aa5a71bce":[3,0,0,5,24,20],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#aabec0c5c19285ffa57ba374c76fbbba8":[3,0,0,5,24,18],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#ab67d0fd6cde11eaf467ea1191054cd6f":[3,0,0,5,24,8],
 "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#ab907babafa5e96b51d0dba662fbc2f58":[3,0,0,5,24,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX1 =
 "REMORA__InitAnalyticProb__DoublyPeriodic_8H.html#ade2a0e6d3b4be87f76ca850f1f594add":[3,0,0,5,31,9],
 "REMORA__InitAnalyticProb__DoublyPeriodic_8H_source.html":[3,0,0,5,31],
 "REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html":[3,0,0,5,32],
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a030282eee99c8d4edae8d18fe6de0dc4":[3,0,0,5,32,6],
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a055aef9870fdf5d505cc9ad2d0d861c4":[3,0,0,5,32,7],
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a0e309d9162590f5d8287ae33be5c24ff":[3,0,0,5,32,8],
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a3686b9abefe6dda622283bf7109e68fe":[3,0,0,5,32,14],
-"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a4139ec2cb9adc19d00e1e6a1750784a1":[3,0,0,5,32,3]
+"REMORA__InitAnalyticProb__ParticleAdvectionFlat_8H.html#a030282eee99c8d4edae8d18fe6de0dc4":[3,0,0,5,32,6]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX12 =
 {
+"structSolverChoice.html#a373803192d4c24549bfd64c2dfc3665a":[2,0,40,69],
+"structSolverChoice.html#a392dd1d04303f73c434ffc006af2c530":[2,0,40,58],
+"structSolverChoice.html#a3a0b717e880c818de989b2e92c199d34":[2,0,40,25],
+"structSolverChoice.html#a3aa75ac02590ba155d7fa0d1df503b65":[2,0,40,92],
+"structSolverChoice.html#a3cbf8a14e4d8ede8a070e70e708d8aea":[2,0,40,32],
+"structSolverChoice.html#a4171d60125b56fa53204a2e7bf8d32b1":[2,0,40,142],
+"structSolverChoice.html#a43068d94d2cc65d46c4835916a4d6ef3":[2,0,40,35],
 "structSolverChoice.html#a45cf7364024323178dd5f67d3996e9ef":[2,0,40,131],
 "structSolverChoice.html#a463d48573b77633b1bc48bd698152a98":[2,0,40,50],
 "structSolverChoice.html#a472eba1016f168f3d74f792412b32e7d":[2,0,40,148],
@@ -242,12 +249,5 @@ var NAVTREEINDEX12 =
 "structncutils_1_1NCVar.html#a5e0faf29e5bd0e5a89b023dfcf590b86":[2,0,5,2,13],
 "structncutils_1_1NCVar.html#a633d3ddae34f09ce48a114f30a8bffdf":[1,0,28,2,4],
 "structncutils_1_1NCVar.html#a633d3ddae34f09ce48a114f30a8bffdf":[2,0,5,2,4],
-"structncutils_1_1NCVar.html#a69c358988ebdd589d7e465ca6a5f07e9":[1,0,28,2,44],
-"structncutils_1_1NCVar.html#a69c358988ebdd589d7e465ca6a5f07e9":[2,0,5,2,44],
-"structncutils_1_1NCVar.html#a6bea98f3905a4cd57dfe20775a3b410d":[1,0,28,2,14],
-"structncutils_1_1NCVar.html#a6bea98f3905a4cd57dfe20775a3b410d":[2,0,5,2,14],
-"structncutils_1_1NCVar.html#a720f935c1949f56e31eb057dbc1e7ea6":[1,0,28,2,20],
-"structncutils_1_1NCVar.html#a720f935c1949f56e31eb057dbc1e7ea6":[2,0,5,2,20],
-"structncutils_1_1NCVar.html#a72558ae45f30bed210d68c26ec57cb13":[1,0,28,2,45],
-"structncutils_1_1NCVar.html#a72558ae45f30bed210d68c26ec57cb13":[2,0,5,2,45]
+"structncutils_1_1NCVar.html#a69c358988ebdd589d7e465ca6a5f07e9":[1,0,28,2,44]
 };

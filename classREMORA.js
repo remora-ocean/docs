@@ -190,6 +190,7 @@ var classREMORA =
     [ "mask_arrays_for_write", "classREMORA.html#a81cc67c1d9d130d134ec352df04b99bb", null ],
     [ "max_gravity_wave_rate", "classREMORA.html#a95a9c76ca00341bf7fc795a0518347d7", null ],
     [ "model_time", "classREMORA.html#ae961006ec86eda2d7dd6496c3bbd4486", null ],
+    [ "needs_nudg_coeff", "classREMORA.html#a56e869a85b9fe47949f9d80d2be47dea", null ],
     [ "netcdf_plot_path", "classREMORA.html#a007d0cbaf560e30af5aa9ad8f2ec9a0a", null ],
     [ "netcdf_subdomain", "classREMORA.html#af9469d456aa3da880eadab5ab42d39d0", null ],
     [ "netcdf_subdomain_has_gaps", "classREMORA.html#a5444ee7ea87d0eaef2ec026c41776909", null ],

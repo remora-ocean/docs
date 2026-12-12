@@ -18,5 +18,7 @@ var REMORA__InitAnalyticMasks__DogboneAnalytic_8H =
     [ "mask_y_hi", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#acee7a467abb5692c94bbe993d82027ad", null ],
     [ "mask_y_lo", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a8d7e5de99ceed96f633ac321a6e22bc9", null ],
     [ "ring_x", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#ace71000d0e18bd5f253a4edf4ae85ed1", null ],
-    [ "ring_y", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#aabec0c5c19285ffa57ba374c76fbbba8", null ]
+    [ "ring_y", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#aabec0c5c19285ffa57ba374c76fbbba8", null ],
+    [ "xlo", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a02d1471b21179240cacead6dde1e941b", null ],
+    [ "ylo", "REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#a9bcb1c3b74e7f2c219d9c58aa5a71bce", null ]
 ];

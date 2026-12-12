@@ -109,6 +109,8 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:af9913ed40bcb0ccf6257c6727b2960b0" id="r_af9913ed40bcb0ccf6257c6727b2960b0"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9913ed40bcb0ccf6257c6727b2960b0">dx</a> = geom.CellSize(0)</td></tr>
 <tr class="memitem:a3d480c71a8d13543a4a79124b1b694e5" id="r_a3d480c71a8d13543a4a79124b1b694e5"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d480c71a8d13543a4a79124b1b694e5">dy</a> = geom.CellSize(1)</td></tr>
+<tr class="memitem:a02d1471b21179240cacead6dde1e941b" id="r_a02d1471b21179240cacead6dde1e941b"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02d1471b21179240cacead6dde1e941b">xlo</a> = geom.ProbLo(0)</td></tr>
+<tr class="memitem:a9bcb1c3b74e7f2c219d9c58aa5a71bce" id="r_a9bcb1c3b74e7f2c219d9c58aa5a71bce"><td class="memItemLeft" align="right" valign="top">const Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bcb1c3b74e7f2c219d9c58aa5a71bce">ylo</a> = geom.ProbLo(1)</td></tr>
 <tr class="memitem:a61a4ef69ee0475c797def3b7f5765679" id="r_a61a4ef69ee0475c797def3b7f5765679"><td class="memItemLeft" align="right" valign="top">Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61a4ef69ee0475c797def3b7f5765679">mask_x_lo</a> = Real(2800.0)</td></tr>
 <tr class="memitem:add4d5e36810327bc06164b94d47b2447" id="r_add4d5e36810327bc06164b94d47b2447"><td class="memItemLeft" align="right" valign="top">Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add4d5e36810327bc06164b94d47b2447">mask_x_hi</a> = Real(5600.0)</td></tr>
 <tr class="memitem:a8d7e5de99ceed96f633ac321a6e22bc9" id="r_a8d7e5de99ceed96f633ac321a6e22bc9"><td class="memItemLeft" align="right" valign="top">Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d7e5de99ceed96f633ac321a6e22bc9">mask_y_lo</a> = Real(250.0)</td></tr>
@@ -136,7 +138,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">33</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">35</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
 </div>
 </div>
@@ -345,9 +347,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00029">29</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00031">31</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__advance__2d_8cpp_source.html#l00604">REMORA::advance_2d()</a>, <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01494">REMORA::cf_ghost_band()</a>, <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00310">REMORA::gls_corrector()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00048">REMORA::gls_prestep()</a>, <a class="el" href="REMORA__kpp_8cpp_source.html#l00016">REMORA::kpp_vmix()</a>, <a class="el" href="REMORA__PC__Utils_8cpp_source.html#l00026">REMORAPC::massDensity()</a>, <a class="el" href="REMORA__prestep__t__advection_8cpp_source.html#l00030">REMORA::prestep_t_advection()</a>, <a class="el" href="REMORA__rhs__t__3d_8cpp_source.html#l00028">REMORA::rhs_t_3d()</a>, <a class="el" href="REMORA__rhs__uv__3d_8cpp_source.html#l00028">REMORA::rhs_uv_3d()</a>, and <a class="el" href="REMORA__update__massflux__3d_8cpp_source.html#l00022">REMORA::update_massflux_3d()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__advance__2d_8cpp_source.html#l00604">REMORA::advance_2d()</a>, <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01494">REMORA::cf_ghost_band()</a>, <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00310">REMORA::gls_corrector()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00048">REMORA::gls_prestep()</a>, <a class="el" href="REMORA__kpp_8cpp_source.html#l00016">REMORA::kpp_vmix()</a>, <a class="el" href="REMORA__PC__Utils_8cpp_source.html#l00026">REMORAPC::massDensity()</a>, <a class="el" href="REMORA__prestep__t__advection_8cpp_source.html#l00030">REMORA::prestep_t_advection()</a>, <a class="el" href="REMORA__rhs__t__3d_8cpp_source.html#l00028">REMORA::rhs_t_3d()</a>, <a class="el" href="REMORA__rhs__uv__3d_8cpp_source.html#l00028">REMORA::rhs_uv_3d()</a>, and <a class="el" href="REMORA__update__massflux__3d_8cpp_source.html#l00022">REMORA::update_massflux_3d()</a>.</p>
 
 </div>
 </div>
@@ -363,7 +365,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00028">28</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00030">30</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="REMORA__advance__2d_8cpp_source.html#l00604">REMORA::advance_2d()</a>, <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01494">REMORA::cf_ghost_band()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00310">REMORA::gls_corrector()</a>, <a class="el" href="REMORA__gls_8cpp_source.html#l00048">REMORA::gls_prestep()</a>, <a class="el" href="REMORA__kpp_8cpp_source.html#l00016">REMORA::kpp_vmix()</a>, <a class="el" href="REMORA__PC__Utils_8cpp_source.html#l00026">REMORAPC::massDensity()</a>, <a class="el" href="REMORA__prestep__t__advection_8cpp_source.html#l00030">REMORA::prestep_t_advection()</a>, <a class="el" href="REMORA__rhs__t__3d_8cpp_source.html#l00028">REMORA::rhs_t_3d()</a>, <a class="el" href="REMORA__rhs__uv__3d_8cpp_source.html#l00028">REMORA::rhs_uv_3d()</a>, and <a class="el" href="REMORA__update__massflux__3d_8cpp_source.html#l00022">REMORA::update_massflux_3d()</a>.</p>
 
@@ -381,9 +383,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00027">27</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00029">29</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01547">REMORA::cf_2d_interior()</a>, <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01494">REMORA::cf_ghost_band()</a>, <a class="el" href="REMORA__Plotfile_8cpp_source.html#l01543">REMORA::compute_omega_and_w()</a>, <a class="el" href="REMORA_8cpp_source.html#l02214">REMORA::init_only()</a>, <a class="el" href="REMORA_8cpp_source.html#l01258">REMORA::inject_mask_outside_domain()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00480">REMORA::level0_refine_footprint()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00771">REMORA::set_dry_ghost_cells()</a>, <a class="el" href="REMORA__make__new__level_8cpp_source.html#l01317">REMORA::set_grid_coords_by_summing_widths()</a>, and <a class="el" href="REMORA__NCTimeSeriesBoundary_8cpp_source.html#l00512">NCTimeSeriesBoundary::strip_box()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01547">REMORA::cf_2d_interior()</a>, <a class="el" href="REMORA__advance__2d_8cpp_source.html#l01494">REMORA::cf_ghost_band()</a>, <a class="el" href="REMORA__Plotfile_8cpp_source.html#l01543">REMORA::compute_omega_and_w()</a>, <a class="el" href="REMORA_8cpp_source.html#l02214">REMORA::init_only()</a>, <a class="el" href="REMORA_8cpp_source.html#l01258">REMORA::inject_mask_outside_domain()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00480">REMORA::level0_refine_footprint()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00771">REMORA::set_dry_ghost_cells()</a>, <a class="el" href="REMORA__make__new__level_8cpp_source.html#l01329">REMORA::set_grid_coords_by_summing_widths()</a>, and <a class="el" href="REMORA__NCTimeSeriesBoundary_8cpp_source.html#l00512">NCTimeSeriesBoundary::strip_box()</a>.</p>
 
 </div>
 </div>
@@ -401,7 +403,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00006">6</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__advance__3d_8cpp_source.html#l00036">REMORA::advance_3d()</a>, <a class="el" href="REMORA__Plotfile_8cpp_source.html#l00052">fill_nodal_xy_displacement()</a>, <a class="el" href="REMORA__InitAnalyticProb__Advection_8H_source.html#l00018">for()</a>, <a class="el" href="REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H_source.html#l00022">for()</a>, <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>, <a class="el" href="REMORA__InitAnalyticGridScale__BoundaryLayer_8H_source.html#l00018">for()</a>, <a class="el" href="REMORA__PC__Init_8cpp_source.html#l00068">REMORAPC::initializeParticlesUniformDistributionInBox()</a>, <a class="el" href="REMORA__LatLonRegrid_8cpp_source.html#l00527">LatLonRegrid::interpolate()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00480">REMORA::level0_refine_footprint()</a>, <a class="el" href="REMORA__Tagging_8cpp_source.html#l00579">REMORA::refinement_criteria_setup()</a>, <a class="el" href="REMORA__NCPlotFile_8cpp_source.html#l00435">REMORA::WriteNCPlotFile_which()</a>, and <a class="el" href="REMORA__Plotfile_8cpp_source.html#l00104">REMORA::WritePlotFile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__advance__3d_8cpp_source.html#l00036">REMORA::advance_3d()</a>, <a class="el" href="REMORA__Plotfile_8cpp_source.html#l00052">fill_nodal_xy_displacement()</a>, <a class="el" href="REMORA__InitAnalyticProb__Advection_8H_source.html#l00018">for()</a>, <a class="el" href="REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H_source.html#l00024">for()</a>, <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>, <a class="el" href="REMORA__InitAnalyticGridScale__BoundaryLayer_8H_source.html#l00018">for()</a>, <a class="el" href="REMORA__PC__Init_8cpp_source.html#l00068">REMORAPC::initializeParticlesUniformDistributionInBox()</a>, <a class="el" href="REMORA__LatLonRegrid_8cpp_source.html#l00527">LatLonRegrid::interpolate()</a>, <a class="el" href="REMORA__land__layout_8cpp_source.html#l00480">REMORA::level0_refine_footprint()</a>, <a class="el" href="REMORA__Tagging_8cpp_source.html#l00579">REMORA::refinement_criteria_setup()</a>, <a class="el" href="REMORA__NCPlotFile_8cpp_source.html#l00435">REMORA::WriteNCPlotFile_which()</a>, and <a class="el" href="REMORA__Plotfile_8cpp_source.html#l00104">REMORA::WritePlotFile()</a>.</p>
 
 </div>
 </div>
@@ -433,7 +435,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00025">25</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00027">27</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a0d5622ed44115e7ffa777956e159b78b">query()</a>.</p>
 
@@ -451,9 +453,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00014">14</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00016">16</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>, and <a class="el" href="#ab907babafa5e96b51d0dba662fbc2f58">query()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>, and <a class="el" href="#ab907babafa5e96b51d0dba662fbc2f58">query()</a>.</p>
 
 </div>
 </div>
@@ -469,9 +471,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00013">13</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00015">15</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>, and <a class="el" href="#af1a167d5051facaffe3b7213e3885950">query()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>, and <a class="el" href="#af1a167d5051facaffe3b7213e3885950">query()</a>.</p>
 
 </div>
 </div>
@@ -487,9 +489,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00016">16</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00018">18</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>, and <a class="el" href="#acb16a254e84f93d54cb0349e5e706fc1">query()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>, and <a class="el" href="#acb16a254e84f93d54cb0349e5e706fc1">query()</a>.</p>
 
 </div>
 </div>
@@ -505,7 +507,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00015">15</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00017">17</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#afc5d707ddd180f0a78232f38bbedc08d">query()</a>.</p>
 
@@ -523,9 +525,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00030">30</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00032">32</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>.</p>
 
 </div>
 </div>
@@ -541,9 +543,41 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00031">31</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">33</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA_8cpp_source.html#l01000">REMORA::extrapolate_metric_to_physical_boundaries()</a>, and <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00033">for()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA_8cpp_source.html#l01000">REMORA::extrapolate_metric_to_physical_boundaries()</a>, and <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00035">for()</a>.</p>
+
+</div>
+</div>
+<a id="a02d1471b21179240cacead6dde1e941b" name="a02d1471b21179240cacead6dde1e941b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02d1471b21179240cacead6dde1e941b">&#9670;&#160;</a></span>xlo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Real xlo = geom.ProbLo(0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00008">8</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
+
+</div>
+</div>
+<a id="a9bcb1c3b74e7f2c219d9c58aa5a71bce" name="a9bcb1c3b74e7f2c219d9c58aa5a71bce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bcb1c3b74e7f2c219d9c58aa5a71bce">&#9670;&#160;</a></span>ylo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const Real ylo = geom.ProbLo(1)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html#l00009">9</a> of file <a class="el" href="REMORA__InitAnalyticMasks__DogboneAnalytic_8H_source.html">REMORA_InitAnalyticMasks_DogboneAnalytic.H</a>.</p>
 
 </div>
 </div>

@@ -9,5 +9,7 @@ var REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H =
     [ "depth", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#af933472eaf102220549e29b229aab4a3", null ],
     [ "dy", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a3d480c71a8d13543a4a79124b1b694e5", null ],
     [ "else", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a0544c3fe466e421738dae463968b70ba", null ],
-    [ "traditional", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a7994805c4eda86a0e81b91ab38bab3f7", null ]
+    [ "traditional", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a7994805c4eda86a0e81b91ab38bab3f7", null ],
+    [ "xlo", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a02d1471b21179240cacead6dde1e941b", null ],
+    [ "ylo", "REMORA__InitAnalyticBathymetry__DogboneAnalytic_8H.html#a9bcb1c3b74e7f2c219d9c58aa5a71bce", null ]
 ];

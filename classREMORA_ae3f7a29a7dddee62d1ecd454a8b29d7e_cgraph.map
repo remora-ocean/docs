@@ -1,19 +1,21 @@
 <map id="REMORA::init_clim_nudg_coeff" name="REMORA::init_clim_nudg_coeff">
-<area shape="rect" id="Node000001" title="Wrapper to initialize climatology nudging coefficient." alt="" coords="5,462,187,507"/>
+<area shape="rect" id="Node000001" title="Wrapper to initialize climatology nudging coefficient." alt="" coords="5,488,187,532"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#ab1e1515a18ca5a6efb8a29537d9e76ea" title=" " alt="" coords="518,523,665,550"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,500,235,507,376,522,505,531,501,534,376,527,234,512,188,505"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,512,505,530,501,534,188,517"/>
 <area shape="rect" id="Node000004" href="$classREMORA.html#aa1bc52b128c9e926bf0ef9da217fb23b" title=" " alt="" coords="518,575,665,602"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="152,505,235,531,376,560,505,579,501,581,375,565,234,536,154,510"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="186,523,235,531,505,574,501,577,234,536,188,528"/>
 <area shape="rect" id="Node000006" href="$classREMORA.html#a706f3910bb434dad8edab0f9ae657d7d" title=" " alt="" coords="1047,5,1192,33"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="116,460,167,409,233,356,368,270,479,213,595,166,745,111,895,66,1034,35,1029,38,897,71,747,116,597,171,481,217,371,275,236,360,171,413,120,463"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="111,486,162,423,196,388,233,356,334,289,442,230,554,179,665,136,772,101,872,72,1034,34,1029,37,873,77,774,106,667,141,556,184,444,235,337,293,236,360,199,392,166,426,116,488"/>
 <area shape="rect" id="Node000008" href="$namespaceBdyVars.html#a9c5ab74bf70d010c8f5be9b5da996142" title=" " alt="" coords="1063,553,1176,581"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="186,463,234,457,444,435,531,429,611,427,690,432,774,446,866,471,973,509,997,523,1021,538,1051,551,1046,551,1018,543,994,528,971,514,865,476,773,452,690,438,611,432,531,434,445,441,235,462,189,468"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="145,485,188,469,234,457,443,424,529,416,610,417,689,425,773,442,866,470,973,509,997,523,1021,538,1051,551,1046,551,1018,543,994,528,971,514,864,475,772,448,689,430,609,422,529,422,443,429,235,462,190,474,148,489"/>
 <area shape="rect" id="Node000009" href="$classREMORA.html#ab842fb8ede1422c9cb99d2f7c1848986" title="fill an entire multifab by interpolating from the coarser level using the piecewise constant interpol..." alt="" coords="235,369,437,397"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="137,460,234,413,272,400,268,404,236,418,140,463"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="123,485,173,448,233,413,267,401,263,404,236,418,176,453,127,488"/>
 <area shape="rect" id="Node000027" href="$classREMORA.html#a44172f86da9fc423ca901f87b052f0d7" title=" " alt="" coords="254,471,418,498"/>
-<area shape="poly" id="edge31_Node000001_Node000027" title=" " alt="" coords="186,482,241,483,237,486,188,487"/>
+<area shape="poly" id="edge31_Node000001_Node000027" title=" " alt="" coords="185,498,241,493,237,496,188,502"/>
 <area shape="rect" id="Node000029" href="$classREMORA.html#ac0aef7d5a2ff0b707ce3feaee008aea4" title="Climatology nudging coefficient initialization from NetCDF file." alt="" coords="245,624,426,668"/>
-<area shape="poly" id="edge33_Node000001_Node000029" title=" " alt="" coords="118,505,171,553,236,602,259,616,254,617,233,607,168,557,119,510"/>
+<area shape="poly" id="edge33_Node000001_Node000029" title=" " alt="" coords="126,530,178,566,236,602,262,616,257,618,233,607,175,571,127,535"/>
+<area shape="rect" id="Node000047" href="$classREMORA.html#a56e869a85b9fe47949f9d80d2be47dea" title="Whether the run reads nudging coefficients: climatology nudging, or an open boundary with radiation a..." alt="" coords="254,693,418,738"/>
+<area shape="poly" id="edge59_Node000001_Node000047" title=" " alt="" coords="110,530,161,603,196,644,236,678,245,685,239,686,233,683,192,647,157,607,110,535"/>
 <area shape="rect" id="Node000003" href="$namespaceBdyVars.html#af59fd7497b3057d5c15fea9c2b950d8c" title=" " alt="" coords="803,523,915,550"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="665,534,790,536,786,537,666,539"/>
 <area shape="rect" id="Node000005" href="$namespaceBdyVars.html#a92c8cae1fd45b4fed7bbb41914dcb8fa" title=" " alt="" coords="803,575,915,602"/>
@@ -67,9 +69,9 @@
 <area shape="rect" id="Node000030" href="$classREMORA.html#af9f49b7bb02986c3efb85bb25b7dc65a" title="Convert data in a multifab from inverse days to inverse seconds." alt="" coords="510,677,673,722"/>
 <area shape="poly" id="edge37_Node000029_Node000030" title=" " alt="" coords="427,662,498,678,493,680,428,667"/>
 <area shape="rect" id="Node000031" href="$REMORA__NCFile_8H.html#a799ce47c137539766b397c4ca4334f81" title="The boxes, cell&#45;centered and with ghost cells, of every FAB this rank owns in each of mfs: the region..." alt="" coords="530,745,653,773"/>
-<area shape="poly" id="edge38_Node000029_Node000031" title=" " alt="" coords="369,666,423,700,486,731,518,744,513,745,484,736,421,705,369,671"/>
+<area shape="poly" id="edge38_Node000029_Node000031" title=" " alt="" coords="416,666,439,678,454,692,463,706,472,719,486,732,518,747,513,747,484,736,468,723,458,709,450,696,435,683,416,671"/>
 <area shape="rect" id="Node000032" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a78bd5062e0ec2fcd1dca3eef59183c2d" title="helper function to read climatology nudging from netcdf" alt="" coords="510,800,673,844"/>
-<area shape="poly" id="edge39_Node000029_Node000032" title=" " alt="" coords="356,666,412,724,448,755,486,782,503,793,497,793,484,787,445,759,409,728,356,671"/>
+<area shape="poly" id="edge39_Node000029_Node000032" title=" " alt="" coords="421,666,439,679,451,692,458,705,464,732,469,758,476,770,487,783,499,793,494,793,483,786,471,773,464,759,458,733,453,707,446,695,435,682,421,671"/>
 <area shape="rect" id="Node000033" href="$REMORA__NCFile_8H.html#a6b98f5da511e2a91716b951d3659f025" title="Read the part of each variable that this rank needs, collectively." alt="" coords="746,808,972,836"/>
 <area shape="poly" id="edge40_Node000032_Node000033" title=" " alt="" coords="673,819,734,821,729,822,674,824"/>
 <area shape="rect" id="Node000045" href="$REMORA__NCFile_8cpp.html#a4249e844e315ed3cb1e750d3798a7baf" title="Helper function for testing whether a file carries every named variable." alt="" coords="777,940,941,968"/>

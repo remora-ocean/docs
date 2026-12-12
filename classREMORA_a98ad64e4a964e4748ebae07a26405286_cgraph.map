@@ -1,19 +1,21 @@
 <map id="REMORA::init_stuff" name="REMORA::init_stuff">
-<area shape="rect" id="Node000001" title="Allocate MultiFabs for state and evolution variables." alt="" coords="5,109,149,137"/>
+<area shape="rect" id="Node000001" title="Allocate MultiFabs for state and evolution variables." alt="" coords="5,136,149,164"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#ab1e1515a18ca5a6efb8a29537d9e76ea" title=" " alt="" coords="206,5,352,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,107,140,75,195,43,215,37,211,40,198,48,143,80,99,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,134,133,90,163,65,195,44,212,37,208,41,198,48,166,69,137,94,93,137"/>
 <area shape="rect" id="Node000004" href="$classREMORA.html#aa1bc52b128c9e926bf0ef9da217fb23b" title=" " alt="" coords="206,57,352,85"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="133,106,209,88,205,91,135,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="107,133,196,95,219,89,215,92,198,100,110,138"/>
 <area shape="rect" id="Node000006" href="$classREMORA.html#a706f3910bb434dad8edab0f9ae657d7d" title=" " alt="" coords="206,109,352,137"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="148,121,193,122,188,124,150,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="148,138,193,133,188,136,150,143"/>
 <area shape="rect" id="Node000008" href="$namespaceBdyVars.html#a9c5ab74bf70d010c8f5be9b5da996142" title=" " alt="" coords="223,161,335,189"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="134,135,210,156,205,158,134,140"/>
-<area shape="rect" id="Node000009" href="$classREMORA.html#ad09828d9cb740f8465f4a794c2d90460" title="Set weights for averaging 3D variables to 2D." alt="" coords="197,213,361,241"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="98,135,143,166,198,198,216,208,210,207,195,203,140,171,97,140"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="149,156,210,165,205,168,150,161"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#a56e869a85b9fe47949f9d80d2be47dea" title="Whether the run reads nudging coefficients: climatology nudging, or an open boundary with radiation a..." alt="" coords="197,213,361,258"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="112,162,212,205,208,208,112,167"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#ad09828d9cb740f8465f4a794c2d90460" title="Set weights for averaging 3D variables to 2D." alt="" coords="197,281,361,309"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="90,162,134,214,164,243,198,268,208,275,203,274,195,272,161,247,130,217,88,167"/>
 <area shape="rect" id="Node000003" href="$namespaceBdyVars.html#af59fd7497b3057d5c15fea9c2b950d8c" title=" " alt="" coords="409,5,520,33"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="352,17,396,18,391,20,353,22"/>
 <area shape="rect" id="Node000005" href="$namespaceBdyVars.html#a92c8cae1fd45b4fed7bbb41914dcb8fa" title=" " alt="" coords="409,57,520,85"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="352,69,396,70,391,72,353,74"/>
 <area shape="rect" id="Node000007" href="$namespaceBdyVars.html#acabae76684c0900a7caf5a2b855b72be" title=" " alt="" coords="410,109,520,137"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="352,121,397,123,391,124,352,126"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="351,121,397,122,392,124,353,126"/>
 </map>
