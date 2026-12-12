@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"classREMORAPhysBCFunct.html":[2,0,38],
+"classREMORAPhysBCFunct.html#a109327f6a7007aaea8884bc74283a17a":[2,0,38,12],
 "classREMORAPhysBCFunct.html#a3922bc0f97d9ce1ffe4a3bd810c1b486":[2,0,38,3],
 "classREMORAPhysBCFunct.html#a4461388c06e317a51a7014393e72b2ae":[2,0,38,13],
 "classREMORAPhysBCFunct.html#a69c1ed4da313cca5d4c6e81555301cec":[2,0,38,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "globals_vars.html":[3,1,2,0],
 "globals_vars_b.html":[3,1,2,1],
 "globals_vars_c.html":[3,1,2,2],
-"globals_vars_d.html":[3,1,2,3],
-"globals_vars_e.html":[3,1,2,4],
-"globals_vars_f.html":[3,1,2,5]
+"globals_vars_d.html":[3,1,2,3]
 };

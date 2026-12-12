@@ -1,5 +1,7 @@
 var NAVTREEINDEX11 =
 {
+"structREMORABiology_1_1ECBParameters.html#aeb6ce3184bf88655277fbefa3b88406b":[1,0,33,8,10],
+"structREMORABiology_1_1ECBParameters.html#aeb6ce3184bf88655277fbefa3b88406b":[2,0,6,7,10],
 "structREMORABiology_1_1FennelParameters.html":[1,0,33,10],
 "structREMORABiology_1_1FennelParameters.html":[2,0,6,9],
 "structREMORABiology_1_1FennelParameters.html#a03fbe11abbced21bdf79c433c42a4315":[1,0,33,10,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX11 =
 "structSolverChoice.html#a2ee3afeb68e32df7c1919a107abc4277":[2,0,40,99],
 "structSolverChoice.html#a3085d6f33e903a3016d45d5023740b34":[2,0,40,96],
 "structSolverChoice.html#a346c28ab4b7eef4b60bd988ecafcb3fd":[2,0,40,30],
-"structSolverChoice.html#a3538bf4a83768202b603717d42bd2916":[2,0,40,129],
-"structSolverChoice.html#a35de1a97be54174af5c9a7065efa5f86":[2,0,40,64],
-"structSolverChoice.html#a3619ed466492ce884f56b0770de71c0b":[2,0,40,136]
+"structSolverChoice.html#a3538bf4a83768202b603717d42bd2916":[2,0,40,129]
 };

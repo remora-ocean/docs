@@ -72,14 +72,14 @@ var NAVTREEINDEX =
 "REMORA__NCVectorTimeSeries_8cpp_source.html",
 "classLatLonRegrid.html#adc80485518bff3cb2eac598e8660b06a",
 "classREMORA.html#a12983b13c375ea6f63393c3b41afe98a",
-"classREMORA.html#a6ecf3d8a4231e02bf6027ff917b0786b",
-"classREMORA.html#ad06aa146d3c9d677d44399dad4998d82",
-"classREMORAPhysBCFunct.html#a3922bc0f97d9ce1ffe4a3bd810c1b486",
-"globals_vars_g.html",
-"namespacemod__param.html#a8e180e438cebc09f369f9a995d48da82",
-"structREMORABiology_1_1FennelParameters.html",
-"structSolverChoice.html#a373803192d4c24549bfd64c2dfc3665a",
-"structncutils_1_1NCVar.html#a69c358988ebdd589d7e465ca6a5f07e9"
+"classREMORA.html#a6e29cc9deafc7d09ce713b17e1c2edfb",
+"classREMORA.html#acfda3b6b1ff350749ace894e45fbeb98",
+"classREMORAPhysBCFunct.html",
+"globals_vars_e.html",
+"namespacemod__param.html#a64e98e8be2aca5c6f6fb5cf4a1b8236a",
+"structREMORABiology_1_1ECBParameters.html#aeb6ce3184bf88655277fbefa3b88406b",
+"structSolverChoice.html#a35de1a97be54174af5c9a7065efa5f86",
+"structncutils_1_1NCVar.html#a633d3ddae34f09ce48a114f30a8bffdf"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
