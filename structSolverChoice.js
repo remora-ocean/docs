@@ -81,6 +81,7 @@ var structSolverChoice =
     [ "init_l0int_T", "structSolverChoice.html#aa081dd85bac8141b63dfe948a32810ef", null ],
     [ "init_l1ad_T", "structSolverChoice.html#a81c2ac3d646ad2a170ba2cac7031688a", null ],
     [ "jerlov_type", "structSolverChoice.html#ae5af7c281d9117a2db58545bc787031b", null ],
+    [ "kpp_bottom_layer", "structSolverChoice.html#a200270364e2019824c08dbbd7d92282f", null ],
     [ "kpp_convec", "structSolverChoice.html#add7fe502115206d8affb987d1eb1853a", null ],
     [ "kpp_ddmix", "structSolverChoice.html#ac2305257439c4e532450236ae8eb7f6e", null ],
     [ "kpp_nonlocal", "structSolverChoice.html#aa73027de71a58eac3506bfe4fc4133a2", null ],

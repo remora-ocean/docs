@@ -2,7 +2,10 @@ var REMORA__KPP_8H =
 [
     [ "KPPVelocityScales", "structKPPVelocityScales.html", "structKPPVelocityScales" ],
     [ "KPPDoubleDiffusion", "structKPPDoubleDiffusion.html", "structKPPDoubleDiffusion" ],
+    [ "kpp_column_derivatives", "REMORA__KPP_8H.html#a87ed03149fecf52dce06cfedc7cb0838", null ],
     [ "kpp_double_diffusion", "REMORA__KPP_8H.html#aaae6fc993e6583aac45dab35c97afcf3", null ],
+    [ "kpp_friction_velocity", "REMORA__KPP_8H.html#ad9678d6e641fbb6dad63e8e9de862ecd", null ],
+    [ "kpp_surface_layer_index", "REMORA__KPP_8H.html#ac285ffec2e26e2b4296a0366a245b252", null ],
     [ "kpp_velocity_scales", "REMORA__KPP_8H.html#a7c91573c9a2972f52a0c65f263da6df0", null ],
     [ "kpp::lmd_am", "namespacekpp.html#adec9fc23fa18c729550a47a5601632a8", null ],
     [ "kpp::lmd_as", "namespacekpp.html#a2629a240b39d266794a63a108d5fa82c", null ],

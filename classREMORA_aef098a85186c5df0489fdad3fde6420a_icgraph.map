@@ -72,7 +72,7 @@
 <area shape="poly" id="edge59_Node000032_Node000058" title=" " alt="" coords="1590,929,1568,893,1537,848,1498,802,1452,763,1415,745,1415,740,1455,759,1501,798,1541,844,1573,890,1595,930"/>
 <area shape="rect" id="Node000059" href="$classREMORA.html#a9147d37874b2c7e11f94c1600b57a1c0" title="Sea&#45;surface height data initialization from NetCDF file." alt="" coords="1238,635,1418,680"/>
 <area shape="poly" id="edge62_Node000032_Node000059" title=" " alt="" coords="1596,928,1577,879,1547,815,1506,749,1480,720,1452,694,1418,675,1418,670,1455,690,1484,716,1510,746,1552,812,1582,877,1601,930"/>
-<area shape="rect" id="Node000060" href="$classREMORA.html#a72a3f3b5e361add416084fa2bfc5fb19" title="Smooth the KPP surface boundary layer depth with a Shapiro filter." alt="" coords="1245,1147,1410,1192"/>
+<area shape="rect" id="Node000060" href="$classREMORA.html#a246531b9a1b2a8e099bc8ddde2e059cc" title="Smooth the depth of a KPP boundary layer with a Shapiro filter." alt="" coords="1245,1147,1410,1192"/>
 <area shape="poly" id="edge65_Node000032_Node000060" title=" " alt="" coords="1575,979,1539,1012,1503,1047,1489,1069,1482,1090,1473,1110,1455,1130,1434,1144,1412,1154,1410,1149,1432,1139,1452,1126,1469,1107,1477,1088,1485,1067,1499,1044,1535,1008,1571,982"/>
 <area shape="rect" id="Node000061" href="$classREMORA.html#a977806fac76300584b59916389b19c27" title="Put a vector on the rho points of a level onto the grid&#39;s axes: turn it from east and north when eart..." alt="" coords="1250,1486,1405,1530"/>
 <area shape="poly" id="edge69_Node000032_Node000061" title=" " alt="" coords="1606,984,1597,1071,1572,1190,1552,1255,1527,1320,1495,1382,1455,1439,1425,1467,1390,1487,1388,1483,1422,1462,1451,1435,1490,1379,1522,1317,1547,1253,1567,1188,1592,1071,1603,989"/>

@@ -1,5 +1,5 @@
 <map id="REMORA::kpp_shapiro_filter" name="REMORA::kpp_shapiro_filter">
-<area shape="rect" id="Node000001" title="Smooth the KPP surface boundary layer depth with a Shapiro filter." alt="" coords="5,230,171,275"/>
+<area shape="rect" id="Node000001" title="Smooth the depth of a KPP boundary layer with a Shapiro filter." alt="" coords="5,230,171,275"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#afb94a7298df32735c5db9ea4d580b4bc" title="Fill a new MultiFab by copying in phi from valid region and filling ghost cells." alt="" coords="260,187,400,214"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,232,249,216,245,220,173,237"/>
 <area shape="rect" id="Node000025" href="$classREMORA.html#a03be3174da2fcf83a5b9f695556a0454" title=" " alt="" coords="219,264,441,292"/>

@@ -130,7 +130,7 @@
 <area shape="poly" id="edge77_Node000043_Node000063" title=" " alt="" coords="1904,1039,1879,1182,1839,1378,1795,1560,1775,1624,1756,1660,1739,1674,1720,1683,1718,1678,1736,1669,1752,1657,1770,1622,1790,1558,1834,1377,1874,1181,1900,1043"/>
 <area shape="rect" id="Node000030" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="1559,1791,1698,1819"/>
 <area shape="poly" id="edge79_Node000043_Node000030" title=" " alt="" coords="1904,1039,1823,1460,1756,1780,1729,1798,1698,1807,1697,1802,1727,1793,1752,1777,1818,1459,1900,1043"/>
-<area shape="rect" id="Node000064" href="$classREMORA.html#a72a3f3b5e361add416084fa2bfc5fb19" title="Smooth the KPP surface boundary layer depth with a Shapiro filter." alt="" coords="1546,1347,1711,1391"/>
+<area shape="rect" id="Node000064" href="$classREMORA.html#a246531b9a1b2a8e099bc8ddde2e059cc" title="Smooth the depth of a KPP boundary layer with a Shapiro filter." alt="" coords="1546,1347,1711,1391"/>
 <area shape="poly" id="edge81_Node000043_Node000064" title=" " alt="" coords="1904,1039,1889,1103,1861,1182,1841,1224,1817,1265,1789,1303,1756,1336,1735,1350,1712,1359,1711,1354,1733,1345,1752,1332,1785,1300,1813,1262,1837,1222,1856,1180,1884,1101,1900,1043"/>
 <area shape="rect" id="Node000065" href="$classREMORA.html#a977806fac76300584b59916389b19c27" title="Put a vector on the rho points of a level onto the grid&#39;s axes: turn it from east and north when eart..." alt="" coords="1551,752,1706,797"/>
 <area shape="poly" id="edge84_Node000043_Node000065" title=" " alt="" coords="1890,984,1868,948,1837,903,1798,857,1752,818,1730,805,1706,795,1706,789,1732,800,1756,813,1802,853,1841,900,1873,945,1896,985"/>
