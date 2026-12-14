@@ -11,5 +11,6 @@ var searchData=
   ['update_5fnodal_5fmasks_8',['update_nodal_masks',['../classREMORA.html#a2f9082721165ecef4b3b0fe5dfbafb8a',1,'REMORA']]],
   ['update_5fwvel_9',['update_wvel',['../classREMORA.html#af4efa19ba13da068e99e1dc3759b700c',1,'REMORA']]],
   ['update_5fwvel_5fbefore_5fcheckpoint_5fstep_10',['update_wvel_before_checkpoint_step',['../classREMORA.html#ac913b0905819be075a6e2dd8334b6e8a',1,'REMORA']]],
-  ['uv3dmix_11',['uv3dmix',['../classREMORA.html#ae2ddd377294e00e00938c0d35e6238f3',1,'REMORA']]]
+  ['upstream_5fflux_11',['upstream_flux',['../namespacegls.html#a4a7e64b21ec81fcb2fffd992f426da66',1,'gls']]],
+  ['uv3dmix_12',['uv3dmix',['../classREMORA.html#ae2ddd377294e00e00938c0d35e6238f3',1,'REMORA']]]
 ];

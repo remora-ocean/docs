@@ -55,6 +55,10 @@ var namespaces_dup =
     [ "funwave_advance_module", "namespacefunwave__advance__module.html", [
       [ "funwave_advance_2d", "namespacefunwave__advance__module.html#a695777be7d7a99b46ca87f35368b9e73", null ]
     ] ],
+    [ "gls", "namespacegls.html", [
+      [ "limit_Gh", "namespacegls.html#a43cdd0f9ee1290140b14ab316558d0f1", null ],
+      [ "upstream_flux", "namespacegls.html#a4a7e64b21ec81fcb2fffd992f426da66", null ]
+    ] ],
     [ "InterpType", "namespaceInterpType.html", null ],
     [ "kpp", "namespacekpp.html", [
       [ "lmd_am", "namespacekpp.html#adec9fc23fa18c729550a47a5601632a8", null ],

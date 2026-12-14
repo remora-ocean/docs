@@ -222,6 +222,8 @@ var NAVTREEINDEX0 =
 "REMORA__FillPatcher_8H_source.html":[3,0,0,1,7],
 "REMORA__FillPatcher_8cpp.html":[3,0,0,1,6],
 "REMORA__FillPatcher_8cpp_source.html":[3,0,0,1,6],
+"REMORA__GLS_8H.html":[3,0,0,7,4],
+"REMORA__GLS_8H_source.html":[3,0,0,7,4],
 "REMORA__IndexDefines_8H.html":[3,0,0,17],
 "REMORA__IndexDefines_8H.html#a124da9e47fb1b1f3debaf49368f42e38":[3,0,0,17,1],
 "REMORA__IndexDefines_8H.html#a2439ff23f4449b8ffa90ddc5bcb36173":[3,0,0,17,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX0 =
 "REMORA__IndexDefines_8H.html#a9b3470d187fb5c8b5eb826568bba2617":[3,0,0,17,4],
 "REMORA__IndexDefines_8H.html#ab84ceec196f4b00670dab4fa7794d1cf":[3,0,0,17,2],
 "REMORA__IndexDefines_8H.html#ae756e62f4a5c0cf3430741733214246c":[3,0,0,17,8],
-"REMORA__IndexDefines_8H_source.html":[3,0,0,17],
-"REMORA__InitAnalyticBathymetry__Advection_8H.html":[3,0,0,5,0],
-"REMORA__InitAnalyticBathymetry__Advection_8H.html#a080157b623900f009235b6841003d229":[3,0,0,5,0,2]
+"REMORA__IndexDefines_8H_source.html":[3,0,0,17]
 };
