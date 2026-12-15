@@ -1,11 +1,5 @@
 var NAVTREEINDEX13 =
 {
-"structncutils_1_1NCVar.html#a4b34f3722befd10e92d1267bcbd49724":[1,0,29,2,23],
-"structncutils_1_1NCVar.html#a4b34f3722befd10e92d1267bcbd49724":[2,0,5,2,23],
-"structncutils_1_1NCVar.html#a4e1890e1c07a36a10c9d6137f51045f0":[1,0,29,2,46],
-"structncutils_1_1NCVar.html#a4e1890e1c07a36a10c9d6137f51045f0":[2,0,5,2,46],
-"structncutils_1_1NCVar.html#a4e8fff402cd5e79f76ac029288756105":[1,0,29,2,29],
-"structncutils_1_1NCVar.html#a4e8fff402cd5e79f76ac029288756105":[2,0,5,2,29],
 "structncutils_1_1NCVar.html#a507a5ebd537ac366cad81ff05fe8c64e":[1,0,29,2,2],
 "structncutils_1_1NCVar.html#a507a5ebd537ac366cad81ff05fe8c64e":[2,0,5,2,2],
 "structncutils_1_1NCVar.html#a5cb2053db4cb3d37076ef7a687c83f62":[1,0,29,2,39],
