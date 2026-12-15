@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"classREMORA.html#a0ef2de66f5689ad2850945859e3b636e":[2,0,29,472],
 "classREMORA.html#a0ef7e1a0115224b728f17587feeebe9f":[2,0,29,126],
 "classREMORA.html#a0f35f280b4c142043cab56a6f2f8b3b7":[2,0,29,339],
 "classREMORA.html#a0fb1bee6b7c41edde86f488eeb440478":[2,0,29,129],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "classREMORA.html#a69c542c1c57e6c6532a20eec60b9a0c3":[2,0,29,433],
 "classREMORA.html#a6a54a3e0fc202c79818c0a6b6b3f4a1a":[2,0,29,280],
 "classREMORA.html#a6a980b1cd1d4d0e1253a641bee00de75":[2,0,29,662],
-"classREMORA.html#a6b24784c109d216c5a6cee02af8c5b0f":[2,0,29,642],
-"classREMORA.html#a6b31469759164180d3f98f9027eb8cd8":[2,0,29,57]
+"classREMORA.html#a6b24784c109d216c5a6cee02af8c5b0f":[2,0,29,642]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"REMORA__NCTimeSeries_8H_source.html":[3,0,0,3,13],
 "REMORA__NCTimeSeries_8cpp.html":[3,0,0,3,12],
 "REMORA__NCTimeSeries_8cpp_source.html":[3,0,0,3,12],
 "REMORA__NCVectorTimeSeries_8H.html":[3,0,0,3,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "classLatLonRegrid.html#a7f76031c63ca2ecc8ee878b6f3f61639":[2,0,13,3],
 "classLatLonRegrid.html#a7fb63783a4a55a041448cbaab7cf1e6c":[2,0,13,14],
 "classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8":[2,0,13,0],
-"classLatLonRegrid.html#a862c05d2764ef4352e292733e97f20a5":[2,0,13,15],
-"classLatLonRegrid.html#a86960b331c25b3287b6171ca84fb04cc":[2,0,13,16]
+"classLatLonRegrid.html#a862c05d2764ef4352e292733e97f20a5":[2,0,13,15]
 };

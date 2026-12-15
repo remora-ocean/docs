@@ -5,10 +5,11 @@ var searchData=
   ['kpp_5fcolumn_5fderivatives_2',['kpp_column_derivatives',['../REMORA__KPP_8H.html#a87ed03149fecf52dce06cfedc7cb0838',1,'REMORA_KPP.H']]],
   ['kpp_5fdouble_5fdiffusion_3',['kpp_double_diffusion',['../REMORA__KPP_8H.html#aaae6fc993e6583aac45dab35c97afcf3',1,'REMORA_KPP.H']]],
   ['kpp_5ffriction_5fvelocity_4',['kpp_friction_velocity',['../REMORA__KPP_8H.html#ad9678d6e641fbb6dad63e8e9de862ecd',1,'REMORA_KPP.H']]],
-  ['kpp_5fshapiro_5ffilter_5',['kpp_shapiro_filter',['../classREMORA.html#a246531b9a1b2a8e099bc8ddde2e059cc',1,'REMORA']]],
-  ['kpp_5fsurface_5flayer_5fdepth_6',['kpp_surface_layer_depth',['../classREMORA.html#a0aceaa2ce7f66f402d720f51ef3418fa',1,'REMORA']]],
-  ['kpp_5fsurface_5flayer_5findex_7',['kpp_surface_layer_index',['../REMORA__KPP_8H.html#ac285ffec2e26e2b4296a0366a245b252',1,'REMORA_KPP.H']]],
-  ['kpp_5fsurface_5flayer_5fmixing_8',['kpp_surface_layer_mixing',['../classREMORA.html#a32075d32883b2433e1ea421cda1e1985',1,'REMORA']]],
-  ['kpp_5fvelocity_5fscales_9',['kpp_velocity_scales',['../REMORA__KPP_8H.html#a7c91573c9a2972f52a0c65f263da6df0',1,'REMORA_KPP.H']]],
-  ['kpp_5fvmix_10',['kpp_vmix',['../classREMORA.html#a1c51a9a85cc4cd361868407537a35fc0',1,'REMORA']]]
+  ['kpp_5fshape_5fslope_5',['kpp_shape_slope',['../REMORA__KPP_8H.html#a18a4901b7c43a7bce12eca53907ca3ad',1,'REMORA_KPP.H']]],
+  ['kpp_5fshapiro_5ffilter_6',['kpp_shapiro_filter',['../classREMORA.html#a246531b9a1b2a8e099bc8ddde2e059cc',1,'REMORA']]],
+  ['kpp_5fsurface_5flayer_5fdepth_7',['kpp_surface_layer_depth',['../classREMORA.html#a0aceaa2ce7f66f402d720f51ef3418fa',1,'REMORA']]],
+  ['kpp_5fsurface_5flayer_5findex_8',['kpp_surface_layer_index',['../REMORA__KPP_8H.html#ac285ffec2e26e2b4296a0366a245b252',1,'REMORA_KPP.H']]],
+  ['kpp_5fsurface_5flayer_5fmixing_9',['kpp_surface_layer_mixing',['../classREMORA.html#a32075d32883b2433e1ea421cda1e1985',1,'REMORA']]],
+  ['kpp_5fvelocity_5fscales_10',['kpp_velocity_scales',['../REMORA__KPP_8H.html#a7c91573c9a2972f52a0c65f263da6df0',1,'REMORA_KPP.H']]],
+  ['kpp_5fvmix_11',['kpp_vmix',['../classREMORA.html#a1c51a9a85cc4cd361868407537a35fc0',1,'REMORA']]]
 ];

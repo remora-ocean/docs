@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"globals_r.html":[3,1,0,17],
 "globals_s.html":[3,1,0,18],
 "globals_t.html":[3,1,0,19],
 "globals_type.html":[3,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "namespacemod__iounits.html":[1,0,22],
 "namespacemod__iounits.html#adfa8121c69fdcf2ecc88ad1a76318e79":[1,0,22,0],
 "namespacemod__kinds.html":[1,0,23],
-"namespacemod__kinds.html#a2460f9692ecd4e49acbb4a3ba9c2c775":[1,0,23,2],
-"namespacemod__kinds.html#a4f689f1fc8a76792eeeea610e89a0c4a":[1,0,23,3]
+"namespacemod__kinds.html#a2460f9692ecd4e49acbb4a3ba9c2c775":[1,0,23,2]
 };
