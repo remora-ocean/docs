@@ -1,0 +1,7 @@
+<map id="REMORA::report_atmospheric_fluxes" name="REMORA::report_atmospheric_fluxes">
+<area shape="rect" id="Node000001" title="Print the level&#45;0 flux ranges over the wet cells." alt="" coords="259,40,472,85"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a343cd579393296f6bd5f1d5ee33e7a7a" title="Receives atmospheric flux lanes from the driver and assembles REMORA flux inputs." alt="" coords="5,5,211,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,46,211,44,211,39,246,45"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#abdd61a8b94c1738a1ccdd4b6b1019082" title="As ApplyAtmosphericStatesOnLevels, for the flux lanes of ApplyAtmosphericFluxes." alt="" coords="5,75,211,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="241,79,212,86,211,81,246,78"/>
+</map>

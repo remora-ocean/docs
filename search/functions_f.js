@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['packsurfacecurrents_0',['PackSurfaceCurrents',['../classREMORA.html#a35a78d2cd0f78f358571edc460a670ba',1,'REMORA']]],
-  ['packsurfacestate_1',['PackSurfaceState',['../classREMORA.html#aeddfad55142f06af3e4484b0aa084966',1,'REMORA']]],
+  ['packsurfacecurrents_0',['PackSurfaceCurrents',['../classREMORA.html#abd0666f207e90289ccf67a79909221bc',1,'REMORA']]],
+  ['packsurfacestate_1',['PackSurfaceState',['../classREMORA.html#a1721045cb8cfcd53b468cdac7f59df41',1,'REMORA']]],
   ['parse_5fbiology_5fic_5ftype_2',['parse_biology_ic_type',['../namespaceREMORABiology.html#aa33d1031866530a1bbc1c6d327d075bd',1,'REMORABiology']]],
   ['parse_5fbulk_5fforcing_5ftype_3',['parse_bulk_forcing_type',['../structSolverChoice.html#a70b8935e5c9e326db058435008e310e9',1,'SolverChoice']]],
   ['parse_5fclock_4',['parse_clock',['../namespaceremora__time__units__detail.html#a3b1855feaa62972ff1a896c4a1a2d1eb',1,'remora_time_units_detail']]],
