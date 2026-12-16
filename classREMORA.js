@@ -212,6 +212,7 @@ var classREMORA =
     [ "num_passive_scalars", "classREMORA.html#a315996f069e298dbe8f12b6fd3db4091", null ],
     [ "num_scalar", "classREMORA.html#a3b4d65518872da5102f7589658d27f32", null ],
     [ "NumDataLogs", "classREMORA.html#abe6c7702fc1edcb5bb7d9a1a56d007a9", null ],
+    [ "output_interval_elapsed", "classREMORA.html#a8ba7656f91142c52e541c9f2d3404474", null ],
     [ "PackSurfaceCurrents", "classREMORA.html#abd0666f207e90289ccf67a79909221bc", null ],
     [ "PackSurfaceState", "classREMORA.html#a1721045cb8cfcd53b468cdac7f59df41", null ],
     [ "plot_node_coords", "classREMORA.html#aa511d5798b9db3ab6e647f3d76a34ef6", null ],

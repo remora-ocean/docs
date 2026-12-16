@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"classREMORAPC.html#a4bc0a8ad2c6ec1aa4570e75531b5c38b":[2,0,37,5],
 "classREMORAPC.html#a569ba07305da82e27d369058c2bfd753":[2,0,37,17],
 "classREMORAPC.html#a6ef7e1db8117abf74a6d4a1afd1ed70d":[2,0,37,9],
 "classREMORAPC.html#a744c1c920ce038fccc2c0d19dfe43220":[2,0,37,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "globals_g.html":[3,1,0,6],
 "globals_h.html":[3,1,0,7],
 "globals_i.html":[3,1,0,8],
-"globals_j.html":[3,1,0,9],
-"globals_k.html":[3,1,0,10]
+"globals_j.html":[3,1,0,9]
 };

@@ -1,0 +1,5 @@
+<map id="REMORA::checkpoint_due" name="REMORA::checkpoint_due">
+<area shape="rect" id="Node000001" title="Whether WriteAtIntermediateTime writes a checkpoint after coarse step step." alt="" coords="5,14,194,42"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a8ba7656f91142c52e541c9f2d3404474" title="Whether interval seconds have passed between last_time and cur_time." alt="" coords="242,5,427,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,25,229,27,224,28,194,30"/>
+</map>
