@@ -37,7 +37,7 @@ var searchData=
   ['dimid_34',['dimid',['../structncutils_1_1NCDim.html#a1c5560c95be35dbcedaf1390972175f8',1,'ncutils::NCDim']]],
   ['display_35',['display',['../structSolverChoice.html#abb95d84167308078ce369b4196ef979c',1,'SolverChoice']]],
   ['dlo_36',['dlo',['../REMORA__InitAnalyticMasks__DogboneAnalytic_8H.html#ab67d0fd6cde11eaf467ea1191054cd6f',1,'REMORA_InitAnalyticMasks_DogboneAnalytic.H']]],
-  ['dm_37',['dm',['../structREMORA_1_1CrseInterpEntry.html#abfe10213a6347555507a35c0e7688e9e',1,'REMORA::CrseInterpEntry']]],
+  ['dm_37',['dm',['../structNCTimeSeries_1_1FinerLevelPatch.html#a7744e64838bd201ce1ea033b05d61844',1,'NCTimeSeries::FinerLevelPatch::dm'],['../structREMORA_1_1CrseInterpEntry.html#abfe10213a6347555507a35c0e7688e9e',1,'REMORA::CrseInterpEntry::dm']]],
   ['dm_5ffull_5fdomain_38',['dm_full_domain',['../classREMORA.html#a4828d8821c4b23d2fbfb92fcb5c1dcae',1,'REMORA']]],
   ['dmem_39',['dmem',['../namespacemod__param.html#aeb3b427ea923b030d2f524d700718267',1,'mod_param']]],
   ['do_5fany_5fclim_5fnudg_40',['do_any_clim_nudg',['../structSolverChoice.html#affdf4e501827fd9e843adfacc1c1ada2',1,'SolverChoice']]],

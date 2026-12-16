@@ -1,0 +1,7 @@
+<map id="NCTimeSeries::copy_extended_record" name="NCTimeSeries::copy_extended_record">
+<area shape="rect" id="Node000001" title="Copy a level&#45;0 record, with its ghost cells extended beyond the domain, onto the coarse boxes under a..." alt="" coords="405,5,557,50"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeries.html#a709eafc39530a71eafd611abc0f3e2e3" title="Fill mf_to_fill_lev on level lev, above 0, interpolating in space from the level&#45;0 records interpolat..." alt="" coords="220,5,357,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="387,28,358,30,357,25,392,28"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeries.html#a62b7c685c778939ae25f3c2cde58a330" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="5,5,172,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="201,28,172,30,172,25,207,27"/>
+</map>

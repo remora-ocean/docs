@@ -1,0 +1,5 @@
+<map id="NCTimeSeries::interpolate_records_in_time" name="NCTimeSeries::interpolate_records_in_time">
+<area shape="rect" id="Node000001" title="Interpolate in time, to l_time, between the records before and after that select_records chose,..." alt="" coords="5,5,198,50"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeries.html#a536e8040417827dea5cde760a98db5de" title="Everywhere the file holds data on level 0: the domain plus the ROMS ring outside a non&#45;nodal edge." alt="" coords="246,5,395,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,25,233,27,228,28,198,30"/>
+</map>

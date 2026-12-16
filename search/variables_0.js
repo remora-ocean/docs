@@ -8,12 +8,13 @@ var searchData=
   ['a04_5',['A04',['../REMORA__Constants_8H.html#a6768d1bf15439127c6d033e69d0e54a0',1,'REMORA_Constants.H']]],
   ['add_5foffset_6',['add_offset',['../classLatLonRegrid.html#a941c9cf015a1a6790cca2568b338b5b0',1,'LatLonRegrid']]],
   ['advflux_5freg_7',['advflux_reg',['../classREMORA.html#a13f01f2bc15e6b9ac1f770e44f0e12ee',1,'REMORA']]],
-  ['akk_5fbak_8',['Akk_bak',['../structSolverChoice.html#a55be5b3388201ee0784d6b6046ab4a06',1,'SolverChoice']]],
-  ['akp_5fbak_9',['Akp_bak',['../structSolverChoice.html#af0ca1aeea6102be5e81b27738b926418',1,'SolverChoice']]],
-  ['akt_5fbak_10',['Akt_bak',['../structSolverChoice.html#a0161b68378468ce7833c3fa9d254f065',1,'SolverChoice']]],
-  ['akt_5fbak_5fall_11',['Akt_bak_all',['../structSolverChoice.html#a268b28033dba060b3776fdeb740d2bf2',1,'SolverChoice']]],
-  ['akv_5fbak_12',['Akv_bak',['../structSolverChoice.html#a04b27a3f48ecc0b7e626eb7ec0fe194e',1,'SolverChoice']]],
-  ['atm2ocn_5fflux_5fmode_13',['atm2ocn_flux_mode',['../structSolverChoice.html#a63e045b9a8569a191f584057e240eddd',1,'SolverChoice']]],
-  ['attchl_14',['AttChl',['../structREMORABiology_1_1ECBParameters.html#ab5f2da1e1ca459952246648ef18572a9',1,'REMORABiology::ECBParameters::AttChl'],['../structREMORABiology_1_1FennelParameters.html#ab400b17f6124b5e02342e9caf2a843cc',1,'REMORABiology::FennelParameters::AttChl']]],
-  ['attsw_15',['AttSW',['../structREMORABiology_1_1ECBParameters.html#ae4d787fa7fa034e774d1745306091bcc',1,'REMORABiology::ECBParameters::AttSW'],['../structREMORABiology_1_1FennelParameters.html#a03fbe11abbced21bdf79c433c42a4315',1,'REMORABiology::FennelParameters::AttSW']]]
+  ['after_8',['after',['../structNCTimeSeries_1_1FinerLevelPatch.html#a7c406abe9ee68fa7b4bf36173ff66041',1,'NCTimeSeries::FinerLevelPatch']]],
+  ['akk_5fbak_9',['Akk_bak',['../structSolverChoice.html#a55be5b3388201ee0784d6b6046ab4a06',1,'SolverChoice']]],
+  ['akp_5fbak_10',['Akp_bak',['../structSolverChoice.html#af0ca1aeea6102be5e81b27738b926418',1,'SolverChoice']]],
+  ['akt_5fbak_11',['Akt_bak',['../structSolverChoice.html#a0161b68378468ce7833c3fa9d254f065',1,'SolverChoice']]],
+  ['akt_5fbak_5fall_12',['Akt_bak_all',['../structSolverChoice.html#a268b28033dba060b3776fdeb740d2bf2',1,'SolverChoice']]],
+  ['akv_5fbak_13',['Akv_bak',['../structSolverChoice.html#a04b27a3f48ecc0b7e626eb7ec0fe194e',1,'SolverChoice']]],
+  ['atm2ocn_5fflux_5fmode_14',['atm2ocn_flux_mode',['../structSolverChoice.html#a63e045b9a8569a191f584057e240eddd',1,'SolverChoice']]],
+  ['attchl_15',['AttChl',['../structREMORABiology_1_1ECBParameters.html#ab5f2da1e1ca459952246648ef18572a9',1,'REMORABiology::ECBParameters::AttChl'],['../structREMORABiology_1_1FennelParameters.html#ab400b17f6124b5e02342e9caf2a843cc',1,'REMORABiology::FennelParameters::AttChl']]],
+  ['attsw_16',['AttSW',['../structREMORABiology_1_1ECBParameters.html#ae4d787fa7fa034e774d1745306091bcc',1,'REMORABiology::ECBParameters::AttSW'],['../structREMORABiology_1_1FennelParameters.html#a03fbe11abbced21bdf79c433c42a4315',1,'REMORABiology::FennelParameters::AttSW']]]
 ];

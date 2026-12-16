@@ -118,8 +118,8 @@
 <area shape="poly" id="edge68_Node000040_Node000041" title=" " alt="" coords="1758,1132,1697,1133,1697,1128,1764,1131"/>
 <area shape="poly" id="edge69_Node000041_Node000005" title=" " alt="" coords="1537,1143,1477,1149,1406,1144,1336,1127,1303,1112,1273,1093,1229,1051,1194,1001,1166,946,1146,890,1131,835,1122,786,1115,719,1117,714,1127,785,1137,834,1151,888,1171,944,1198,998,1233,1048,1276,1089,1306,1108,1338,1122,1407,1139,1477,1143,1543,1143"/>
 <area shape="poly" id="edge71_Node000042_Node000005" title=" " alt="" coords="1768,1223,1655,1239,1592,1241,1525,1239,1458,1230,1392,1214,1330,1189,1273,1153,1247,1130,1223,1104,1185,1046,1157,982,1137,916,1124,852,1117,795,1114,719,1116,714,1122,795,1130,852,1143,915,1162,980,1190,1043,1228,1101,1250,1126,1276,1149,1332,1184,1394,1209,1459,1225,1526,1234,1592,1236,1655,1234,1763,1224"/>
-<area shape="rect" id="Node000046" href="$classNCTimeSeries.html#af31ecafe5c95ce1b3a0d1da2f3606853" title="Interpolate the records around l_time, the time within the series, into mf_interp_lev0,..." alt="" coords="1530,1352,1722,1396"/>
-<area shape="poly" id="edge75_Node000045_Node000046" title=" " alt="" coords="1773,1374,1722,1376,1722,1371,1779,1374"/>
-<area shape="rect" id="Node000047" href="$classNCTimeSeries.html#adf5aedc7963f0a326084362439be00a8" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="1294,1352,1461,1396"/>
-<area shape="poly" id="edge76_Node000046_Node000047" title=" " alt="" coords="1512,1374,1461,1376,1461,1371,1517,1374"/>
+<area shape="rect" id="Node000046" href="$classNCTimeSeries.html#a7ea2b535ade6b6b086fe9b3766355968" title="Make mf_before and mf_after the records around l_time, the time within the series,..." alt="" coords="1546,1352,1706,1396"/>
+<area shape="poly" id="edge75_Node000045_Node000046" title=" " alt="" coords="1774,1374,1707,1376,1707,1371,1779,1374"/>
+<area shape="rect" id="Node000047" href="$classNCTimeSeries.html#a62b7c685c778939ae25f3c2cde58a330" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="1294,1352,1461,1396"/>
+<area shape="poly" id="edge76_Node000046_Node000047" title=" " alt="" coords="1528,1374,1461,1376,1461,1371,1533,1374"/>
 </map>

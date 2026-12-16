@@ -1,0 +1,5 @@
+<map id="NCTimeSeries::select_records" name="NCTimeSeries::select_records">
+<area shape="rect" id="Node000001" title="Make mf_before and mf_after the records around l_time, the time within the series,..." alt="" coords="220,5,380,50"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeries.html#a62b7c685c778939ae25f3c2cde58a330" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="5,5,172,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,28,172,30,172,25,206,27"/>
+</map>

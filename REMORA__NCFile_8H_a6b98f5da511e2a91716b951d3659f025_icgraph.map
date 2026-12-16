@@ -1,39 +1,39 @@
 <map id="BuildLocalFABsFromNetCDFFile" name="BuildLocalFABsFromNetCDFFile">
-<area shape="rect" id="Node000001" title="Read the part of each variable that this rank needs, collectively." alt="" coords="1499,617,1725,645"/>
-<area shape="rect" id="Node000002" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a76c4e61f1e0326039b273b42d86cf0e1" title="helper function to read bathymetry from netcdf" alt="" coords="1270,574,1441,619"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1487,615,1442,611,1441,605,1493,614"/>
-<area shape="rect" id="Node000011" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5bbd9bba762cd0f6e2b0bddec40794c8" title="helper function to read full&#45;domain high resolution bathymetry from netcdf" alt="" coords="1274,223,1437,268"/>
-<area shape="poly" id="edge6_Node000001_Node000011" title=" " alt="" coords="1601,601,1583,541,1553,460,1508,373,1481,332,1450,296,1417,271,1417,266,1453,292,1485,329,1513,371,1558,458,1588,539,1606,603"/>
-<area shape="rect" id="Node000013" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a66213847366a71d26ddeecc68ecf329b" title="helper function for reading in initial biology data from netcdf" alt="" coords="1260,305,1451,333"/>
-<area shape="poly" id="edge9_Node000001_Node000013" title=" " alt="" coords="1597,602,1575,556,1542,495,1500,431,1450,373,1422,352,1393,336,1393,331,1424,347,1453,369,1504,428,1547,493,1580,554,1602,604"/>
-<area shape="rect" id="Node000016" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5fb178a3138c1d7656780d4fabde7adc" title="helper function for reading in full domain high&#45;resolution initial biology data from netcdf" alt="" coords="1261,435,1450,480"/>
-<area shape="poly" id="edge13_Node000001_Node000016" title=" " alt="" coords="1585,606,1527,552,1490,522,1450,495,1428,483,1428,478,1453,490,1493,517,1531,548,1590,607"/>
-<area shape="rect" id="Node000020" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a78bd5062e0ec2fcd1dca3eef59183c2d" title="helper function to read climatology nudging from netcdf" alt="" coords="1034,131,1198,176"/>
-<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="1607,600,1597,522,1587,471,1572,416,1552,360,1525,306,1491,256,1450,213,1422,194,1391,178,1325,159,1259,150,1199,149,1197,144,1259,145,1326,153,1393,174,1424,189,1453,209,1496,252,1530,303,1557,358,1577,415,1592,470,1602,522,1611,603"/>
-<area shape="rect" id="Node000025" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a6fd8cf61106296614d7df8744ad89299" title="helper function to read coriolis factor from netcdf" alt="" coords="1045,54,1187,99"/>
-<area shape="poly" id="edge25_Node000001_Node000025" title=" " alt="" coords="1608,600,1600,516,1590,459,1576,397,1556,333,1529,271,1494,213,1450,162,1421,140,1389,122,1320,96,1250,83,1188,78,1187,73,1250,78,1321,91,1391,117,1424,136,1453,158,1498,210,1534,268,1561,331,1582,395,1596,458,1605,515,1612,603"/>
-<area shape="rect" id="Node000028" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a8d89e4bfbf14efce64cf0ee786d513de" title="helper function for reading in initial state data from netcdf" alt="" coords="1270,971,1442,998"/>
-<area shape="poly" id="edge31_Node000001_Node000028" title=" " alt="" coords="1607,659,1591,724,1562,805,1541,848,1517,889,1487,928,1453,961,1435,972,1433,967,1450,957,1483,924,1512,886,1537,845,1557,803,1586,722,1603,662"/>
-<area shape="rect" id="Node000030" href="$REMORA__ReadFromInitNetcdf_8cpp.html#abe91ca56e4b05a4c4a2a4b1016b27e6d" title="helper function for reading in full domain high&#45;resolution initial state data from netcdf" alt="" coords="1270,1022,1441,1067"/>
-<area shape="poly" id="edge34_Node000001_Node000030" title=" " alt="" coords="1608,659,1595,731,1566,825,1546,875,1520,924,1490,971,1453,1012,1437,1024,1435,1019,1450,1008,1485,967,1516,922,1541,873,1561,823,1589,730,1605,662"/>
-<area shape="rect" id="Node000032" href="$REMORA__ReadFromInitNetcdf_8cpp.html#aadef9052756de6e9c1c149844bad7b8b" title="helper function to read grid variables from netcdf" alt="" coords="1278,505,1433,549"/>
-<area shape="poly" id="edge37_Node000001_Node000032" title=" " alt="" coords="1563,611,1450,564,1421,553,1421,547,1452,559,1568,611"/>
-<area shape="rect" id="Node000036" href="$REMORA__ReadFromInitNetcdf_8cpp.html#ae16013f87f23cc7a276cb39bf3aa9284" title="helper function to read full&#45;domain high resolution grid variables from netcdf" alt="" coords="1274,713,1437,757"/>
-<area shape="poly" id="edge47_Node000001_Node000036" title=" " alt="" coords="1568,651,1452,703,1422,715,1420,710,1450,698,1563,652"/>
-<area shape="rect" id="Node000038" href="$classNCTimeSeries.html#a297437358973471709cbec9de11a24bb" title="Read in data from file at time index itime and fill into mf." alt="" coords="1280,1091,1431,1136"/>
-<area shape="poly" id="edge50_Node000001_Node000038" title=" " alt="" coords="1610,658,1601,742,1575,854,1555,915,1528,975,1495,1031,1453,1081,1432,1096,1431,1091,1449,1077,1490,1028,1523,972,1550,913,1570,853,1595,741,1607,662"/>
-<area shape="rect" id="Node000041" href="$REMORA__ReadFromInitNetcdf_8cpp.html#adcf33d0f851bf1c4404af8c06b57485a" title="helper function for reading in the rho&#45;point land&#45;sea mask from netcdf" alt="" coords="1262,383,1449,410"/>
-<area shape="poly" id="edge53_Node000001_Node000041" title=" " alt="" coords="1595,603,1572,565,1540,516,1498,467,1450,425,1427,413,1427,408,1453,421,1502,463,1544,513,1577,562,1600,604"/>
-<area shape="rect" id="Node000050" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a8c5d572b0c5c2e4e60331d5786e8058e" title="helper function to read full&#45;domain high resolution land/sea mask from netcdf" alt="" coords="1264,782,1448,827"/>
-<area shape="poly" id="edge61_Node000001_Node000050" title=" " alt="" coords="1590,655,1531,714,1493,745,1453,772,1429,784,1427,779,1450,767,1490,741,1527,710,1585,657"/>
-<area shape="rect" id="Node000052" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a0239484ed75545b28ceb213fb977a0b0" title="helper function to read grid variables a file may or may not carry (spherical coordinates,..." alt="" coords="1284,643,1427,688"/>
-<area shape="poly" id="edge64_Node000001_Node000052" title=" " alt="" coords="1487,648,1428,659,1427,654,1493,647"/>
-<area shape="rect" id="Node000054" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a123ce477801c8a252eb39d0034b1fe8d" title="helper function to read sea surface height from netcdf" alt="" coords="1270,851,1441,878"/>
-<area shape="poly" id="edge69_Node000001_Node000054" title=" " alt="" coords="1599,657,1577,701,1544,750,1502,799,1453,841,1431,852,1429,847,1450,837,1499,795,1540,746,1572,698,1595,660"/>
-<area shape="rect" id="Node000057" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a63d3c81ba917df943834a3977265e633" title="helper function to read high&#45;resolution full&#45;domain sea surface height from netcdf" alt="" coords="1271,902,1440,947"/>
-<area shape="poly" id="edge73_Node000001_Node000057" title=" " alt="" coords="1603,658,1582,710,1550,772,1507,836,1481,865,1453,892,1435,904,1433,899,1450,888,1478,862,1503,832,1545,769,1577,707,1598,661"/>
+<area shape="rect" id="Node000001" title="Read the part of each variable that this rank needs, collectively." alt="" coords="1498,617,1724,645"/>
+<area shape="rect" id="Node000002" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a76c4e61f1e0326039b273b42d86cf0e1" title="helper function to read bathymetry from netcdf" alt="" coords="1269,574,1440,619"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1486,615,1441,611,1440,605,1492,614"/>
+<area shape="rect" id="Node000011" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5bbd9bba762cd0f6e2b0bddec40794c8" title="helper function to read full&#45;domain high resolution bathymetry from netcdf" alt="" coords="1273,223,1436,268"/>
+<area shape="poly" id="edge6_Node000001_Node000011" title=" " alt="" coords="1600,601,1582,541,1552,460,1507,373,1480,332,1449,296,1416,271,1416,266,1452,292,1484,329,1512,371,1557,458,1587,539,1605,603"/>
+<area shape="rect" id="Node000013" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a66213847366a71d26ddeecc68ecf329b" title="helper function for reading in initial biology data from netcdf" alt="" coords="1259,305,1450,333"/>
+<area shape="poly" id="edge9_Node000001_Node000013" title=" " alt="" coords="1596,602,1574,556,1541,495,1499,431,1449,373,1421,352,1392,336,1392,331,1423,347,1452,369,1503,428,1546,493,1579,554,1601,604"/>
+<area shape="rect" id="Node000016" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a5fb178a3138c1d7656780d4fabde7adc" title="helper function for reading in full domain high&#45;resolution initial biology data from netcdf" alt="" coords="1260,435,1449,480"/>
+<area shape="poly" id="edge13_Node000001_Node000016" title=" " alt="" coords="1584,606,1526,552,1489,522,1449,495,1427,483,1427,478,1452,490,1492,517,1530,548,1589,607"/>
+<area shape="rect" id="Node000020" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a78bd5062e0ec2fcd1dca3eef59183c2d" title="helper function to read climatology nudging from netcdf" alt="" coords="1034,131,1197,176"/>
+<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="1606,600,1596,522,1586,471,1571,416,1551,360,1524,306,1490,256,1449,213,1421,194,1390,179,1325,159,1258,150,1198,149,1197,144,1259,145,1326,153,1392,174,1424,189,1452,209,1495,252,1529,303,1556,358,1576,415,1591,470,1601,522,1610,603"/>
+<area shape="rect" id="Node000025" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a6fd8cf61106296614d7df8744ad89299" title="helper function to read coriolis factor from netcdf" alt="" coords="1044,54,1186,99"/>
+<area shape="poly" id="edge25_Node000001_Node000025" title=" " alt="" coords="1607,600,1599,516,1589,459,1575,397,1555,333,1528,271,1493,213,1449,162,1420,140,1388,122,1319,97,1249,83,1188,78,1186,73,1250,78,1320,91,1390,117,1423,136,1452,158,1497,210,1533,268,1560,331,1581,395,1595,458,1604,515,1611,603"/>
+<area shape="rect" id="Node000028" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a8d89e4bfbf14efce64cf0ee786d513de" title="helper function for reading in initial state data from netcdf" alt="" coords="1268,971,1441,998"/>
+<area shape="poly" id="edge31_Node000001_Node000028" title=" " alt="" coords="1606,659,1590,724,1561,805,1540,848,1516,889,1486,928,1452,961,1434,972,1432,967,1449,957,1482,924,1511,886,1536,845,1556,803,1585,722,1602,662"/>
+<area shape="rect" id="Node000030" href="$REMORA__ReadFromInitNetcdf_8cpp.html#abe91ca56e4b05a4c4a2a4b1016b27e6d" title="helper function for reading in full domain high&#45;resolution initial state data from netcdf" alt="" coords="1270,1022,1440,1067"/>
+<area shape="poly" id="edge34_Node000001_Node000030" title=" " alt="" coords="1607,659,1594,731,1565,825,1545,875,1519,924,1489,971,1452,1012,1436,1024,1434,1019,1449,1008,1484,967,1515,922,1540,873,1560,823,1588,730,1604,662"/>
+<area shape="rect" id="Node000032" href="$REMORA__ReadFromInitNetcdf_8cpp.html#aadef9052756de6e9c1c149844bad7b8b" title="helper function to read grid variables from netcdf" alt="" coords="1277,505,1432,549"/>
+<area shape="poly" id="edge37_Node000001_Node000032" title=" " alt="" coords="1562,611,1449,564,1420,553,1420,547,1451,559,1567,611"/>
+<area shape="rect" id="Node000036" href="$REMORA__ReadFromInitNetcdf_8cpp.html#ae16013f87f23cc7a276cb39bf3aa9284" title="helper function to read full&#45;domain high resolution grid variables from netcdf" alt="" coords="1273,713,1436,757"/>
+<area shape="poly" id="edge47_Node000001_Node000036" title=" " alt="" coords="1567,651,1451,703,1421,715,1419,710,1449,698,1562,652"/>
+<area shape="rect" id="Node000038" href="$classNCTimeSeries.html#a297437358973471709cbec9de11a24bb" title="Read in data from file at time index itime and fill into mf." alt="" coords="1280,1091,1430,1136"/>
+<area shape="poly" id="edge50_Node000001_Node000038" title=" " alt="" coords="1609,658,1600,742,1574,854,1554,915,1527,975,1494,1031,1452,1081,1431,1096,1430,1091,1448,1077,1489,1028,1522,972,1549,913,1569,853,1594,741,1606,662"/>
+<area shape="rect" id="Node000041" href="$REMORA__ReadFromInitNetcdf_8cpp.html#adcf33d0f851bf1c4404af8c06b57485a" title="helper function for reading in the rho&#45;point land&#45;sea mask from netcdf" alt="" coords="1262,383,1448,410"/>
+<area shape="poly" id="edge53_Node000001_Node000041" title=" " alt="" coords="1594,603,1571,565,1539,516,1497,467,1449,425,1426,413,1426,408,1452,421,1501,463,1543,513,1576,562,1599,604"/>
+<area shape="rect" id="Node000050" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a8c5d572b0c5c2e4e60331d5786e8058e" title="helper function to read full&#45;domain high resolution land/sea mask from netcdf" alt="" coords="1262,782,1447,827"/>
+<area shape="poly" id="edge61_Node000001_Node000050" title=" " alt="" coords="1589,655,1530,714,1492,745,1452,772,1428,784,1426,779,1449,767,1489,741,1526,710,1584,657"/>
+<area shape="rect" id="Node000052" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a0239484ed75545b28ceb213fb977a0b0" title="helper function to read grid variables a file may or may not carry (spherical coordinates,..." alt="" coords="1284,643,1426,688"/>
+<area shape="poly" id="edge64_Node000001_Node000052" title=" " alt="" coords="1486,648,1427,659,1426,654,1492,647"/>
+<area shape="rect" id="Node000054" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a123ce477801c8a252eb39d0034b1fe8d" title="helper function to read sea surface height from netcdf" alt="" coords="1269,851,1440,878"/>
+<area shape="poly" id="edge69_Node000001_Node000054" title=" " alt="" coords="1598,657,1576,701,1543,750,1501,799,1452,841,1430,852,1428,847,1449,837,1498,795,1539,746,1571,698,1594,660"/>
+<area shape="rect" id="Node000057" href="$REMORA__ReadFromInitNetcdf_8cpp.html#a63d3c81ba917df943834a3977265e633" title="helper function to read high&#45;resolution full&#45;domain sea surface height from netcdf" alt="" coords="1270,902,1439,947"/>
+<area shape="poly" id="edge73_Node000001_Node000057" title=" " alt="" coords="1602,658,1581,710,1549,772,1506,836,1480,865,1452,892,1434,904,1432,899,1449,888,1477,862,1502,832,1544,769,1576,707,1597,661"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#a0ef7e1a0115224b728f17587feeebe9f" title="Bathymetry data initialization from NetCDF file." alt="" coords="779,609,970,653"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1252,605,971,627,970,622,1257,603"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1251,605,971,627,970,622,1256,603"/>
 <area shape="rect" id="Node000004" href="$classREMORA.html#a97de693d117772818b80fb566720d4c1" title="Initialize bathymetry from file or analytic." alt="" coords="539,617,728,645"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="761,632,730,634,728,629,766,630"/>
 <area shape="rect" id="Node000005" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="310,567,452,594"/>
@@ -41,17 +41,17 @@
 <area shape="rect" id="Node000006" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="5,558,224,603"/>
 <area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="292,582,225,583,223,578,296,579"/>
 <area shape="rect" id="Node000012" href="$classREMORA.html#ac5a5a4afe0cef11dd2474adf224c7c00" title="Full domain high&#45;res bathymetry data initialization from NetCDF file." alt="" coords="538,226,729,271"/>
-<area shape="poly" id="edge7_Node000011_Node000012" title=" " alt="" coords="1256,248,730,251,729,245,1261,244"/>
+<area shape="poly" id="edge7_Node000011_Node000012" title=" " alt="" coords="1256,248,730,251,729,245,1260,244"/>
 <area shape="poly" id="edge8_Node000012_Node000005" title=" " alt="" coords="541,281,540,285,507,319,478,357,454,398,434,439,404,515,388,567,383,565,399,513,429,437,449,395,474,354,503,315,536,281,544,277"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#a15ddefdbd26fea9e9b3562ea21e59345" title="Biology initialization from NetCDF file." alt="" coords="1035,281,1197,325"/>
-<area shape="poly" id="edge10_Node000013_Node000014" title=" " alt="" coords="1242,312,1198,311,1197,306,1247,311"/>
+<area shape="rect" id="Node000014" href="$classREMORA.html#a15ddefdbd26fea9e9b3562ea21e59345" title="Biology initialization from NetCDF file." alt="" coords="1034,281,1196,325"/>
+<area shape="poly" id="edge10_Node000013_Node000014" title=" " alt="" coords="1241,312,1198,311,1196,306,1246,311"/>
 <area shape="rect" id="Node000015" href="$classREMORA.html#a1966607dcd3ea0c74232698e2853013f" title="Initialize biology tracers from whichever source remora.biology_ic_type selects. Call after the physi..." alt="" coords="544,295,724,322"/>
 <area shape="poly" id="edge11_Node000014_Node000015" title=" " alt="" coords="1016,305,777,308,725,309,723,304,777,303,1021,302"/>
 <area shape="poly" id="edge12_Node000015_Node000005" title=" " alt="" coords="598,334,540,386,494,436,452,488,394,568,390,565,448,484,490,433,536,382,602,330"/>
-<area shape="rect" id="Node000017" href="$classREMORA.html#a38fd5da4d5547fc8598be2a73995644a" title="Full&#45;domain high&#45;res biology initialization from NetCDF file." alt="" coords="1020,438,1212,483"/>
-<area shape="poly" id="edge14_Node000016_Node000017" title=" " alt="" coords="1243,460,1213,462,1212,457,1248,458"/>
+<area shape="rect" id="Node000017" href="$classREMORA.html#a38fd5da4d5547fc8598be2a73995644a" title="Full&#45;domain high&#45;res biology initialization from NetCDF file." alt="" coords="1020,438,1211,483"/>
+<area shape="poly" id="edge14_Node000016_Node000017" title=" " alt="" coords="1242,460,1212,462,1211,457,1247,458"/>
 <area shape="rect" id="Node000018" href="$classREMORA.html#a200622845136b65db9af9548ffd73a06" title="Full&#45;domain counterpart of init_biology_ic, for the hires_init_level average&#45;down path." alt="" coords="793,438,956,483"/>
-<area shape="poly" id="edge15_Node000017_Node000018" title=" " alt="" coords="1002,461,957,463,955,458,1007,460"/>
+<area shape="poly" id="edge15_Node000017_Node000018" title=" " alt="" coords="1001,461,957,463,955,458,1006,460"/>
 <area shape="poly" id="edge18_Node000018_Node000005" title=" " alt="" coords="775,466,662,480,600,492,539,507,465,537,407,568,404,564,463,532,537,502,599,486,662,475,780,463"/>
 <area shape="rect" id="Node000019" href="$classREMORA.html#a997124593f51976bc6af0a401ecb72aa" title="Initialize high&#45;resolution initial data, zeta included, from analytic functions." alt="" coords="538,397,729,441"/>
 <area shape="poly" id="edge16_Node000018_Node000019" title=" " alt="" coords="776,445,730,438,729,433,781,443"/>
@@ -73,16 +73,16 @@
 <area shape="poly" id="edge29_Node000027_Node000023" title=" " alt="" coords="535,76,492,80,489,75,540,73"/>
 <area shape="poly" id="edge30_Node000027_Node000024" title=" " alt="" coords="554,89,539,96,515,108,491,121,413,161,409,157,489,117,512,103,537,91,558,85"/>
 <area shape="rect" id="Node000029" href="$classREMORA.html#a54b7048bd828c4a13fe687d951211fa1" title="Problem initialization from NetCDF file." alt="" coords="543,953,724,997"/>
-<area shape="poly" id="edge32_Node000028_Node000029" title=" " alt="" coords="1251,984,725,979,725,974,1256,982"/>
+<area shape="poly" id="edge32_Node000028_Node000029" title=" " alt="" coords="1250,984,725,979,725,974,1255,982"/>
 <area shape="poly" id="edge33_Node000029_Node000005" title=" " alt="" coords="548,944,536,936,500,893,469,846,444,796,424,746,396,656,384,597,385,592,401,654,429,744,449,794,474,843,504,890,540,932,553,945"/>
 <area shape="rect" id="Node000031" href="$classREMORA.html#a9ababbae753b6ed201f21c2213bc424a" title="High resolution roblem initialization from NetCDF file." alt="" coords="548,1022,719,1067"/>
-<area shape="poly" id="edge35_Node000030_Node000031" title=" " alt="" coords="1252,1045,720,1047,720,1042,1258,1044"/>
+<area shape="poly" id="edge35_Node000030_Node000031" title=" " alt="" coords="1252,1045,720,1047,720,1042,1257,1044"/>
 <area shape="poly" id="edge36_Node000031_Node000005" title=" " alt="" coords="538,1012,536,1012,494,960,460,902,433,840,413,778,389,667,382,597,384,592,394,666,418,777,438,838,464,899,498,957,540,1008,544,1013"/>
-<area shape="rect" id="Node000033" href="$classREMORA.html#a28ead55a72d9a23865ce34637ec1fd22" title="Grid variable initialization from NetCDF file." alt="" coords="1029,531,1203,576"/>
-<area shape="poly" id="edge38_Node000032_Node000033" title=" " alt="" coords="1261,538,1204,547,1203,541,1266,537"/>
-<area shape="poly" id="edge39_Node000033_Node000004" title=" " alt="" coords="1011,564,900,580,778,599,689,619,687,614,777,594,899,575,1016,563"/>
+<area shape="rect" id="Node000033" href="$classREMORA.html#a28ead55a72d9a23865ce34637ec1fd22" title="Grid variable initialization from NetCDF file." alt="" coords="1028,531,1202,576"/>
+<area shape="poly" id="edge38_Node000032_Node000033" title=" " alt="" coords="1259,538,1204,547,1202,541,1264,537"/>
+<area shape="poly" id="edge39_Node000033_Node000004" title=" " alt="" coords="1010,565,900,580,778,599,689,619,687,614,777,594,899,575,1015,563"/>
 <area shape="rect" id="Node000034" href="$classREMORA.html#a439f8f03125dcd44558f1d34e9c45d4b" title="Set pm and pn arrays and x/y coords on level lev." alt="" coords="785,507,964,534"/>
-<area shape="poly" id="edge40_Node000033_Node000034" title=" " alt="" coords="1011,540,965,535,964,530,1016,539"/>
+<area shape="poly" id="edge40_Node000033_Node000034" title=" " alt="" coords="1010,540,965,535,964,530,1015,539"/>
 <area shape="poly" id="edge46_Node000034_Node000004" title=" " alt="" coords="799,542,779,555,765,566,755,577,746,589,731,601,692,619,689,614,728,597,742,586,751,574,761,562,776,550,804,539"/>
 <area shape="poly" id="edge43_Node000034_Node000005" title=" " alt="" coords="805,540,730,558,582,574,453,581,451,576,581,569,729,552,810,537"/>
 <area shape="poly" id="edge44_Node000034_Node000023" title=" " alt="" coords="776,496,775,497,764,479,757,457,750,402,750,336,754,266,758,196,757,132,748,79,739,60,728,45,694,23,655,11,614,8,572,13,530,22,491,35,425,64,422,60,489,30,529,17,571,7,614,3,656,6,696,18,731,41,744,57,753,78,762,131,763,196,759,266,756,336,755,401,762,456,769,477,779,493,781,496"/>
@@ -90,38 +90,38 @@
 <area shape="rect" id="Node000035" href="$classREMORA.html#abaf362ee14357b8dc0091e3ac3e98cef" title="Initialize initial problem data from analytic functions." alt="" coords="550,516,717,544"/>
 <area shape="poly" id="edge41_Node000034_Node000035" title=" " alt="" coords="767,525,718,529,717,524,772,523"/>
 <area shape="poly" id="edge42_Node000035_Node000005" title=" " alt="" coords="544,549,454,569,451,564,548,546"/>
-<area shape="rect" id="Node000037" href="$classREMORA.html#acb0bcd1a8a9cceacaa80cdf8469de722" title="Full domain high&#45;res grid variable initialization from NetCDF file." alt="" coords="1020,722,1212,767"/>
-<area shape="poly" id="edge48_Node000036_Node000037" title=" " alt="" coords="1256,739,1213,743,1212,738,1261,738"/>
-<area shape="poly" id="edge49_Node000037_Node000005" title=" " alt="" coords="1002,751,882,756,748,755,625,747,575,739,537,728,488,700,446,663,412,626,392,597,392,592,416,622,449,659,491,696,539,723,576,734,625,742,748,750,882,751,1007,749"/>
-<area shape="rect" id="Node000039" href="$classNCTimeSeries.html#af31ecafe5c95ce1b3a0d1da2f3606853" title="Interpolate the records around l_time, the time within the series, into mf_interp_lev0,..." alt="" coords="1020,1091,1212,1136"/>
-<area shape="poly" id="edge51_Node000038_Node000039" title=" " alt="" coords="1262,1114,1213,1116,1213,1111,1267,1114"/>
-<area shape="rect" id="Node000040" href="$classNCTimeSeries.html#adf5aedc7963f0a326084362439be00a8" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="791,1091,958,1136"/>
-<area shape="poly" id="edge52_Node000039_Node000040" title=" " alt="" coords="1001,1114,958,1116,958,1111,1006,1114"/>
+<area shape="rect" id="Node000037" href="$classREMORA.html#acb0bcd1a8a9cceacaa80cdf8469de722" title="Full domain high&#45;res grid variable initialization from NetCDF file." alt="" coords="1020,722,1211,767"/>
+<area shape="poly" id="edge48_Node000036_Node000037" title=" " alt="" coords="1255,739,1212,743,1211,738,1260,738"/>
+<area shape="poly" id="edge49_Node000037_Node000005" title=" " alt="" coords="1001,751,882,756,748,755,625,747,575,739,537,728,488,700,446,663,412,626,392,597,392,592,416,622,449,659,491,696,539,723,576,734,625,742,748,750,882,751,1006,749"/>
+<area shape="rect" id="Node000039" href="$classNCTimeSeries.html#a7ea2b535ade6b6b086fe9b3766355968" title="Make mf_before and mf_after the records around l_time, the time within the series,..." alt="" coords="1035,1091,1196,1136"/>
+<area shape="poly" id="edge51_Node000038_Node000039" title=" " alt="" coords="1261,1114,1196,1116,1196,1111,1267,1114"/>
+<area shape="rect" id="Node000040" href="$classNCTimeSeries.html#a62b7c685c778939ae25f3c2cde58a330" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="791,1091,958,1136"/>
+<area shape="poly" id="edge52_Node000039_Node000040" title=" " alt="" coords="1017,1114,958,1116,958,1111,1022,1114"/>
 <area shape="rect" id="Node000042" href="$classREMORA.html#abb7789656b412cf7e757f5c37063ba11" title="fill a rho&#45;point mask on any layout of level lev from its NetCDF grid file(s)" alt="" coords="1029,369,1202,413"/>
-<area shape="poly" id="edge54_Node000041_Node000042" title=" " alt="" coords="1244,395,1204,396,1202,390,1249,393"/>
+<area shape="poly" id="edge54_Node000041_Node000042" title=" " alt="" coords="1243,395,1203,396,1202,390,1249,393"/>
 <area shape="rect" id="Node000043" href="$classREMORA.html#a56f3f11b335276a5e69e181b91c9798b" title="Mask data initialization from NetCDF file." alt="" coords="796,318,953,363"/>
-<area shape="poly" id="edge55_Node000042_Node000043" title=" " alt="" coords="1012,370,954,360,953,354,1017,369"/>
+<area shape="poly" id="edge55_Node000042_Node000043" title=" " alt="" coords="1010,370,954,360,953,354,1016,369"/>
 <area shape="rect" id="Node000045" href="$classREMORA.html#a9ed02ad43e240c72a684c03a4f694b3b" title="The rho&#45;point mask a level lev on mskr&#39;s layout would get, before that level exists; false if it cann..." alt="" coords="777,387,972,414"/>
-<area shape="poly" id="edge60_Node000042_Node000045" title=" " alt="" coords="1011,396,973,399,971,394,1016,394"/>
+<area shape="poly" id="edge60_Node000042_Node000045" title=" " alt="" coords="1010,396,973,399,971,394,1015,394"/>
 <area shape="rect" id="Node000044" href="$classREMORA.html#aa9638e2581502265dc5d9df5e30c9ee7" title="Initialize land&#45;sea masks from file or analytic." alt="" coords="556,175,712,202"/>
 <area shape="poly" id="edge56_Node000043_Node000044" title=" " alt="" coords="841,307,791,260,761,236,728,216,704,205,703,200,731,211,764,232,795,256,846,306"/>
 <area shape="poly" id="edge57_Node000044_Node000005" title=" " alt="" coords="541,212,540,216,501,257,469,305,443,356,423,408,397,503,386,567,381,565,392,502,418,406,438,354,464,302,497,254,536,212,544,208"/>
 <area shape="poly" id="edge58_Node000044_Node000023" title=" " alt="" coords="555,171,537,166,475,138,422,110,421,105,477,133,539,161,560,169"/>
 <area shape="poly" id="edge59_Node000044_Node000024" title=" " alt="" coords="538,184,470,181,467,176,542,182"/>
 <area shape="rect" id="Node000051" href="$classREMORA.html#a23120c9c7b01861156f7cd09e970c55c" title="Full domain high&#45;res mask data initialization from NetCDF file." alt="" coords="779,782,970,827"/>
-<area shape="poly" id="edge62_Node000050_Node000051" title=" " alt="" coords="1245,805,971,807,970,802,1251,804"/>
+<area shape="poly" id="edge62_Node000050_Node000051" title=" " alt="" coords="1245,805,971,807,970,802,1250,804"/>
 <area shape="poly" id="edge63_Node000051_Node000005" title=" " alt="" coords="761,814,709,815,650,808,592,795,537,772,509,754,483,732,439,682,407,633,389,597,389,592,411,630,443,679,487,728,512,750,539,767,593,790,651,803,709,810,766,813"/>
-<area shape="poly" id="edge65_Node000052_Node000033" title=" " alt="" coords="1272,637,1259,633,1156,579,1156,574,1261,629,1277,637"/>
-<area shape="poly" id="edge66_Node000052_Node000037" title=" " alt="" coords="1268,694,1187,724,1186,719,1273,693"/>
+<area shape="poly" id="edge65_Node000052_Node000033" title=" " alt="" coords="1271,637,1258,633,1155,579,1155,574,1260,629,1276,637"/>
+<area shape="poly" id="edge66_Node000052_Node000037" title=" " alt="" coords="1267,694,1187,724,1185,719,1272,693"/>
 <area shape="rect" id="Node000053" href="$classREMORA.html#a9fc42e5ce68b85085e800168c5ec442f" title="Read the grid file&#39;s refinement variable into vec_refine_full_domain." alt="" coords="541,669,726,713"/>
-<area shape="poly" id="edge67_Node000052_Node000053" title=" " alt="" coords="1267,670,727,690,727,685,1271,667"/>
+<area shape="poly" id="edge67_Node000052_Node000053" title=" " alt="" coords="1266,670,727,690,726,685,1270,667"/>
 <area shape="poly" id="edge68_Node000053_Node000005" title=" " alt="" coords="551,663,537,659,410,597,409,592,539,654,556,662"/>
-<area shape="rect" id="Node000055" href="$classREMORA.html#a9147d37874b2c7e11f94c1600b57a1c0" title="Sea&#45;surface height data initialization from NetCDF file." alt="" coords="1026,842,1206,887"/>
-<area shape="poly" id="edge70_Node000054_Node000055" title=" " alt="" coords="1252,865,1207,867,1206,862,1257,864"/>
+<area shape="rect" id="Node000055" href="$classREMORA.html#a9147d37874b2c7e11f94c1600b57a1c0" title="Sea&#45;surface height data initialization from NetCDF file." alt="" coords="1025,842,1206,887"/>
+<area shape="poly" id="edge70_Node000054_Node000055" title=" " alt="" coords="1251,865,1206,867,1206,862,1256,864"/>
 <area shape="rect" id="Node000056" href="$classREMORA.html#a8bea1c2033283ac78b162e0de2d11c7e" title="Initialize zeta from file or analytic." alt="" coords="804,851,945,878"/>
-<area shape="poly" id="edge71_Node000055_Node000056" title=" " alt="" coords="1008,865,946,867,945,862,1013,864"/>
+<area shape="poly" id="edge71_Node000055_Node000056" title=" " alt="" coords="1007,865,946,867,945,862,1012,864"/>
 <area shape="poly" id="edge72_Node000056_Node000005" title=" " alt="" coords="785,872,729,873,664,865,598,849,566,836,537,820,505,796,477,767,433,703,402,641,386,597,387,592,407,638,437,700,481,764,509,792,539,815,568,831,599,844,665,860,729,868,791,871"/>
-<area shape="rect" id="Node000058" href="$classREMORA.html#a1c1ee9da7ff66b36615f16f068f7f5bd" title="Full&#45;domain high res sea&#45;surface height data initialization from NetCDF file." alt="" coords="1031,911,1201,956"/>
-<area shape="poly" id="edge74_Node000057_Node000058" title=" " alt="" coords="1253,929,1202,933,1201,928,1258,928"/>
+<area shape="rect" id="Node000058" href="$classREMORA.html#a1c1ee9da7ff66b36615f16f068f7f5bd" title="Full&#45;domain high res sea&#45;surface height data initialization from NetCDF file." alt="" coords="1030,911,1200,956"/>
+<area shape="poly" id="edge74_Node000057_Node000058" title=" " alt="" coords="1252,929,1201,933,1201,928,1258,928"/>
 <area shape="poly" id="edge75_Node000058_Node000005" title=" " alt="" coords="1012,935,890,935,750,926,624,908,573,895,537,877,500,847,470,810,444,770,424,728,396,650,384,597,385,592,401,648,429,726,449,767,474,807,504,843,539,873,575,890,625,903,751,921,890,930,1017,934"/>
 </map>

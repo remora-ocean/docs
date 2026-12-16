@@ -1,0 +1,8 @@
+<map id="NCTimeSeries::interpolate_records_in_time" name="NCTimeSeries::interpolate_records_in_time">
+<area shape="rect" id="Node000001" title="Interpolate in time, to l_time, between the records before and after that select_records chose,..." alt="" coords="405,36,597,81"/>
+<area shape="rect" id="Node000002" href="$classNCTimeSeries.html#a709eafc39530a71eafd611abc0f3e2e3" title="Fill mf_to_fill_lev on level lev, above 0, interpolating in space from the level&#45;0 records interpolat..." alt="" coords="220,5,357,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="387,42,357,40,358,35,392,42"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeries.html#a62b7c685c778939ae25f3c2cde58a330" title="Calculate interpolated values at time, in seconds on the model clock, and fill data for level lev." alt="" coords="5,36,172,81"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="387,62,357,65,220,65,172,64,172,59,220,60,357,60,392,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="202,41,173,48,172,43,207,40"/>
+</map>
