@@ -116,7 +116,7 @@ Enumerations</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Index constants for driver_atmos_state_from_driver and the matching atmospheric forcing MultiFab vector passed to <a class="el" href="classREMORA.html#aa8d92cad90026002f74faa5da3b4d09a" title="Receives atmospheric states from the driver and applies unit conversions.">REMORA::ApplyAtmosphericStates</a>. </p>
-<p>Order mirrors AtmosToOceanIndex (state lanes 0-8) from ERFRemoraCouplingContract.H; Pair uses <a class="el" href="classREMORA.html" title="Class that stores all relevant simulation state data with methods for time stepping.">REMORA</a>'s internal naming convention rather than the contract's Patm. </p>
+<p>Order mirrors AtmosToOceanIndex (state lanes 0-8) from ERFRemoraCouplingContract.H; Pair uses <a class="el" href="classREMORA.html" title="Class that stores all relevant simulation state data with methods for time stepping.">REMORA</a>'s internal naming convention rather than the contract's Patm. A negative Qair marks a cell the atmosphere has no value for, which takes remora.air_humidity instead. </p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="afe0f9c3c78dccb79cd25d44b754081a4" name="afe0f9c3c78dccb79cd25d44b754081a4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe0f9c3c78dccb79cd25d44b754081a4">&#9670;&#160;</a></span>anonymous enum</h2>
@@ -151,7 +151,7 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="afe0f9c3c78dccb79cd25d44b754081a4aae2f525eb9b6db40a2d89c4fec0e0c4c" name="afe0f9c3c78dccb79cd25d44b754081a4aae2f525eb9b6db40a2d89c4fec0e0c4c"></a>NumTypes&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="REMORA__IndexDefines_8H_source.html#l00131">131</a> of file <a class="el" href="REMORA__IndexDefines_8H_source.html">REMORA_IndexDefines.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA__IndexDefines_8H_source.html#l00132">132</a> of file <a class="el" href="REMORA__IndexDefines_8H_source.html">REMORA_IndexDefines.H</a>.</p>
 
 </div>
 </div>
