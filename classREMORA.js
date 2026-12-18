@@ -183,6 +183,7 @@ var classREMORA =
     [ "inject_mask_outside_domain", "classREMORA.html#a7add27106d6d3a57a560e18ad8218d50", null ],
     [ "interp_staggered_coords_from_coarse", "classREMORA.html#adbcf9b18cf53f0d01e9ddcc9e3c94acf", null ],
     [ "is_it_time_for_action", "classREMORA.html#ac1343ee03c1a0119736b4afe199019f3", null ],
+    [ "keep_old_values", "classREMORA.html#a4df1c1cc069abf30ab1c2ccae16be925", null ],
     [ "kpp_bottom_layer_depth", "classREMORA.html#a22b2818e245e73b58056ebf8fe557fa4", null ],
     [ "kpp_bottom_layer_mixing", "classREMORA.html#aa96ae0ba9cea7decff26a242a000aa5d", null ],
     [ "kpp_layer_fields", "classREMORA.html#a0fcdf0e498a29570e175f6048f2503c3", null ],

@@ -1,0 +1,5 @@
+<map id="REMORA::keep_old_values" name="REMORA::keep_old_values">
+<area shape="rect" id="Node000001" title="After a fill of a remade level, put back the values its old grids had." alt="" coords="228,5,422,33"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="5,5,180,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,19,180,22,180,17,215,19"/>
+</map>
