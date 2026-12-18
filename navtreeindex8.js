@@ -1,5 +1,10 @@
 var NAVTREEINDEX8 =
 {
+"classREMORAFillPatcher.html#aee9dc92468a2d0e0e469845672cfe222":[2,0,31,28],
+"classREMORAFillPatcher.html#af18e2df46a9b80a67e7e3ca2fc87fadc":[2,0,31,6],
+"classREMORAPC.html":[2,0,37],
+"classREMORAPC.html#a1784fd8f8c1138e0bd121bf276c54252":[2,0,37,4],
+"classREMORAPC.html#a301bb1364b4b5026393d8215ae46b410":[2,0,37,15],
 "classREMORAPC.html#a3d05b3716b42dc91eaa4b63b8f44b61b":[2,0,37,8],
 "classREMORAPC.html#a48381e7e9e3a34bbad618d870bace3d3":[2,0,37,13],
 "classREMORAPC.html#a4bc0a8ad2c6ec1aa4570e75531b5c38b":[2,0,37,5],
@@ -244,10 +249,5 @@ var NAVTREEINDEX8 =
 "globals_func_l.html":[3,1,1,9],
 "globals_func_m.html":[3,1,1,10],
 "globals_func_n.html":[3,1,1,11],
-"globals_func_p.html":[3,1,1,12],
-"globals_func_q.html":[3,1,1,13],
-"globals_func_r.html":[3,1,1,14],
-"globals_func_s.html":[3,1,1,15],
-"globals_g.html":[3,1,0,6],
-"globals_h.html":[3,1,0,7]
+"globals_func_p.html":[3,1,1,12]
 };

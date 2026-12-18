@@ -177,7 +177,8 @@ var searchData=
   ['remora_5ftracers_2ecpp_174',['REMORA_Tracers.cpp',['../REMORA__Tracers_8cpp.html',1,'']]],
   ['remora_5fupdate_5fmassflux_5f3d_2ecpp_175',['REMORA_update_massflux_3d.cpp',['../REMORA__update__massflux__3d_8cpp.html',1,'']]],
   ['remora_5fuv3dmix_2ecpp_176',['REMORA_uv3dmix.cpp',['../REMORA__uv3dmix_8cpp.html',1,'']]],
-  ['remora_5fvert_5fmean_5f3d_2ecpp_177',['REMORA_vert_mean_3d.cpp',['../REMORA__vert__mean__3d_8cpp.html',1,'']]],
-  ['remora_5fvert_5fvisc_5f3d_2ecpp_178',['REMORA_vert_visc_3d.cpp',['../REMORA__vert__visc__3d_8cpp.html',1,'']]],
-  ['remora_5fwritejobinfo_2ecpp_179',['REMORA_writeJobInfo.cpp',['../REMORA__writeJobInfo_8cpp.html',1,'']]]
+  ['remora_5fvert_5fadv_5fimplicit_2ecpp_177',['REMORA_vert_adv_implicit.cpp',['../REMORA__vert__adv__implicit_8cpp.html',1,'']]],
+  ['remora_5fvert_5fmean_5f3d_2ecpp_178',['REMORA_vert_mean_3d.cpp',['../REMORA__vert__mean__3d_8cpp.html',1,'']]],
+  ['remora_5fvert_5fvisc_5f3d_2ecpp_179',['REMORA_vert_visc_3d.cpp',['../REMORA__vert__visc__3d_8cpp.html',1,'']]],
+  ['remora_5fwritejobinfo_2ecpp_180',['REMORA_writeJobInfo.cpp',['../REMORA__writeJobInfo_8cpp.html',1,'']]]
 ];

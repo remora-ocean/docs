@@ -213,10 +213,12 @@ var NAVTREEINDEX3 =
 "REMORA__update__massflux__3d_8cpp_source.html":[3,0,0,6,30],
 "REMORA__uv3dmix_8cpp.html":[3,0,0,6,31],
 "REMORA__uv3dmix_8cpp_source.html":[3,0,0,6,31],
-"REMORA__vert__mean__3d_8cpp.html":[3,0,0,6,32],
-"REMORA__vert__mean__3d_8cpp_source.html":[3,0,0,6,32],
-"REMORA__vert__visc__3d_8cpp.html":[3,0,0,6,33],
-"REMORA__vert__visc__3d_8cpp_source.html":[3,0,0,6,33],
+"REMORA__vert__adv__implicit_8cpp.html":[3,0,0,6,32],
+"REMORA__vert__adv__implicit_8cpp_source.html":[3,0,0,6,32],
+"REMORA__vert__mean__3d_8cpp.html":[3,0,0,6,33],
+"REMORA__vert__mean__3d_8cpp_source.html":[3,0,0,6,33],
+"REMORA__vert__visc__3d_8cpp.html":[3,0,0,6,34],
+"REMORA__vert__visc__3d_8cpp_source.html":[3,0,0,6,34],
 "REMORA__writeJobInfo_8cpp.html":[3,0,0,3,23],
 "REMORA__writeJobInfo_8cpp_source.html":[3,0,0,3,23],
 "annotated.html":[2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX3 =
 "classLatLonRegrid.html#a8503dd988ee400321027c96219aa77c8":[2,0,13,0],
 "classLatLonRegrid.html#a862c05d2764ef4352e292733e97f20a5":[2,0,13,15],
 "classLatLonRegrid.html#a86960b331c25b3287b6171ca84fb04cc":[2,0,13,16],
-"classLatLonRegrid.html#a89c0a6d68d7cc7d3e1ca05fb9d480f8f":[2,0,13,30],
-"classLatLonRegrid.html#a941c9cf015a1a6790cca2568b338b5b0":[2,0,13,9],
-"classLatLonRegrid.html#aacf00a1eb660d9693a7910c2c43f7c86":[2,0,13,23]
+"classLatLonRegrid.html#a89c0a6d68d7cc7d3e1ca05fb9d480f8f":[2,0,13,30]
 };
