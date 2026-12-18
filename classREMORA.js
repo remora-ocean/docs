@@ -219,6 +219,7 @@ var classREMORA =
     [ "PlotFileName", "classREMORA.html#ac4d8c0cbac8976c70668280de6a142c2", null ],
     [ "poison_dry_ghost_cells", "classREMORA.html#a8950b7b2d332ce69e08aa803ac213373", null ],
     [ "post_timestep", "classREMORA.html#a697e9a0fc5d32cd8833f68defaa65467", null ],
+    [ "potential_energy_density", "classREMORA.html#aea53fce4fbee6d74358ece671c5de18c", null ],
     [ "prestep", "classREMORA.html#a3b6bc5b2332ff6f10b4360b208899159", null ],
     [ "prestep_diffusion", "classREMORA.html#ac88236cbe27ed1f2c9b58ec5a051e682", null ],
     [ "prestep_t_advection", "classREMORA.html#a2b0ed85b6d0b946fd907ed30f36f47b5", null ],

@@ -1,11 +1,19 @@
 <map id="REMORA::sum_integrated_quantities" name="REMORA::sum_integrated_quantities">
-<area shape="rect" id="Node000001" title="Integrate conserved quantities for diagnostics." alt="" coords="5,49,194,94"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#ad2412b07f92537bc22d058e59d6cf426" title="Helper function for IO stream." alt="" coords="262,5,402,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,48,255,36,250,38,195,53"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#abe6c7702fc1edcb5bb7d9a1a56d007a9" title=" " alt="" coords="243,57,422,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,69,230,71,225,72,194,74"/>
-<area shape="rect" id="Node000004" href="$classREMORA.html#abeeb495dbfc8b1a3f35556f156d4b3d2" title="Perform the volume&#45;weighted sum." alt="" coords="242,109,423,137"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,90,255,105,250,106,194,95"/>
-<area shape="rect" id="Node000005" href="$classREMORA.html#a6577b0c143b8fc44c6f68cad8dec5fd6" title="Make mask to zero out covered cells (for mesh refinement)." alt="" coords="471,109,663,137"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="423,121,458,123,453,123,423,126"/>
+<area shape="rect" id="Node000001" title="Integrate conserved quantities for diagnostics." alt="" coords="5,80,194,124"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#ad2412b07f92537bc22d058e59d6cf426" title="Helper function for IO stream." alt="" coords="270,5,410,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,76,241,43,270,37,265,39,243,48,156,81"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#abe6c7702fc1edcb5bb7d9a1a56d007a9" title=" " alt="" coords="251,57,429,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="193,87,237,84,233,86,195,92"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#aea53fce4fbee6d74358ece671c5de18c" title="Potential energy per unit volume, divided by rho0, from the current state." alt="" coords="242,109,438,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,111,229,117,224,118,194,116"/>
+<area shape="rect" id="Node000008" href="$classREMORA.html#abeeb495dbfc8b1a3f35556f156d4b3d2" title="Perform the volume&#45;weighted sum." alt="" coords="249,177,430,205"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="146,122,243,163,265,173,260,172,241,168,145,127"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#a30988dcb7dc4cc4f45b642ae921b4499" title="Wrapper around equation of state calculation." alt="" coords="514,117,651,145"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="438,129,501,131,495,131,439,134"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#a80ec5bb80f73a39168df769a4e73f1d6" title="Calculate density and related quantities from linear equation of state." alt="" coords="738,92,871,120"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="651,121,725,115,720,115,652,126"/>
+<area shape="rect" id="Node000007" href="$classREMORA.html#acfbeabe6bd129100a48ffab24bef0305" title="Calculate density and related quantities from nonlinear equation of state." alt="" coords="726,144,883,172"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="651,137,713,147,708,147,651,142"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#a6577b0c143b8fc44c6f68cad8dec5fd6" title="Make mask to zero out covered cells (for mesh refinement)." alt="" coords="486,177,678,205"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="431,189,473,191,468,191,431,194"/>
 </map>

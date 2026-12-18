@@ -1,0 +1,9 @@
+<map id="REMORA::potential_energy_density" name="REMORA::potential_energy_density">
+<area shape="rect" id="Node000001" title="Potential energy per unit volume, divided by rho0, from the current state." alt="" coords="5,24,202,68"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a30988dcb7dc4cc4f45b642ae921b4499" title="Wrapper around equation of state calculation." alt="" coords="250,32,387,60"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,43,237,46,232,46,202,48"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#a80ec5bb80f73a39168df769a4e73f1d6" title="Calculate density and related quantities from linear equation of state." alt="" coords="447,5,579,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="387,34,429,31,434,30,388,39"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#acfbeabe6bd129100a48ffab24bef0305" title="Calculate density and related quantities from nonlinear equation of state." alt="" coords="435,57,591,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="388,52,423,59,417,59,387,57"/>
+</map>
