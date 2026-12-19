@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"namespacemembers_y.html":[1,1,0,22],
+"namespacemembers_z.html":[1,1,0,23],
 "namespacemod__biology.html":[1,0,19],
 "namespacemod__biology.html#a1e81b370e6367fee879cd6297f303ad2":[1,0,19,2],
 "namespacemod__biology.html#a45250f9a135598d430521618d7363e2a":[1,0,19,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "structREMORABiology_1_1ECBParameters.html#a788c157d6d1c4da3ef00bf300dfd5396":[2,0,6,7,42],
 "structREMORABiology_1_1ECBParameters.html#a7baf4988c462a2d063889f019413148b":[1,0,34,8,29],
 "structREMORABiology_1_1ECBParameters.html#a7baf4988c462a2d063889f019413148b":[2,0,6,7,29],
-"structREMORABiology_1_1ECBParameters.html#a8af1e38c3c5ae42b5598584cf81b16f1":[1,0,34,8,9],
-"structREMORABiology_1_1ECBParameters.html#a8af1e38c3c5ae42b5598584cf81b16f1":[2,0,6,7,9],
-"structREMORABiology_1_1ECBParameters.html#a8efde631b20ee7559ea123febc591b84":[1,0,34,8,43]
+"structREMORABiology_1_1ECBParameters.html#a8af1e38c3c5ae42b5598584cf81b16f1":[1,0,34,8,9]
 };

@@ -320,6 +320,7 @@ var classREMORA =
     [ "update_wvel", "classREMORA.html#af4efa19ba13da068e99e1dc3759b700c", null ],
     [ "update_wvel_before_checkpoint_step", "classREMORA.html#ac913b0905819be075a6e2dd8334b6e8a", null ],
     [ "uv3dmix", "classREMORA.html#ae2ddd377294e00e00938c0d35e6238f3", null ],
+    [ "uvbar_bcs_fill_ghost_faces", "classREMORA.html#ad4ac1fd1b77737745f37fb1b3d5f2bca", null ],
     [ "v2d_simple_bc", "classREMORA.html#a4a0e8df76d8e8e19b7b86f1373fa5e03", null ],
     [ "vbar_bc", "classREMORA.html#ac200447b3547ad82681418fc066067fb", null ],
     [ "vert_mean_3d", "classREMORA.html#a74f3c18980ea8de9e0135c371605cca2", null ],

@@ -96,28 +96,50 @@ $(function(){initNavTree('REMORA__NonperiodicGeometry_8H_source.html','',''); })
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define REMORA_NONPERIODIC_GEOMETRY_H_</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;AMReX_Geometry.H&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"></span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">/**</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> * A copy of geom with no periodic direction, for interpolating coordinates from a coarser</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * level. Coordinates do not wrap, so a periodic copy of the coarse data is wrong for them: a</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * coarse ghost cell that also lies beyond a wall would get a second source, its periodic image,</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * with the winner undefined. Note that a coarse level&#39;s coordinate ghost cells across a periodic</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * edge are still filled by a periodic FillBoundary, so they hold values a domain width away;</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * an interpolater must not read them there.</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> *</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> * @param[in   ] geom   the coarse Geometry</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> */</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">inline</span> amrex::Geometry</div>
-<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">   17</a></span><a class="code hl_function" href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">nonperiodic_geometry</a> (<span class="keyword">const</span> amrex::Geometry&amp; geom)</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>{</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordflow">return</span> amrex::Geometry(geom.Domain(), geom.ProbDomain(), geom.Coord(),</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>                           amrex::Array&lt;int,AMREX_SPACEDIM&gt;{AMREX_D_DECL(0,0,0)});</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;AMReX_MultiFab.H&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"></span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * A copy of geom with no periodic direction, for interpolating coordinates from a coarser</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * level. Coordinates do not wrap, so a periodic copy of the coarse data is wrong for them: a</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * coarse ghost cell that also lies beyond a wall would get a second source, its periodic image,</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * with the winner undefined. A coarse level&#39;s coordinate ghost cells across a periodic edge hold</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * their periodic image, a domain width away, so an interpolater must not read them there. Ghost</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * cells inside the domain hold neighbouring valid values (see fill_coordinate_ghost_cells).</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * @param[in   ] geom   the coarse Geometry</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">inline</span> amrex::Geometry</div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">   18</a></span><a class="code hl_function" href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">nonperiodic_geometry</a> (<span class="keyword">const</span> amrex::Geometry&amp; geom)</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> amrex::Geometry(geom.Domain(), geom.ProbDomain(), geom.Coord(),</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>                           amrex::Array&lt;int,AMREX_SPACEDIM&gt;{AMREX_D_DECL(0,0,0)});</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
 </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aREMORA__NonperiodicGeometry_8H_html_a807c1181ccf7c025cc4410e41405c09b"><div class="ttname"><a href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">nonperiodic_geometry</a></div><div class="ttdeci">amrex::Geometry nonperiodic_geometry(const amrex::Geometry &amp;geom)</div><div class="ttdef"><b>Definition</b> <a href="#l00017">REMORA_NonperiodicGeometry.H:17</a></div></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"></span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * Fill the ghost cells of a coordinate array: across a periodic edge with the periodic image, and</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * inside the domain from valid cells alone. Along a direction in which the array is nodal, nodes</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * 0 and n of a periodic domain are both valid and a domain width apart. A ghost node on that edge</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * that a neighbouring box holds as a valid node would otherwise also take the periodic image of</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> * node n, and that copy may be the one that lands. The second, non-periodic fill gives each ghost</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> * cell inside the domain a single source; it leaves ghost cells beyond the domain as they are.</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"> * @param[inout] mf     coordinate array</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"> * @param[in   ] geom   its level&#39;s Geometry</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> */</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">inline</span> <span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="REMORA__NonperiodicGeometry_8H.html#a0ec88c2f20a4ab3bd52c26f155c0d5c9">   36</a></span><a class="code hl_function" href="REMORA__NonperiodicGeometry_8H.html#a0ec88c2f20a4ab3bd52c26f155c0d5c9">fill_coordinate_ghost_cells</a> (amrex::MultiFab&amp; mf, <span class="keyword">const</span> amrex::Geometry&amp; geom)</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>{</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    mf.FillBoundary(geom.periodicity());</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    mf.FillBoundary();</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
+</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aREMORA__NonperiodicGeometry_8H_html_a0ec88c2f20a4ab3bd52c26f155c0d5c9"><div class="ttname"><a href="REMORA__NonperiodicGeometry_8H.html#a0ec88c2f20a4ab3bd52c26f155c0d5c9">fill_coordinate_ghost_cells</a></div><div class="ttdeci">void fill_coordinate_ghost_cells(amrex::MultiFab &amp;mf, const amrex::Geometry &amp;geom)</div><div class="ttdef"><b>Definition</b> <a href="#l00036">REMORA_NonperiodicGeometry.H:36</a></div></div>
+<div class="ttc" id="aREMORA__NonperiodicGeometry_8H_html_a807c1181ccf7c025cc4410e41405c09b"><div class="ttname"><a href="REMORA__NonperiodicGeometry_8H.html#a807c1181ccf7c025cc4410e41405c09b">nonperiodic_geometry</a></div><div class="ttdeci">amrex::Geometry nonperiodic_geometry(const amrex::Geometry &amp;geom)</div><div class="ttdef"><b>Definition</b> <a href="#l00018">REMORA_NonperiodicGeometry.H:18</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

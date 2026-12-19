@@ -46,14 +46,14 @@
 <area shape="poly" id="edge71_Node000001_Node000097" title=" " alt="" coords="127,1059,152,1099,184,1146,224,1193,273,1233,295,1245,290,1247,270,1237,221,1197,179,1149,147,1102,128,1065"/>
 <area shape="rect" id="Node000101" href="$classREMORA.html#a439f8f03125dcd44558f1d34e9c45d4b" title="Set pm and pn arrays and x/y coords on level lev." alt="" coords="298,1196,477,1224"/>
 <area shape="poly" id="edge74_Node000001_Node000101" title=" " alt="" coords="133,1059,192,1122,230,1155,273,1182,286,1189,281,1191,270,1187,227,1159,188,1126,134,1064"/>
-<area shape="rect" id="Node000117" href="$classREMORA.html#ac61ff34983f1636e08e957c5a2a0ddbc" title="Initialize horizontal mixing coefficients." alt="" coords="300,1571,474,1598"/>
-<area shape="poly" id="edge77_Node000001_Node000117" title=" " alt="" coords="116,1059,122,1152,130,1215,142,1284,162,1356,189,1426,226,1493,248,1523,273,1551,289,1563,283,1564,270,1554,244,1526,221,1496,184,1429,156,1357,137,1285,124,1215,117,1153,115,1065"/>
-<area shape="rect" id="Node000118" href="$classREMORA.html#aa9638e2581502265dc5d9df5e30c9ee7" title="Initialize land&#45;sea masks from file or analytic." alt="" coords="309,1025,466,1053"/>
-<area shape="poly" id="edge79_Node000001_Node000118" title=" " alt="" coords="223,1037,296,1037,292,1041,226,1041"/>
-<area shape="rect" id="Node000128" href="$classREMORA.html#aaa99745ed83eb54208f66c7c8c8a233b" title="Set zeta components to be equal to time&#45;averaged Zt_avg1." alt="" coords="307,1622,468,1667"/>
-<area shape="poly" id="edge82_Node000001_Node000128" title=" " alt="" coords="119,1059,140,1176,173,1340,195,1425,219,1502,245,1565,274,1608,295,1625,290,1626,270,1612,240,1568,214,1504,190,1426,168,1341,135,1177,119,1064"/>
-<area shape="rect" id="Node000129" href="$classREMORA.html#a20f12090c7b81ca46d953ccf1319c0f5" title="Calculate vertical stretched coordinates." alt="" coords="286,1691,488,1718"/>
-<area shape="poly" id="edge83_Node000001_Node000129" title=" " alt="" coords="118,1059,137,1189,167,1375,188,1471,213,1559,242,1630,257,1657,274,1677,277,1682,272,1681,270,1681,253,1660,237,1632,208,1560,183,1472,162,1376,131,1190,118,1065"/>
+<area shape="rect" id="Node000118" href="$classREMORA.html#ac61ff34983f1636e08e957c5a2a0ddbc" title="Initialize horizontal mixing coefficients." alt="" coords="300,1571,474,1598"/>
+<area shape="poly" id="edge77_Node000001_Node000118" title=" " alt="" coords="116,1059,122,1152,130,1215,142,1284,162,1356,189,1426,226,1493,248,1523,273,1551,289,1563,283,1564,270,1554,244,1526,221,1496,184,1429,156,1357,137,1285,124,1215,117,1153,115,1065"/>
+<area shape="rect" id="Node000119" href="$classREMORA.html#aa9638e2581502265dc5d9df5e30c9ee7" title="Initialize land&#45;sea masks from file or analytic." alt="" coords="309,1025,466,1053"/>
+<area shape="poly" id="edge79_Node000001_Node000119" title=" " alt="" coords="223,1037,296,1037,292,1041,226,1041"/>
+<area shape="rect" id="Node000129" href="$classREMORA.html#aaa99745ed83eb54208f66c7c8c8a233b" title="Set zeta components to be equal to time&#45;averaged Zt_avg1." alt="" coords="307,1622,468,1667"/>
+<area shape="poly" id="edge82_Node000001_Node000129" title=" " alt="" coords="119,1059,140,1176,173,1340,195,1425,219,1502,245,1565,274,1608,295,1625,290,1626,270,1612,240,1568,214,1504,190,1426,168,1341,135,1177,119,1064"/>
+<area shape="rect" id="Node000130" href="$classREMORA.html#a20f12090c7b81ca46d953ccf1319c0f5" title="Calculate vertical stretched coordinates." alt="" coords="286,1691,488,1718"/>
+<area shape="poly" id="edge83_Node000001_Node000130" title=" " alt="" coords="118,1059,137,1189,167,1375,188,1471,213,1559,242,1630,257,1657,274,1677,277,1682,272,1681,270,1681,253,1660,237,1632,208,1560,183,1472,162,1376,131,1190,118,1065"/>
 <area shape="rect" id="Node000075" href="$classREMORA.html#a111674546154c538b2b89b028d80d789" title=" " alt="" coords="319,1743,456,1770"/>
 <area shape="poly" id="edge86_Node000001_Node000075" title=" " alt="" coords="118,1059,135,1198,164,1399,185,1503,210,1598,240,1676,256,1706,274,1728,288,1739,307,1749,302,1749,285,1744,270,1732,252,1709,235,1678,205,1600,180,1505,159,1400,130,1199,118,1065"/>
 <area shape="rect" id="Node000077" href="$classREMORA.html#a371163db23112360ff23b6693215e773" title=" " alt="" coords="319,1795,456,1822"/>
@@ -134,7 +134,7 @@
 <area shape="poly" id="edge73_Node000097_Node000036" title=" " alt="" coords="464,1245,502,1233,571,1198,631,1162,627,1165,573,1203,504,1238,467,1250"/>
 <area shape="poly" id="edge75_Node000101_Node000014" title=" " alt="" coords="476,1210,617,1212,773,1207,821,1205,816,1207,773,1212,617,1217,478,1215"/>
 <area shape="poly" id="edge76_Node000101_Node000036" title=" " alt="" coords="455,1193,502,1182,599,1158,595,1161,504,1187,458,1198"/>
-<area shape="poly" id="edge78_Node000117_Node000029" title=" " alt="" coords="474,1574,538,1570,533,1572,476,1579"/>
-<area shape="poly" id="edge80_Node000118_Node000035" title=" " alt="" coords="465,1051,569,1070,564,1073,467,1056"/>
-<area shape="poly" id="edge81_Node000118_Node000036" title=" " alt="" coords="459,1051,504,1069,519,1080,529,1091,538,1102,552,1112,570,1120,565,1122,550,1116,535,1105,525,1094,516,1084,502,1073,460,1056"/>
+<area shape="poly" id="edge78_Node000118_Node000029" title=" " alt="" coords="474,1574,538,1570,533,1572,476,1579"/>
+<area shape="poly" id="edge80_Node000119_Node000035" title=" " alt="" coords="465,1051,569,1070,564,1073,467,1056"/>
+<area shape="poly" id="edge81_Node000119_Node000036" title=" " alt="" coords="459,1051,504,1069,519,1080,529,1091,538,1102,552,1112,570,1120,565,1122,550,1116,535,1105,525,1094,516,1084,502,1073,460,1056"/>
 </map>
