@@ -1,0 +1,9 @@
+<map id="REMORA::set_2d_cf_flux" name="REMORA::set_2d_cf_flux">
+<area shape="rect" id="Node000001" title="impose the parent&#39;s barotropic mass flux on the coarse&#45;fine interface faces" alt="" coords="5,14,185,42"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a2637adfd8c741d4ef9515f561b8c6b81" title="the parent&#39;s barotropic flux per unit edge length on this level&#39;s interface faces at fraction frac of..." alt="" coords="233,14,427,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="185,25,220,27,214,28,185,30"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#a78436526733e20736d281870cce6a5a8" title="the parent&#39;s flux on the interface faces at time, kept in store" alt="" coords="475,5,638,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="427,25,462,28,457,28,428,30"/>
+<area shape="rect" id="Node000004" href="$REMORA__BitwiseDiff_8H.html#a8530441f8e227d3a90897e3c053599d2" title=" " alt="" coords="686,14,826,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="639,25,673,28,668,28,639,30"/>
+</map>

@@ -1,10 +1,10 @@
 <map id="REMORA::cf_interface_flux" name="REMORA::cf_interface_flux">
-<area shape="rect" id="Node000001" title="the parent&#39;s barotropic flux per unit edge length on this level&#39;s interface faces at time,..." alt="" coords="1396,56,1590,84"/>
+<area shape="rect" id="Node000001" title="the parent&#39;s barotropic flux per unit edge length on this level&#39;s interface faces at fraction frac of..." alt="" coords="1396,56,1590,84"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#ab987b72e13f0dc83db716c5b0decee29" title="Perform a 2D predictor (predictor_2d_step=True) or corrector (predictor_2d_step=False) step." alt="" coords="956,56,1120,84"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1406,53,1347,47,1258,42,1169,47,1100,58,1100,53,1168,42,1258,36,1348,42,1411,53"/>
-<area shape="rect" id="Node000010" href="$classREMORA.html#a41b8f5ccf58275aca574d3f8d8c643cc" title="set this level&#39;s barotropic contact points from its parent, mass&#45;conservingly" alt="" coords="1169,56,1347,84"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#ad32667efe86da22b461a38ed7146fcde" title="set this level&#39;s barotropic contact points from its parent, mass&#45;conservingly" alt="" coords="1169,56,1347,84"/>
 <area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="1377,70,1347,72,1347,67,1382,70"/>
-<area shape="rect" id="Node000011" href="$classREMORA.html#af093d368bc6cdb4124cf6e7d8491aaec" title="impose the parent&#39;s barotropic mass flux on the coarse&#45;fine interface faces" alt="" coords="1168,108,1348,136"/>
+<area shape="rect" id="Node000011" href="$classREMORA.html#a5b25be1d397a3a0cfcb8736c5d2122f6" title="impose the parent&#39;s barotropic mass flux on the coarse&#45;fine interface faces" alt="" coords="1168,108,1348,136"/>
 <area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="1415,87,1324,110,1324,105,1410,88"/>
 <area shape="rect" id="Node000003" href="$classREMORA.html#a67b92f7c5b82933e953e447bdfc9074c" title="2D advance, one predictor/corrector step" alt="" coords="744,48,908,92"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="938,70,908,72,908,67,943,70"/>

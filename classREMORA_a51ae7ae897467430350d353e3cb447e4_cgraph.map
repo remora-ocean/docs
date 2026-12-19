@@ -1,7 +1,15 @@
 <map id="REMORA::register_coarse_data" name="REMORA::register_coarse_data">
-<area shape="rect" id="Node000001" title="register this level&#39;s completed step as the coarse bracket the next finer level interpolates within" alt="" coords="5,32,228,60"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#aef92acde7d3710d801522b9311c8802f" title="roll a two&#45;snapshot history of a level&#39;s end&#45;of&#45;step 2D state" alt="" coords="276,5,472,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,32,263,30,258,31,228,37"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#a8b377ab9abfebf1c2f0be3fda8b98140" title="store this level&#39;s barotropic mass flux per unit cell edge length" alt="" coords="287,57,460,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="228,54,274,61,269,61,228,59"/>
+<area shape="rect" id="Node000001" title="register this level&#39;s completed step as the coarse bracket the next finer level interpolates within" alt="" coords="5,95,228,122"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a9aeef640245a107fa27afddca9ae8259" title="register this level&#39;s barotropic flux for the finer level as its step average plus a linear trend tha..." alt="" coords="290,26,458,71"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,92,278,70,273,73,180,97"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#aef92acde7d3710d801522b9311c8802f" title="roll a two&#45;snapshot history of a level&#39;s end&#45;of&#45;step 2D state" alt="" coords="276,95,472,122"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="228,106,263,108,258,109,228,111"/>
+<area shape="rect" id="Node000007" href="$classREMORA.html#ad30b61a5b28419f07d4702564d002589" title="store this level&#39;s barotropic mass flux per unit cell edge length" alt="" coords="287,147,460,174"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="189,120,289,142,284,144,189,126"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#ac402a35df4f84f8f6e0aa63d96f57f30" title="centroid in time of the fast&#45;step weights of DU_avg2, in baroclinic steps" alt="" coords="520,5,729,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="458,36,507,33,502,34,459,41"/>
+<area shape="rect" id="Node000004" href="$classREMORAFillPatcher.html#a5177a51aceb8cc0293a855ad71f03bdc" title="Register the coarse data to be used by the REMORAFillPatcher." alt="" coords="548,57,701,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="458,56,535,68,530,68,458,61"/>
+<area shape="rect" id="Node000005" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="777,65,960,93"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="701,77,764,79,759,79,702,82"/>
 </map>

@@ -1,0 +1,9 @@
+<map id="REMORA::register_flux_trend" name="REMORA::register_flux_trend">
+<area shape="rect" id="Node000001" title="register this level&#39;s barotropic flux for the finer level as its step average plus a linear trend tha..." alt="" coords="5,28,173,72"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#ac402a35df4f84f8f6e0aa63d96f57f30" title="centroid in time of the fast&#45;step weights of DU_avg2, in baroclinic steps" alt="" coords="221,5,430,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,36,208,34,203,35,173,42"/>
+<area shape="rect" id="Node000003" href="$classREMORAFillPatcher.html#a5177a51aceb8cc0293a855ad71f03bdc" title="Register the coarse data to be used by the REMORAFillPatcher." alt="" coords="249,57,402,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,58,236,67,231,68,173,63"/>
+<area shape="rect" id="Node000004" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="478,65,660,93"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="402,77,465,79,460,79,402,82"/>
+</map>

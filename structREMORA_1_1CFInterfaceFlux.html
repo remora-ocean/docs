@@ -93,7 +93,7 @@ $(function(){initNavTree('structREMORA_1_1CFInterfaceFlux.html','','structREMORA
 </div><!--header-->
 <div class="contents">
 
-<p>per level: the last cf_interface_flux result, with the coarse generation and time it was made for  
+<p>per level: the last cf_interface_flux_at result, with the coarse generation and time it was made for  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="REMORA_8H_source.html">REMORA.H</a>&gt;</code></p>
@@ -102,7 +102,7 @@ Collaboration diagram for REMORA::CFInterfaceFlux:</div>
 <div class="dyncontent">
 <div class="center"><img src="structREMORA_1_1CFInterfaceFlux__coll__graph.png" border="0" usemap="#aREMORA_1_1CFInterfaceFlux_coll__map" loading="lazy" alt="Collaboration graph"/></div>
 <map name="aREMORA_1_1CFInterfaceFlux_coll__map" id="aREMORA_1_1CFInterfaceFlux_coll__map">
-<area shape="rect" title="per level: the last cf_interface_flux result, with the coarse generation and time it was made for" alt="" coords="134,369,324,397"/>
+<area shape="rect" title="per level: the last cf_interface_flux_at result, with the coarse generation and time it was made for" alt="" coords="134,369,324,397"/>
 <area shape="rect" title=" " alt="" coords="5,207,181,251"/>
 <area shape="poly" title=" " alt="" coords="124,261,220,368,215,369,121,266"/>
 <area shape="rect" title=" " alt="" coords="27,106,103,134"/>
@@ -126,12 +126,31 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a641ca38fea8f1f5bd86d78b063761a7f" id="r_a641ca38fea8f1f5bd86d78b063761a7f"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a641ca38fea8f1f5bd86d78b063761a7f">reg_u</a> = -1</td></tr>
 <tr class="memitem:a3323664d1e8403134402ecfa3f47e7e2" id="r_a3323664d1e8403134402ecfa3f47e7e2"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3323664d1e8403134402ecfa3f47e7e2">reg_v</a> = -1</td></tr>
 <tr class="memitem:a346bc4fc7527cab57be6d18f87d668be" id="r_a346bc4fc7527cab57be6d18f87d668be"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a346bc4fc7527cab57be6d18f87d668be">time</a> = amrex::Real(0.0)</td></tr>
+<tr class="memitem:a649e62c75bf10545222940d253960cad" id="r_a649e62c75bf10545222940d253960cad"><td class="memItemLeft" align="right" valign="top">amrex::Real&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a649e62c75bf10545222940d253960cad">frac</a> = amrex::Real(0.0)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>per level: the last cf_interface_flux result, with the coarse generation and time it was made for </p>
+<div class="textblock"><p>per level: the last cf_interface_flux_at result, with the coarse generation and time it was made for </p>
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00980">980</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00993">993</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 </div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a649e62c75bf10545222940d253960cad" name="a649e62c75bf10545222940d253960cad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a649e62c75bf10545222940d253960cad">&#9670;&#160;</a></span>frac</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">amrex::Real REMORA::CFInterfaceFlux::frac = amrex::Real(0.0)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00998">998</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>.</p>
+
+</div>
+</div>
 <a id="a98f29f6548cf5086bcb4b5330558b570" name="a98f29f6548cf5086bcb4b5330558b570"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a98f29f6548cf5086bcb4b5330558b570">&#9670;&#160;</a></span>gen</h2>
 
@@ -144,9 +163,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00982">982</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00995">995</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>
@@ -162,9 +181,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00983">983</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00996">996</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>
@@ -180,9 +199,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00983">983</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00996">996</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>
@@ -198,9 +217,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00984">984</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00997">997</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>
@@ -216,9 +235,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00981">981</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00994">994</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>
@@ -234,9 +253,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00981">981</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
+<p class="definition">Definition at line <a class="el" href="REMORA_8H_source.html#l00994">994</a> of file <a class="el" href="REMORA_8H_source.html">REMORA.H</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00175">REMORA::cf_interface_flux()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00261">REMORA::cf_interface_flux()</a>, and <a class="el" href="REMORA__set__2d__cf__bcs_8cpp_source.html#l00181">REMORA::cf_interface_flux_at()</a>.</p>
 
 </div>
 </div>

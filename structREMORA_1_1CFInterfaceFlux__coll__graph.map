@@ -1,5 +1,5 @@
 <map id="REMORA::CFInterfaceFlux" name="REMORA::CFInterfaceFlux">
-<area shape="rect" id="Node000001" title="per level: the last cf_interface_flux result, with the coarse generation and time it was made for" alt="" coords="134,369,324,397"/>
+<area shape="rect" id="Node000001" title="per level: the last cf_interface_flux_at result, with the coarse generation and time it was made for" alt="" coords="134,369,324,397"/>
 <area shape="rect" id="Node000002" title=" " alt="" coords="5,207,181,251"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,261,220,368,215,369,121,266"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="27,106,103,134"/>

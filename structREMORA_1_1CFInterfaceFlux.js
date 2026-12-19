@@ -1,5 +1,6 @@
 var structREMORA_1_1CFInterfaceFlux =
 [
+    [ "frac", "structREMORA_1_1CFInterfaceFlux.html#a649e62c75bf10545222940d253960cad", null ],
     [ "gen", "structREMORA_1_1CFInterfaceFlux.html#a98f29f6548cf5086bcb4b5330558b570", null ],
     [ "reg_u", "structREMORA_1_1CFInterfaceFlux.html#a641ca38fea8f1f5bd86d78b063761a7f", null ],
     [ "reg_v", "structREMORA_1_1CFInterfaceFlux.html#a3323664d1e8403134402ecfa3f47e7e2", null ],
