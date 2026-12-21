@@ -12,7 +12,8 @@ var searchData=
   ['limit_5fgh_9',['limit_Gh',['../namespacegls.html#a43cdd0f9ee1290140b14ab316558d0f1',1,'gls']]],
   ['lin_5feos_10',['lin_eos',['../classREMORA.html#a80ec5bb80f73a39168df769a4e73f1d6',1,'REMORA']]],
   ['load_5fbalance_5fname_11',['load_balance_name',['../classREMORA.html#a5bdfce20e49410f266d9bae109870b61',1,'REMORA']]],
-  ['longitude_5freference_12',['longitude_reference',['../namespacelatlon__regrid.html#abdd7b46324eb5482d224aa81b46c328c',1,'latlon_regrid']]],
-  ['longitude_5fspan_13',['longitude_span',['../namespacelatlon__regrid.html#a156b3ae407a02b9e7145159edf32b969',1,'latlon_regrid']]],
-  ['lower_14',['lower',['../namespaceremora__time__units__detail.html#a33e5f125b3348e491928b8e581b26bb4',1,'remora_time_units_detail']]]
+  ['lockstep_5fbar_5fslots_5fswapped_12',['lockstep_bar_slots_swapped',['../classREMORA.html#abda762350d03c434181854c1ddb254a3',1,'REMORA']]],
+  ['longitude_5freference_13',['longitude_reference',['../namespacelatlon__regrid.html#abdd7b46324eb5482d224aa81b46c328c',1,'latlon_regrid']]],
+  ['longitude_5fspan_14',['longitude_span',['../namespacelatlon__regrid.html#a156b3ae407a02b9e7145159edf32b969',1,'latlon_regrid']]],
+  ['lower_15',['lower',['../namespaceremora__time__units__detail.html#a33e5f125b3348e491928b8e581b26bb4',1,'remora_time_units_detail']]]
 ];

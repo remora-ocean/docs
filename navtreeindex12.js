@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"structREMORA_1_1CFInterfaceFlux.html#a937b79eb6b44228cadaad6da4f7b8277":[2,0,29,0,6],
+"structREMORA_1_1CFInterfaceFlux.html#a98f29f6548cf5086bcb4b5330558b570":[2,0,29,0,1],
 "structREMORA_1_1CFInterfaceFlux.html#a99d27c09800b2c9104e6e0beb25a254f":[2,0,29,0,5],
 "structREMORA_1_1CrseInterpEntry.html":[2,0,29,3],
 "structREMORA_1_1CrseInterpEntry.html#a485e087e6e67a3c2ce47e3be38933966":[2,0,29,3,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "structncutils_1_1NCDType.html":[2,0,5,0],
 "structncutils_1_1NCDType.html#a079bbf4314ad09362b5c8124670c821f":[1,0,29,0,0],
 "structncutils_1_1NCDType.html#a079bbf4314ad09362b5c8124670c821f":[2,0,5,0,0],
-"structncutils_1_1NCDType.html#a7a5be35daa7dbb2cc72507cc4b5a422c":[1,0,29,0,2],
-"structncutils_1_1NCDType.html#a7a5be35daa7dbb2cc72507cc4b5a422c":[2,0,5,0,2],
-"structncutils_1_1NCDType.html#ac5bfba212db12de3dfde52dc3ae3eb0c":[1,0,29,0,1]
+"structncutils_1_1NCDType.html#a7a5be35daa7dbb2cc72507cc4b5a422c":[1,0,29,0,2]
 };

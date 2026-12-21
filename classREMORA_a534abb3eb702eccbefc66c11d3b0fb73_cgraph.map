@@ -1,0 +1,5 @@
+<map id="REMORA::coarse_bar_slots" name="REMORA::coarse_bar_slots">
+<area shape="rect" id="Node000001" title="the parent&#39;s ubar, vbar or zeta, ordered as level lev orders its components" alt="" coords="5,5,163,50"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#abda762350d03c434181854c1ddb254a3" title="whether, in lockstep, components 0 and 1 of the barotropic fields of level lev and its parent hold ea..." alt="" coords="211,5,380,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,25,198,27,192,28,163,30"/>
+</map>

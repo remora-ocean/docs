@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"classREMORAFillPatcher.html#aa62f1328d56c574d125cf27e7129c93a":[2,0,31,39],
+"classREMORAFillPatcher.html#aa96006b16cc0fa6fa209e7732259022e":[2,0,31,22],
 "classREMORAFillPatcher.html#aad8d35f93cf74ecc7b2d1a031b5ce890":[2,0,31,12],
 "classREMORAFillPatcher.html#aafe922c1fb5bc1bccf993357fe0599d0":[2,0,31,9],
 "classREMORAFillPatcher.html#ab29b27dd3569d379a3c785ba62f03386":[2,0,31,18],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "globals_enum.html":[3,1,4],
 "globals_f.html":[3,1,0,5],
 "globals_func.html":[3,1,1],
-"globals_func.html":[3,1,1,0],
-"globals_func_b.html":[3,1,1,1],
-"globals_func_c.html":[3,1,1,2]
+"globals_func.html":[3,1,1,0]
 };
