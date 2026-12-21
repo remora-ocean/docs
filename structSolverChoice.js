@@ -66,6 +66,7 @@ var structSolverChoice =
     [ "gls_L8", "structSolverChoice.html#a9a72d52a0640879b4aee3c130bf6544b", null ],
     [ "gls_length_cap", "structSolverChoice.html#a35de1a97be54174af5c9a7065efa5f86", null ],
     [ "gls_m", "structSolverChoice.html#a28c2c7641ecddd8beca90529803166ae", null ],
+    [ "gls_max_dt", "structSolverChoice.html#ae1b3f9a8f3e1aeba5f33b13a37e8ef5e", null ],
     [ "gls_n", "structSolverChoice.html#a6786b75dd4075e026fe7af9310a664be", null ],
     [ "gls_p", "structSolverChoice.html#ac490670bac1391666876c21244efeb87", null ],
     [ "gls_Pmin", "structSolverChoice.html#ae492274577f959e481e90e5f4a462cc8", null ],

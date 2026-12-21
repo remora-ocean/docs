@@ -29,13 +29,14 @@ var searchData=
   ['gls_5fl8_26',['gls_L8',['../structSolverChoice.html#a9a72d52a0640879b4aee3c130bf6544b',1,'SolverChoice']]],
   ['gls_5flength_5fcap_27',['gls_length_cap',['../structSolverChoice.html#a35de1a97be54174af5c9a7065efa5f86',1,'SolverChoice']]],
   ['gls_5fm_28',['gls_m',['../structSolverChoice.html#a28c2c7641ecddd8beca90529803166ae',1,'SolverChoice']]],
-  ['gls_5fn_29',['gls_n',['../structSolverChoice.html#a6786b75dd4075e026fe7af9310a664be',1,'SolverChoice']]],
-  ['gls_5fp_30',['gls_p',['../structSolverChoice.html#ac490670bac1391666876c21244efeb87',1,'SolverChoice']]],
-  ['gls_5fpmin_31',['gls_Pmin',['../structSolverChoice.html#ae492274577f959e481e90e5f4a462cc8',1,'SolverChoice']]],
-  ['gls_5fsigk_32',['gls_sigk',['../structSolverChoice.html#a373803192d4c24549bfd64c2dfc3665a',1,'SolverChoice']]],
-  ['gls_5fsigp_33',['gls_sigp',['../structSolverChoice.html#a12e4f8c19bdc5a6606b351bec2bc0ea6',1,'SolverChoice']]],
-  ['gls_5fstability_5ftype_34',['gls_stability_type',['../structSolverChoice.html#a01e4bdce2918d0f3b9fb31c69c9f63d4',1,'SolverChoice']]],
-  ['grid_35',['grid',['../namespacemod__grid.html#a2853b5a43c7662cfb1dbdae79ebe48d7',1,'mod_grid']]],
-  ['grid_5fscale_5ftype_36',['grid_scale_type',['../structSolverChoice.html#ad9e492a86d9c69d92530dfbcd15626f3',1,'SolverChoice']]],
-  ['grids_5fwritten_37',['grids_written',['../structREMORA_1_1NCHistoryFile.html#ad1779af6cdf756a10450f20fb75a5e3c',1,'REMORA::NCHistoryFile']]]
+  ['gls_5fmax_5fdt_29',['gls_max_dt',['../structSolverChoice.html#ae1b3f9a8f3e1aeba5f33b13a37e8ef5e',1,'SolverChoice']]],
+  ['gls_5fn_30',['gls_n',['../structSolverChoice.html#a6786b75dd4075e026fe7af9310a664be',1,'SolverChoice']]],
+  ['gls_5fp_31',['gls_p',['../structSolverChoice.html#ac490670bac1391666876c21244efeb87',1,'SolverChoice']]],
+  ['gls_5fpmin_32',['gls_Pmin',['../structSolverChoice.html#ae492274577f959e481e90e5f4a462cc8',1,'SolverChoice']]],
+  ['gls_5fsigk_33',['gls_sigk',['../structSolverChoice.html#a373803192d4c24549bfd64c2dfc3665a',1,'SolverChoice']]],
+  ['gls_5fsigp_34',['gls_sigp',['../structSolverChoice.html#a12e4f8c19bdc5a6606b351bec2bc0ea6',1,'SolverChoice']]],
+  ['gls_5fstability_5ftype_35',['gls_stability_type',['../structSolverChoice.html#a01e4bdce2918d0f3b9fb31c69c9f63d4',1,'SolverChoice']]],
+  ['grid_36',['grid',['../namespacemod__grid.html#a2853b5a43c7662cfb1dbdae79ebe48d7',1,'mod_grid']]],
+  ['grid_5fscale_5ftype_37',['grid_scale_type',['../structSolverChoice.html#ad9e492a86d9c69d92530dfbcd15626f3',1,'SolverChoice']]],
+  ['grids_5fwritten_38',['grids_written',['../structREMORA_1_1NCHistoryFile.html#ad1779af6cdf756a10450f20fb75a5e3c',1,'REMORA::NCHistoryFile']]]
 ];
