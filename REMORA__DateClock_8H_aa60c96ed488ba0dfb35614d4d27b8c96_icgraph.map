@@ -1,37 +1,33 @@
 <map id="remora_ref_calendar" name="remora_ref_calendar">
-<area shape="rect" id="Node000001" title="CF calendar name for time_ref. ROMS ref_clock&#39;s Rclockcalendar." alt="" coords="1351,208,1508,236"/>
-<area shape="rect" id="Node000002" href="$REMORA__NCFile_8cpp.html#aaa5a20305e771e7b0e25ee04fceb9781" title="Offset, in days, that puts a file&#39;s time variable onto the model clock." alt="" coords="1095,152,1303,180"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1352,204,1259,183,1260,178,1357,204"/>
-<area shape="rect" id="Node000007" href="$classREMORA.html#a771727b23eb8a8bd4c596a8280a0a6cf" title="Write a particular NetCDF plotfile." alt="" coords="1105,229,1293,274"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1339,234,1294,242,1293,237,1333,234"/>
-<area shape="rect" id="Node000003" href="$classNCTimeSeries.html#a5377c65e30685bb7963b6b613d63ffa9" title="Read in time array from file and allocate data arrays." alt="" coords="864,212,1042,240"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1127,184,1013,214,1012,209,1122,185"/>
-<area shape="rect" id="Node000004" href="$classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63" title="Read in time array from file and allocate data arrays." alt="" coords="865,5,1040,50"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1166,142,1112,105,1046,65,1021,53,1022,48,1048,60,1115,101,1171,143"/>
-<area shape="rect" id="Node000005" href="$classNCTimeSeriesRiver.html#aeff5c70b433d0f1b70c4e170f9e424c3" title=" " alt="" coords="875,75,1030,119"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1130,148,1031,122,1031,116,1136,148"/>
-<area shape="rect" id="Node000006" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="865,144,1040,189"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1077,167,1041,169,1041,164,1082,166"/>
+<area shape="rect" id="Node000001" title="CF calendar name for time_ref. ROMS ref_clock&#39;s Rclockcalendar." alt="" coords="1351,200,1508,228"/>
+<area shape="rect" id="Node000002" href="$REMORA__NCFile_8cpp.html#aaa5a20305e771e7b0e25ee04fceb9781" title="Offset, in days, that puts a file&#39;s time variable onto the model clock." alt="" coords="1095,135,1303,162"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1360,195,1251,166,1251,160,1366,195"/>
+<area shape="rect" id="Node000007" href="$classREMORA.html#a771727b23eb8a8bd4c596a8280a0a6cf" title="Write a particular NetCDF plotfile." alt="" coords="1105,221,1293,266"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1339,225,1294,234,1293,229,1333,226"/>
+<area shape="rect" id="Node000003" href="$classNCTimeSeries.html#a5377c65e30685bb7963b6b613d63ffa9" title="Read in time array from file and allocate data arrays." alt="" coords="864,5,1042,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1167,124,1113,86,1046,47,1018,36,1018,31,1048,42,1116,82,1172,125"/>
+<area shape="rect" id="Node000004" href="$classNCTimeSeriesBoundary.html#a400f64bcc3115eace7b06ecabb321f63" title="Read in time array from file and allocate data arrays." alt="" coords="865,57,1040,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1130,130,1035,105,1035,99,1135,130"/>
+<area shape="rect" id="Node000005" href="$classNCTimeSeriesRiver.html#aeff5c70b433d0f1b70c4e170f9e424c3" title=" " alt="" coords="875,126,1030,171"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1077,149,1031,151,1031,146,1082,148"/>
+<area shape="rect" id="Node000006" href="$classNCTimeSeriesBoundary.html#a2610cc389ffa9bf367375c18f635d726" title="Read fixed tidal harmonics for the requested boundary sides." alt="" coords="865,196,1040,240"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1135,167,1035,197,1034,192,1130,168"/>
 <area shape="rect" id="Node000008" href="$classREMORA.html#a1e6a3a94867bfddb54e20b81d1750252" title="Write plotfile using NetCDF (wrapper)." alt="" coords="859,264,1047,292"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1092,263,1048,271,1047,265,1087,264"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1092,258,1048,267,1047,262,1087,259"/>
 <area shape="rect" id="Node000009" href="$classREMORA.html#ae34c7e436b23f9c528aaa8589804b196" title="main driver for writing AMReX plotfiles" alt="" coords="641,264,811,292"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="841,278,811,281,811,276,846,278"/>
-<area shape="rect" id="Node000010" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="131,194,270,222"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="680,257,639,243,593,229,507,215,419,208,270,207,270,202,420,203,507,210,594,224,641,238,685,258"/>
-<area shape="rect" id="Node000012" href="$classREMORA.html#acf259537f6d9c23a0edcf6641381a9d0" title="advance all levels by dt, loops over finer levels" alt="" coords="385,342,549,370"/>
-<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="680,298,594,332,546,344,545,339,593,326,675,299"/>
-<area shape="rect" id="Node000015" href="$classREMORA.html#a7bf8182c12763c249e140a18cf023b1e" title="Write checkpoint and plotfiles at end of simulation." alt="" coords="368,238,567,266"/>
-<area shape="poly" id="edge15_Node000009_Node000015" title=" " alt="" coords="623,268,567,265,567,259,628,268"/>
-<area shape="rect" id="Node000016" href="$classREMORA.html#a3fb48fd829dfe74252bb0af4597a2775" title="Write checkpoint and plotfiles at intermediate point of simulation, if needed." alt="" coords="341,290,593,318"/>
-<area shape="poly" id="edge17_Node000009_Node000016" title=" " alt="" coords="623,288,594,294,594,289,628,288"/>
-<area shape="rect" id="Node000011" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,223,60,251"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="114,224,61,235,59,230,118,220"/>
-<area shape="rect" id="Node000013" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="135,252,266,280"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="367,338,340,331,315,320,292,307,237,283,237,278,294,303,318,315,342,327,372,338"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="108,316,293,344"/>
-<area shape="poly" id="edge14_Node000012_Node000014" title=" " alt="" coords="367,347,293,342,293,336,372,346"/>
-<area shape="poly" id="edge13_Node000013_Node000011" title=" " alt="" coords="118,254,61,244,60,239,122,251"/>
-<area shape="poly" id="edge16_Node000015_Node000013" title=" " alt="" coords="349,259,266,265,265,260,354,257"/>
-<area shape="poly" id="edge18_Node000016_Node000013" title=" " alt="" coords="346,288,266,278,266,273,351,287"/>
-<area shape="poly" id="edge19_Node000016_Node000014" title=" " alt="" coords="323,318,294,324,293,318,328,317"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="841,278,811,280,811,275,846,278"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="131,212,270,240"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="641,261,593,255,418,239,270,231,270,225,419,233,594,250,646,260"/>
+<area shape="rect" id="Node000012" href="$classREMORA.html#a7bf8182c12763c249e140a18cf023b1e" title="Write checkpoint and plotfiles at end of simulation." alt="" coords="368,264,567,292"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="623,278,567,280,567,275,628,278"/>
+<area shape="rect" id="Node000014" href="$classREMORA.html#a3fb48fd829dfe74252bb0af4597a2775" title="Write checkpoint and plotfiles at intermediate point of simulation, if needed." alt="" coords="341,316,593,344"/>
+<area shape="poly" id="edge14_Node000009_Node000014" title=" " alt="" coords="641,295,540,318,540,313,636,296"/>
+<area shape="rect" id="Node000011" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,239,60,266"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="114,241,61,251,59,246,118,237"/>
+<area shape="rect" id="Node000013" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="135,264,266,292"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="349,278,266,280,266,275,354,277"/>
+<area shape="poly" id="edge13_Node000013_Node000011" title=" " alt="" coords="118,267,61,259,60,254,122,264"/>
+<area shape="poly" id="edge15_Node000014_Node000013" title=" " alt="" coords="375,313,266,293,266,288,380,312"/>
+<area shape="rect" id="Node000015" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="108,316,293,344"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="323,330,294,332,294,327,328,330"/>
 </map>

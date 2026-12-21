@@ -1,23 +1,21 @@
 <map id="REMORA::check_dry_box_nesting" name="REMORA::check_dry_box_nesting">
-<area shape="rect" id="Node000001" title="Abort if level 1 or its coarse stencil reaches a dropped level&#45;0 box." alt="" coords="1662,112,1845,157"/>
+<area shape="rect" id="Node000001" title="Abort if level 1 or its coarse stencil reaches a dropped level&#45;0 box." alt="" coords="1662,39,1845,84"/>
 <area shape="rect" id="Node000002" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="108,52,246,79"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1696,105,1630,76,1546,43,1452,18,1404,11,1356,8,578,8,484,13,391,24,238,53,236,48,390,19,483,7,578,3,1356,3,1404,5,1453,13,1548,38,1632,71,1701,105"/>
-<area shape="rect" id="Node000004" href="$classREMORA.html#a72bc1d63e5bbca5e837f0bf6250bde43" title="Regrid (overrides AmrCore), then check that level 1 stays clear of dropped level&#45;0 boxes." alt="" coords="1490,176,1614,203"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1657,161,1606,178,1605,172,1652,162"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,160,60,187"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,91,55,161,51,157,146,86"/>
-<area shape="rect" id="Node000005" href="$classREMORA.html#abdeab2dad60c57f054bc880166175408" title="Initialize vertical mixing, or transfer it during regridding." alt="" coords="1267,120,1442,147"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1483,171,1406,150,1406,145,1489,171"/>
-<area shape="rect" id="Node000012" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="1282,205,1427,232"/>
-<area shape="poly" id="edge12_Node000004_Node000012" title=" " alt="" coords="1477,201,1428,211,1427,205,1472,201"/>
-<area shape="rect" id="Node000015" href="$classREMORA.html#acf259537f6d9c23a0edcf6641381a9d0" title="advance all levels by dt, loops over finer levels" alt="" coords="1272,257,1437,284"/>
-<area shape="poly" id="edge17_Node000004_Node000015" title=" " alt="" coords="1514,210,1443,246,1408,259,1407,254,1441,242,1509,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1644,38,1508,19,1432,11,1356,8,578,8,484,13,391,24,238,53,236,48,390,19,483,7,578,3,1356,3,1432,6,1509,13,1649,38"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a72bc1d63e5bbca5e837f0bf6250bde43" title="Regrid (overrides AmrCore), then check that level 1 stays clear of dropped level&#45;0 boxes." alt="" coords="1490,102,1614,130"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1657,88,1606,104,1605,99,1652,89"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,81,60,108"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="91,85,62,91,59,87,94,81"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#abdeab2dad60c57f054bc880166175408" title="Initialize vertical mixing, or transfer it during regridding." alt="" coords="1267,102,1442,130"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1472,116,1442,119,1442,113,1477,116"/>
+<area shape="rect" id="Node000012" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="1282,213,1427,240"/>
+<area shape="poly" id="edge12_Node000004_Node000012" title=" " alt="" coords="1514,137,1382,215,1380,210,1509,139"/>
 <area shape="rect" id="Node000006" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1039,42,1181,70"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1303,113,1219,84,1179,73,1179,68,1220,79,1309,113"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1281,98,1219,84,1174,73,1174,68,1220,79,1287,98"/>
 <area shape="rect" id="Node000010" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1001,94,1219,138"/>
-<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="1249,126,1220,126,1220,121,1254,126"/>
+<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="1249,116,1220,119,1219,113,1254,116"/>
 <area shape="rect" id="Node000011" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="1023,162,1197,190"/>
-<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="1259,150,1194,164,1193,159,1254,151"/>
+<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="1286,134,1220,153,1175,164,1174,159,1219,148,1281,135"/>
 <area shape="rect" id="Node000007" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="735,43,953,88"/>
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1021,59,954,64,953,59,1026,59"/>
 <area shape="rect" id="Node000008" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="471,52,687,79"/>
@@ -25,12 +23,10 @@
 <area shape="rect" id="Node000009" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="294,52,423,79"/>
 <area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="453,66,424,68,423,63,458,65"/>
 <area shape="poly" id="edge9_Node000009_Node000002" title=" " alt="" coords="276,66,247,68,246,63,281,64"/>
-<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="1387,189,1376,186,1354,183,1334,185,1323,190,1320,196,1325,206,1320,203,1315,196,1319,186,1333,180,1355,178,1378,181,1392,190"/>
-<area shape="rect" id="Node000013" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="1045,266,1175,294"/>
-<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="1286,237,1220,256,1171,268,1170,263,1219,251,1281,237"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="1018,214,1203,242"/>
-<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="1263,222,1203,227,1203,222,1269,222"/>
-<area shape="poly" id="edge14_Node000013_Node000003" title=" " alt="" coords="1032,262,944,246,831,227,706,211,580,205,357,205,272,203,188,196,60,180,60,175,188,190,272,197,357,200,580,200,706,206,831,221,945,241,1038,262"/>
-<area shape="poly" id="edge18_Node000015_Node000013" title=" " alt="" coords="1259,274,1176,280,1176,275,1254,274"/>
-<area shape="poly" id="edge19_Node000015_Node000014" title=" " alt="" coords="1254,253,1193,245,1194,240,1259,254"/>
+<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="1387,197,1376,194,1354,191,1334,193,1323,198,1320,204,1325,214,1320,211,1315,204,1319,194,1333,188,1355,186,1378,189,1392,198"/>
+<area shape="rect" id="Node000013" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="779,162,909,190"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="1264,223,1140,217,1001,204,909,190,910,185,1001,199,1141,212,1269,223"/>
+<area shape="rect" id="Node000014" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="1018,264,1203,291"/>
+<area shape="poly" id="edge15_Node000012_Node000014" title=" " alt="" coords="1272,244,1181,266,1180,260,1267,244"/>
+<area shape="poly" id="edge14_Node000013_Node000003" title=" " alt="" coords="763,171,60,100,60,95,764,165"/>
 </map>

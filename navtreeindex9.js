@@ -1,11 +1,5 @@
 var NAVTREEINDEX9 =
 {
-"globals_func_b.html":[3,1,1,1],
-"globals_func_c.html":[3,1,1,2],
-"globals_func_e.html":[3,1,1,3],
-"globals_func_f.html":[3,1,1,4],
-"globals_func_h.html":[3,1,1,5],
-"globals_func_i.html":[3,1,1,6],
 "globals_func_j.html":[3,1,1,7],
 "globals_func_k.html":[3,1,1,8],
 "globals_func_l.html":[3,1,1,9],
@@ -249,5 +243,11 @@ var NAVTREEINDEX9 =
 "namespacemembers_m.html":[1,1,0,10],
 "namespacemembers_n.html":[1,1,0,11],
 "namespacemembers_o.html":[1,1,0,12],
-"namespacemembers_p.html":[1,1,0,13]
+"namespacemembers_p.html":[1,1,0,13],
+"namespacemembers_q.html":[1,1,0,14],
+"namespacemembers_r.html":[1,1,0,15],
+"namespacemembers_s.html":[1,1,0,16],
+"namespacemembers_t.html":[1,1,0,17],
+"namespacemembers_type.html":[1,1,3],
+"namespacemembers_u.html":[1,1,0,18]
 };

@@ -1,49 +1,44 @@
 <map id="REMORA::stretch_transform" name="REMORA::stretch_transform">
-<area shape="rect" id="Node000001" title="Calculate vertical stretched coordinates." alt="" coords="1364,205,1567,233"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#a28c2e36d1783550310f26d0e9ba8cdca" title="Advance the 3D variables." alt="" coords="1125,79,1289,106"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1431,195,1379,162,1315,127,1268,110,1268,104,1317,122,1382,157,1436,196"/>
-<area shape="rect" id="Node000010" href="$classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3" title="more flexible version of AverageDown() that lets you average down across multiple levels" alt="" coords="581,131,771,158"/>
-<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="1383,202,1316,192,1167,176,1018,163,772,150,771,145,1019,158,1168,170,1317,187,1388,202"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1136,231,1278,258"/>
-<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="1346,231,1279,240,1279,235,1351,230"/>
-<area shape="rect" id="Node000016" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="568,237,784,265"/>
-<area shape="poly" id="edge27_Node000001_Node000016" title=" " alt="" coords="1346,212,1110,209,971,212,832,222,734,239,733,234,831,217,970,207,1110,204,1352,212"/>
-<area shape="rect" id="Node000018" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1098,282,1316,327"/>
-<area shape="poly" id="edge26_Node000001_Node000018" title=" " alt="" coords="1411,238,1317,272,1281,284,1280,279,1315,267,1406,239"/>
-<area shape="rect" id="Node000019" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="1120,351,1294,378"/>
-<area shape="poly" id="edge28_Node000001_Node000019" title=" " alt="" coords="1443,243,1388,295,1354,320,1317,342,1289,353,1288,347,1315,337,1351,316,1385,291,1438,245"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#ac412fa92455603e73171c443c9a4d6d7" title="3D advance on a single level; skip_wvel leaves this step&#39;s w stale" alt="" coords="847,79,1035,106"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1107,93,1036,95,1035,90,1112,92"/>
-<area shape="rect" id="Node000004" href="$classREMORA.html#a9a67a95c1bc1f744268a245f4ca4c446" title="advance a single level for a single time step" alt="" coords="605,79,747,106"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="829,93,748,95,747,90,834,92"/>
-<area shape="rect" id="Node000009" href="$classREMORA.html#acf259537f6d9c23a0edcf6641381a9d0" title="advance all levels by dt, loops over finer levels" alt="" coords="348,5,513,33"/>
-<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="835,76,783,70,514,32,513,27,784,65,841,75"/>
-<area shape="rect" id="Node000005" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="358,81,503,109"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="587,94,504,97,503,92,592,93"/>
-<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="469,66,456,62,431,60,407,62,393,67,390,72,396,81,391,80,385,72,390,63,405,57,431,55,458,57,474,66"/>
-<area shape="rect" id="Node000006" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="135,81,266,109"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="340,96,267,98,265,93,345,94"/>
-<area shape="rect" id="Node000008" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="108,133,293,161"/>
-<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="349,114,266,135,264,130,353,112"/>
-<area shape="rect" id="Node000007" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,133,60,161"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="132,116,108,124,62,140,58,136,107,119,136,112"/>
-<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="363,39,342,48,242,83,239,79,340,43,368,37"/>
-<area shape="poly" id="edge11_Node000009_Node000008" title=" " alt="" coords="347,42,343,48,327,66,320,84,312,104,295,123,273,135,270,131,291,118,307,101,315,82,322,63,339,44,351,39"/>
-<area shape="poly" id="edge19_Node000010_Node000005" title=" " alt="" coords="586,128,503,112,503,107,592,127"/>
-<area shape="poly" id="edge20_Node000010_Node000009" title=" " alt="" coords="575,123,567,120,550,102,542,83,534,65,519,48,498,36,498,31,522,44,539,62,547,81,554,99,570,116,580,124"/>
-<area shape="rect" id="Node000011" href="$classREMORA.html#acc4cc491f4e1714d3d4999290046c82e" title="set covered coarse cells to be the average of overlying fine cells" alt="" coords="342,185,519,213"/>
-<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="593,163,497,187,495,182,598,161"/>
-<area shape="rect" id="Node000013" href="$classREMORA.html#a697e9a0fc5d32cd8833f68defaa65467" title="Called after every level 0 timestep." alt="" coords="341,133,520,161"/>
-<area shape="poly" id="edge16_Node000010_Node000013" title=" " alt="" coords="563,146,521,149,520,144,568,145"/>
-<area shape="rect" id="Node000012" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="131,185,270,213"/>
-<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="324,200,271,202,269,197,329,198"/>
-<area shape="poly" id="edge15_Node000012_Node000007" title=" " alt="" coords="131,182,107,175,61,159,59,154,108,170,136,179"/>
-<area shape="poly" id="edge17_Node000013_Node000006" title=" " alt="" coords="349,130,265,112,265,107,354,128"/>
-<area shape="poly" id="edge18_Node000013_Node000008" title=" " alt="" coords="323,148,294,150,293,145,328,146"/>
-<area shape="rect" id="Node000015" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="832,232,1050,276"/>
-<area shape="poly" id="edge22_Node000014_Node000015" title=" " alt="" coords="1118,248,1051,253,1050,247,1123,247"/>
-<area shape="poly" id="edge23_Node000015_Node000016" title=" " alt="" coords="814,253,784,255,784,250,819,252"/>
-<area shape="rect" id="Node000017" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="366,237,495,265"/>
-<area shape="poly" id="edge24_Node000016_Node000017" title=" " alt="" coords="550,252,496,254,496,249,555,251"/>
-<area shape="poly" id="edge25_Node000017_Node000012" title=" " alt="" coords="349,234,265,216,265,211,354,233"/>
+<area shape="rect" id="Node000001" title="Calculate vertical stretched coordinates." alt="" coords="1364,150,1567,178"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a28c2e36d1783550310f26d0e9ba8cdca" title="Advance the 3D variables." alt="" coords="1125,176,1289,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1346,176,1290,184,1290,179,1351,175"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3" title="more flexible version of AverageDown() that lets you average down across multiple levels" alt="" coords="581,125,771,153"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="1346,161,772,144,772,139,1351,159"/>
+<area shape="rect" id="Node000013" href="$classREMORA.html#a4010e1137df2630bdd56327fad98e4a1" title="Init (NOT restart or regrid)." alt="" coords="1136,69,1278,97"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="1402,145,1254,100,1254,95,1407,145"/>
+<area shape="rect" id="Node000015" href="$classREMORA.html#a316a6db4c0b9a218e834c054d8c8f437" title="read checkpoint file from disk" alt="" coords="568,13,784,41"/>
+<area shape="poly" id="edge23_Node000001_Node000015" title=" " alt="" coords="1437,139,1384,97,1351,76,1315,60,1247,40,1176,25,1104,16,1032,10,897,9,785,16,784,11,897,4,1032,5,1104,10,1177,20,1248,34,1317,55,1354,71,1388,93,1442,140"/>
+<area shape="rect" id="Node000017" href="$classREMORA.html#a2006ad0aefc229079ab5a7da054ea8fe" title="Make a new level using provided BoxArray and DistributionMapping and fill with interpolated coarse le..." alt="" coords="1098,227,1316,272"/>
+<area shape="poly" id="edge22_Node000001_Node000017" title=" " alt="" coords="1411,183,1317,217,1281,229,1280,224,1315,212,1406,184"/>
+<area shape="rect" id="Node000018" href="$classREMORA.html#a73eb64a4ad24a247692981eae835caf2" title="Remake an existing level using provided BoxArray and DistributionMapping and fill with existing fine ..." alt="" coords="1120,296,1294,323"/>
+<area shape="poly" id="edge24_Node000001_Node000018" title=" " alt="" coords="1443,188,1388,240,1354,265,1317,286,1289,298,1288,292,1315,282,1351,261,1385,236,1438,190"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#ac412fa92455603e73171c443c9a4d6d7" title="3D advance on a single level; skip_wvel leaves this step&#39;s w stale" alt="" coords="847,176,1035,203"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1107,190,1036,192,1035,187,1112,189"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a9a67a95c1bc1f744268a245f4ca4c446" title="advance a single level for a single time step" alt="" coords="605,185,747,213"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="829,194,748,199,747,194,834,193"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="358,193,503,221"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="587,202,504,207,503,202,592,201"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="469,177,456,174,431,172,407,174,393,178,390,184,396,193,391,192,385,184,390,174,405,168,431,166,458,169,474,178"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="135,117,266,145"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="369,188,245,148,245,142,374,186"/>
+<area shape="rect" id="Node000008" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="108,181,293,209"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="340,203,294,202,293,197,345,202"/>
+<area shape="rect" id="Node000007" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,92,60,119"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="118,120,61,112,59,107,122,117"/>
+<area shape="poly" id="edge16_Node000009_Node000005" title=" " alt="" coords="611,157,484,195,483,190,606,158"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#acc4cc491f4e1714d3d4999290046c82e" title="set covered coarse cells to be the average of overlying fine cells" alt="" coords="342,65,519,93"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="599,121,490,96,490,91,604,120"/>
+<area shape="rect" id="Node000012" href="$classREMORA.html#a697e9a0fc5d32cd8833f68defaa65467" title="Called after every level 0 timestep." alt="" coords="341,117,520,145"/>
+<area shape="poly" id="edge13_Node000009_Node000012" title=" " alt="" coords="563,136,521,136,521,131,568,135"/>
+<area shape="rect" id="Node000011" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="131,65,270,93"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="324,80,271,81,269,76,329,78"/>
+<area shape="poly" id="edge12_Node000011_Node000007" title=" " alt="" coords="114,94,62,103,59,99,118,90"/>
+<area shape="poly" id="edge14_Node000012_Node000006" title=" " alt="" coords="323,132,267,133,266,128,328,130"/>
+<area shape="poly" id="edge15_Node000012_Node000008" title=" " alt="" coords="361,150,254,183,252,178,366,148"/>
+<area shape="rect" id="Node000014" href="$classREMORA.html#ad64e9b244603ae920ed761821753a71f" title="Make a new level from scratch using provided BoxArray and DistributionMapping. Only used during initi..." alt="" coords="832,56,1050,101"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="1118,82,1051,83,1050,78,1123,81"/>
+<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="814,55,750,44,750,38,819,54"/>
+<area shape="rect" id="Node000016" href="$classREMORA.html#af82928444cae433cc744c0cf7427e8eb" title=" " alt="" coords="366,13,495,41"/>
+<area shape="poly" id="edge20_Node000015_Node000016" title=" " alt="" coords="550,28,497,29,495,24,555,26"/>
+<area shape="poly" id="edge21_Node000016_Node000011" title=" " alt="" coords="349,46,266,67,264,62,353,43"/>
 </map>
