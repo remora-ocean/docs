@@ -156,7 +156,7 @@ var searchData=
   ['vert_5fadv_5fimplicit_153',['vert_adv_implicit',['../structSolverChoice.html#a84f7a826ff397067ab97e03fb1140486',1,'SolverChoice']]],
   ['vert_5fmean_5f3d_154',['vert_mean_3d',['../classREMORA.html#a74f3c18980ea8de9e0135c371605cca2',1,'REMORA']]],
   ['vert_5fmixing_5ftype_155',['vert_mixing_type',['../structSolverChoice.html#ab7a9f7f152b29002c3cb2331447dc30e',1,'SolverChoice']]],
-  ['vert_5fvisc_5f3d_156',['vert_visc_3d',['../classREMORA.html#a41d9ef095286ea4e4435ac21c19f0ac0',1,'REMORA']]],
+  ['vert_5fvisc_5f3d_156',['vert_visc_3d',['../classREMORA.html#ad3308f19b8cf0652077441994bcfa263',1,'REMORA']]],
   ['vertmixingtype_157',['VertMixingType',['../REMORA__DataStruct_8H.html#ae051a5657a30b61eb6fe9bab09127856',1,'REMORA_DataStruct.H']]],
   ['visc2_158',['visc2',['../structSolverChoice.html#a7deb8e04b24645d163a6572b0cd7e4b0',1,'SolverChoice']]],
   ['volwgtsummf_159',['volWgtSumMF',['../classREMORA.html#abeeb495dbfc8b1a3f35556f156d4b3d2',1,'REMORA']]],

@@ -145,7 +145,6 @@ var NAVTREEINDEX5 =
 "classREMORA.html#a4010e1137df2630bdd56327fad98e4a1":[2,0,29,160],
 "classREMORA.html#a404463b464df58f5dbde14203fad0a72":[2,0,29,302],
 "classREMORA.html#a40737b62e53a4eebca84ac246bb3930c":[2,0,29,30],
-"classREMORA.html#a41d9ef095286ea4e4435ac21c19f0ac0":[2,0,29,321],
 "classREMORA.html#a425c2c168db69fb8ba98c6221bc1ddc2":[2,0,29,102],
 "classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2":[2,0,29,94],
 "classREMORA.html#a42c70dc0942461c9b4519ddd00c691f0":[2,0,29,28],
@@ -249,5 +248,6 @@ var NAVTREEINDEX5 =
 "classREMORA.html#a67bc95982abb4d510d33686193f674c0":[2,0,29,433],
 "classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3":[2,0,29,32],
 "classREMORA.html#a68928dbe3b844fdb3e46152e07c1e3cd":[2,0,29,531],
-"classREMORA.html#a68c8b938d6f91af7baf1db6659532a17":[2,0,29,285]
+"classREMORA.html#a68c8b938d6f91af7baf1db6659532a17":[2,0,29,285],
+"classREMORA.html#a697e9a0fc5d32cd8833f68defaa65467":[2,0,29,216]
 };

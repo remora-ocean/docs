@@ -78,6 +78,7 @@ var structSolverChoice =
     [ "harmonic_mixing_type", "structSolverChoice.html#aefa757413322421a85f6f74774d63968", null ],
     [ "horiz_mixing_type", "structSolverChoice.html#a03928859b0d4b6d28c43a64fcb0efea7", null ],
     [ "ic_type", "structSolverChoice.html#ab9b74574dbcbef0c488da3a8ec1b8195", null ],
+    [ "implicit_bdrag", "structSolverChoice.html#ac7095f76145fdd43e2740ce650dd474d", null ],
     [ "init_ana_T", "structSolverChoice.html#a1142b82645ef7d3d2b45f743fc9b7620", null ],
     [ "init_l0int_T", "structSolverChoice.html#aa081dd85bac8141b63dfe948a32810ef", null ],
     [ "init_l1ad_T", "structSolverChoice.html#a81c2ac3d646ad2a170ba2cac7031688a", null ],
