@@ -1,7 +1,13 @@
 <map id="REMORA::check_cf_avgdown" name="REMORA::check_cf_avgdown">
-<area shape="rect" id="Node000001" title="abort unless the fine&#45;to&#45;coarse velocity average matches ROMS&#39;s fine2coarse" alt="" coords="5,32,215,60"/>
-<area shape="rect" id="Node000002" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="282,5,464,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,33,269,29,263,30,216,38"/>
-<area shape="rect" id="Node000003" href="$classREMORA.html#a37196e5f4f9d6a6c3d206d5192238318" title="Average one field down a level, weighted by the land/sea mask." alt="" coords="263,57,483,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,53,250,59,244,59,215,59"/>
+<area shape="rect" id="Node000001" title="abort unless the fine&#45;to&#45;coarse velocity average matches ROMS&#39;s fine2coarse" alt="" coords="5,24,215,52"/>
+<area shape="rect" id="Node000002" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="788,28,971,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,22,262,18,502,4,606,4,741,14,801,25,795,25,740,19,606,10,502,9,263,23,216,27"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#a37196e5f4f9d6a6c3d206d5192238318" title="Average one field down a level, weighted by the land/sea mask." alt="" coords="520,28,740,56"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="215,36,506,38,504,43,215,41"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a166fae5eb78eee6e9f61cd240b91f12a" title="abort unless the parent&#39;s barotropic transport under the patch matches the fine level&#39;s (remora...." alt="" coords="263,76,472,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,50,257,71,252,72,172,55"/>
+<area shape="poly" id="edge6_Node000004_Node000003" title=" " alt="" coords="472,73,544,60,550,59,473,78"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#a1fa060957783f014c2949c33048a257d" title="barotropic transport through each face of lev, ubar or vbar times the face length and the depth h + Z..." alt="" coords="526,81,734,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="473,94,513,96,508,97,473,99"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="698,78,794,60,799,59,699,83"/>
 </map>

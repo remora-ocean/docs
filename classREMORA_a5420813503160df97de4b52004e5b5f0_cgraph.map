@@ -1,0 +1,7 @@
+<map id="REMORA::average_down_bar_transport" name="REMORA::average_down_bar_transport">
+<area shape="rect" id="Node000001" title="hand ubar and vbar back to crse_lev as the fine level&#39;s transport divided by the parent&#39;s own face de..." alt="" coords="5,5,187,50"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a1fa060957783f014c2949c33048a257d" title="barotropic transport through each face of lev, ubar or vbar times the face length and the depth h + Z..." alt="" coords="235,14,443,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,25,222,27,216,28,187,30"/>
+<area shape="rect" id="Node000003" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="491,14,673,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="444,25,478,28,472,28,444,30"/>
+</map>

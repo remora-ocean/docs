@@ -1,0 +1,9 @@
+<map id="REMORA::check_cf_avgdown_transport" name="REMORA::check_cf_avgdown_transport">
+<area shape="rect" id="Node000001" title="abort unless the parent&#39;s barotropic transport under the patch matches the fine level&#39;s (remora...." alt="" coords="5,24,215,68"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a1fa060957783f014c2949c33048a257d" title="barotropic transport through each face of lev, ubar or vbar times the face length and the depth h + Z..." alt="" coords="269,5,477,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,33,256,31,250,32,216,38"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a37196e5f4f9d6a6c3d206d5192238318" title="Average one field down a level, weighted by the land/sea mask." alt="" coords="263,57,483,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="215,53,250,59,244,59,215,59"/>
+<area shape="rect" id="Node000003" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="531,5,713,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="477,17,518,19,513,19,478,22"/>
+</map>

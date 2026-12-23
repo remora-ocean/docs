@@ -1,0 +1,5 @@
+<map id="REMORA::bar_face_transport" name="REMORA::bar_face_transport">
+<area shape="rect" id="Node000001" title="barotropic transport through each face of lev, ubar or vbar times the face length and the depth h + Z..." alt="" coords="5,5,214,33"/>
+<area shape="rect" id="Node000002" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="262,5,444,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,17,248,19,243,19,214,22"/>
+</map>

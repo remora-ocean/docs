@@ -35,12 +35,13 @@ var searchData=
   ['applyatmosphericfluxesonlevels_32',['ApplyAtmosphericFluxesOnLevels',['../classREMORA.html#abdd61a8b94c1738a1ccdd4b6b1019082',1,'REMORA']]],
   ['applyatmosphericstates_33',['ApplyAtmosphericStates',['../classREMORA.html#aa8d92cad90026002f74faa5da3b4d09a',1,'REMORA']]],
   ['applyatmosphericstatesonlevels_34',['ApplyAtmosphericStatesOnLevels',['../classREMORA.html#a95994b4f9c16517aaf83b34ed88354d0',1,'REMORA']]],
-  ['average_5fdown_5fmasked_35',['average_down_masked',['../classREMORA.html#a42c70dc0942461c9b4519ddd00c691f0',1,'REMORA']]],
-  ['average_5fdown_5fwith_5fgrow_5fcells_36',['average_down_with_grow_cells',['../classREMORA.html#ae3d31fecc901585ca386040fdffe2a67',1,'REMORA']]],
-  ['average_5fstress_5fto_5ffaces_37',['average_stress_to_faces',['../classREMORA.html#a40737b62e53a4eebca84ac246bb3930c',1,'REMORA']]],
-  ['averagedown_38',['AverageDown',['../classREMORA.html#acc4cc491f4e1714d3d4999290046c82e',1,'REMORA']]],
-  ['averagedownto_39',['AverageDownTo',['../classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3',1,'REMORA']]],
-  ['avgdown_5ffaces_5fmasked_40',['avgdown_faces_masked',['../namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4',1,'REMORAMaskedAvgDown']]],
-  ['avgdown_5fmasked_41',['avgdown_masked',['../namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b',1,'REMORAMaskedAvgDown']]],
-  ['avgdown_5fweighted_42',['avgdown_weighted',['../namespaceREMORAMaskedAvgDown.html#a8d164fe7492a284e4be5243428eee247',1,'REMORAMaskedAvgDown']]]
+  ['average_5fdown_5fbar_5ftransport_35',['average_down_bar_transport',['../classREMORA.html#a5420813503160df97de4b52004e5b5f0',1,'REMORA']]],
+  ['average_5fdown_5fmasked_36',['average_down_masked',['../classREMORA.html#a42c70dc0942461c9b4519ddd00c691f0',1,'REMORA']]],
+  ['average_5fdown_5fwith_5fgrow_5fcells_37',['average_down_with_grow_cells',['../classREMORA.html#ae3d31fecc901585ca386040fdffe2a67',1,'REMORA']]],
+  ['average_5fstress_5fto_5ffaces_38',['average_stress_to_faces',['../classREMORA.html#a40737b62e53a4eebca84ac246bb3930c',1,'REMORA']]],
+  ['averagedown_39',['AverageDown',['../classREMORA.html#acc4cc491f4e1714d3d4999290046c82e',1,'REMORA']]],
+  ['averagedownto_40',['AverageDownTo',['../classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3',1,'REMORA']]],
+  ['avgdown_5ffaces_5fmasked_41',['avgdown_faces_masked',['../namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4',1,'REMORAMaskedAvgDown']]],
+  ['avgdown_5fmasked_42',['avgdown_masked',['../namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b',1,'REMORAMaskedAvgDown']]],
+  ['avgdown_5fweighted_43',['avgdown_weighted',['../namespaceREMORAMaskedAvgDown.html#a8d164fe7492a284e4be5243428eee247',1,'REMORAMaskedAvgDown']]]
 ];

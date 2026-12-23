@@ -1,32 +1,41 @@
 <map id="REMORA::AverageDownTo" name="REMORA::AverageDownTo">
-<area shape="rect" id="Node000001" title="more flexible version of AverageDown() that lets you average down across multiple levels" alt="" coords="5,296,196,324"/>
-<area shape="rect" id="Node000002" href="$classREMORA.html#a42c70dc0942461c9b4519ddd00c691f0" title=" " alt="" coords="258,127,439,171"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,294,165,240,202,209,242,181,256,176,252,180,245,186,205,213,169,244,116,298"/>
-<area shape="rect" id="Node000007" href="$classREMORA.html#a37196e5f4f9d6a6c3d206d5192238318" title="Average one field down a level, weighted by the land/sea mask." alt="" coords="501,246,721,274"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="173,293,243,282,368,270,488,264,483,266,368,275,244,288,175,298"/>
-<area shape="rect" id="Node000008" href="$classREMORA.html#a81919b27bdf740c190c991a72c2c6c9f" title="abort unless the fine&#45;to&#45;coarse velocity average matches ROMS&#39;s fine2coarse" alt="" coords="244,195,453,223"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="126,294,180,267,243,239,283,226,278,229,245,243,182,271,130,298"/>
-<area shape="rect" id="Node000009" href="$classREMORA.html#a3b4294bba1b8e40b7cfa0048d4ebd2f3" title="check that fine cell edges sum to the coarse edge across an interface" alt="" coords="249,296,448,324"/>
-<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="195,308,236,309,231,312,197,313"/>
-<area shape="rect" id="Node000010" href="$classREMORA.html#abbd80b412cba00a7ac76a54d5f09d79b" title="put back the coarse normal&#45;velocity faces on the fine patch&#39;s perimeter" alt="" coords="247,348,450,393"/>
-<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="160,322,241,343,236,345,161,327"/>
-<area shape="rect" id="Node000011" href="$classREMORA.html#a20f12090c7b81ca46d953ccf1319c0f5" title="Calculate vertical stretched coordinates." alt="" coords="247,416,450,444"/>
-<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="119,322,174,362,209,384,245,403,262,411,257,411,243,407,206,389,171,367,119,327"/>
-<area shape="rect" id="Node000014" href="$classREMORA.html#a7c347326c47a66e9c81b6ac888fc23d9" title="Make sure the coarse masks the average&#45;down kernels read sit on the coarsened layout of level crse_le..." alt="" coords="250,468,447,513"/>
-<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="113,322,166,385,203,422,245,453,255,461,250,460,242,458,200,426,162,389,111,327"/>
-<area shape="rect" id="Node000003" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="520,194,702,222"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="439,167,534,189,529,191,440,172"/>
-<area shape="rect" id="Node000004" href="$namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4" title=" " alt="" coords="516,5,706,50"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="383,124,437,92,500,60,520,54,515,57,502,65,440,96,386,128"/>
-<area shape="rect" id="Node000005" href="$namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b" title=" " alt="" coords="516,75,706,119"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="438,129,504,117,499,120,441,133"/>
-<area shape="rect" id="Node000006" href="$namespaceREMORAMaskedAvgDown.html#a8d164fe7492a284e4be5243428eee247" title=" " alt="" coords="769,105,959,150"/>
-<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="439,143,756,131,752,134,440,148"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="706,106,756,114,751,115,707,111"/>
-<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="453,206,507,207,502,209,454,211"/>
-<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="424,221,523,242,518,243,424,226"/>
-<area shape="rect" id="Node000012" href="$REMORA__DepthStretchTransform_8H.html#a05e45f480aef17433f52c291a7e286e6" title="Tiling for the loops of this file: boxes are split only in j (and k), so every tile spans the full i ..." alt="" coords="538,391,684,419"/>
-<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="450,418,526,413,520,414,450,423"/>
-<area shape="rect" id="Node000013" href="$REMORA__DepthStretchTransform_8H.html#a5dd12ed5ec3998e9763d714feddb216a" title="Depth at stretched coordinate sc (stretching value Cs) in a column of depth hwater under free surface..." alt="" coords="548,443,674,471"/>
-<area shape="poly" id="edge15_Node000011_Node000013" title=" " alt="" coords="450,438,535,449,530,449,450,443"/>
+<area shape="rect" id="Node000001" title="more flexible version of AverageDown() that lets you average down across multiple levels" alt="" coords="5,356,196,384"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a5420813503160df97de4b52004e5b5f0" title="hand ubar and vbar back to crse_lev as the fine level&#39;s transport divided by the parent&#39;s own face de..." alt="" coords="515,197,696,241"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,353,180,327,243,302,375,263,502,237,497,240,377,268,245,307,182,332,131,357"/>
+<area shape="rect" id="Node000005" href="$classREMORA.html#a42c70dc0942461c9b4519ddd00c691f0" title=" " alt="" coords="258,317,439,361"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="195,356,244,351,240,354,197,360"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#a37196e5f4f9d6a6c3d206d5192238318" title="Average one field down a level, weighted by the land/sea mask." alt="" coords="758,25,979,53"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="103,355,117,307,144,238,185,165,211,132,242,102,305,62,375,33,449,15,524,5,597,3,667,5,787,21,782,23,667,11,597,8,524,11,450,20,377,38,308,66,245,107,215,135,189,168,148,241,122,308,108,357"/>
+<area shape="rect" id="Node000010" href="$classREMORA.html#a81919b27bdf740c190c991a72c2c6c9f" title="abort unless the fine&#45;to&#45;coarse velocity average matches ROMS&#39;s fine2coarse" alt="" coords="244,116,453,144"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="114,354,242,228,323,152,320,156,246,232,118,357"/>
+<area shape="rect" id="Node000012" href="$classREMORA.html#a3b4294bba1b8e40b7cfa0048d4ebd2f3" title="check that fine cell edges sum to the coarse edge across an interface" alt="" coords="249,385,448,413"/>
+<area shape="poly" id="edge17_Node000001_Node000012" title=" " alt="" coords="196,379,236,384,231,387,197,384"/>
+<area shape="rect" id="Node000013" href="$classREMORA.html#abbd80b412cba00a7ac76a54d5f09d79b" title="put back the coarse normal&#45;velocity faces on the fine patch&#39;s perimeter" alt="" coords="247,437,450,481"/>
+<area shape="poly" id="edge18_Node000001_Node000013" title=" " alt="" coords="138,381,245,422,266,431,260,432,243,427,138,387"/>
+<area shape="rect" id="Node000014" href="$classREMORA.html#a20f12090c7b81ca46d953ccf1319c0f5" title="Calculate vertical stretched coordinates." alt="" coords="247,505,450,533"/>
+<area shape="poly" id="edge19_Node000001_Node000014" title=" " alt="" coords="114,381,168,436,205,466,245,491,259,500,254,500,242,496,202,470,165,440,113,387"/>
+<area shape="rect" id="Node000017" href="$classREMORA.html#a7c347326c47a66e9c81b6ac888fc23d9" title="Make sure the coarse masks the average&#45;down kernels read sit on the coarsened layout of level crse_le..." alt="" coords="250,557,447,601"/>
+<area shape="poly" id="edge22_Node000001_Node000017" title=" " alt="" coords="110,381,161,458,200,503,245,542,254,550,248,549,242,547,196,507,157,461,109,386"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#a1fa060957783f014c2949c33048a257d" title="barotropic transport through each face of lev, ubar or vbar times the face length and the depth h + Z..." alt="" coords="764,201,973,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="696,215,751,216,746,218,698,220"/>
+<area shape="rect" id="Node000004" href="$REMORA__InitAnalyticBathymetry__BoundaryLayer_8H.html#af7f3ba67c009067c556a82938120fbdd" title=" " alt="" coords="1027,201,1209,229"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="973,212,1014,215,1008,216,973,218"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="434,359,455,372,471,390,478,409,486,427,502,441,531,454,556,461,579,463,602,462,710,440,789,427,850,413,908,390,977,352,1013,326,1045,296,1095,243,1099,240,1049,300,1016,330,980,356,910,395,852,418,790,433,711,446,602,468,579,469,555,466,529,459,500,445,482,430,473,411,466,393,451,376,434,365"/>
+<area shape="rect" id="Node000006" href="$namespaceREMORAMaskedAvgDown.html#a48eaf454b2b9ca835ad162268d6d2cd4" title=" " alt="" coords="511,386,700,431"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="434,359,508,381,503,382,434,365"/>
+<area shape="rect" id="Node000007" href="$namespaceREMORAMaskedAvgDown.html#a5cfc80a0b7b80630bbb99fec39d8480b" title=" " alt="" coords="511,266,700,311"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="439,319,498,309,493,311,440,324"/>
+<area shape="rect" id="Node000008" href="$namespaceREMORAMaskedAvgDown.html#a8d164fe7492a284e4be5243428eee247" title=" " alt="" coords="774,297,963,341"/>
+<area shape="poly" id="edge9_Node000005_Node000008" title=" " alt="" coords="439,333,761,322,756,325,440,338"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="701,297,761,306,756,307,701,302"/>
+<area shape="poly" id="edge12_Node000010_Node000004" title=" " alt="" coords="453,134,694,155,979,187,1032,198,1027,198,978,192,694,160,454,140"/>
+<area shape="poly" id="edge13_Node000010_Node000009" title=" " alt="" coords="374,113,431,86,500,62,562,50,625,42,745,36,741,39,625,47,563,55,502,67,433,91,377,118"/>
+<area shape="rect" id="Node000011" href="$classREMORA.html#a166fae5eb78eee6e9f61cd240b91f12a" title="abort unless the parent&#39;s barotropic transport under the patch matches the fine level&#39;s (remora...." alt="" coords="501,77,710,121"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="452,115,488,112,483,115,455,120"/>
+<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="659,119,823,194,818,195,658,125"/>
+<area shape="poly" id="edge16_Node000011_Node000009" title=" " alt="" coords="705,74,792,56,787,58,708,79"/>
+<area shape="rect" id="Node000015" href="$REMORA__DepthStretchTransform_8H.html#a05e45f480aef17433f52c291a7e286e6" title="Tiling for the loops of this file: boxes are split only in j (and k), so every tile spans the full i ..." alt="" coords="533,557,678,585"/>
+<area shape="poly" id="edge20_Node000014_Node000015" title=" " alt="" coords="421,531,521,554,516,554,420,536"/>
+<area shape="rect" id="Node000016" href="$REMORA__DepthStretchTransform_8H.html#a5dd12ed5ec3998e9763d714feddb216a" title="Depth at stretched coordinate sc (stretching value Cs) in a column of depth hwater under free surface..." alt="" coords="542,505,669,533"/>
+<area shape="poly" id="edge21_Node000014_Node000016" title=" " alt="" coords="450,516,530,519,524,519,450,522"/>
 </map>

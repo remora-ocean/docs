@@ -1,0 +1,23 @@
+<map id="REMORA::average_down_bar_transport" name="REMORA::average_down_bar_transport">
+<area shape="rect" id="Node000001" title="hand ubar and vbar back to crse_lev as the fine level&#39;s transport divided by the parent&#39;s own face de..." alt="" coords="807,73,988,118"/>
+<area shape="rect" id="Node000002" href="$classREMORA.html#a685a244b9590a93bd7272b2261d0ecf3" title="more flexible version of AverageDown() that lets you average down across multiple levels" alt="" coords="568,81,759,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="789,95,759,98,759,93,794,95"/>
+<area shape="rect" id="Node000003" href="$classREMORA.html#acc4cc491f4e1714d3d4999290046c82e" title="set covered coarse cells to be the average of overlying fine cells" alt="" coords="342,5,519,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="605,76,520,48,481,36,481,31,521,43,610,76"/>
+<area shape="rect" id="Node000006" href="$classREMORA.html#a697e9a0fc5d32cd8833f68defaa65467" title="Called after every level 0 timestep." alt="" coords="341,133,520,161"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="586,113,497,135,496,130,580,113"/>
+<area shape="rect" id="Node000009" href="$classREMORA.html#ac88ed7a3bf97eec4dca7f70126a0600d" title="advance a level by dt, includes a recursive call for finer levels" alt="" coords="358,81,503,109"/>
+<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="550,95,504,98,504,93,555,95"/>
+<area shape="rect" id="Node000004" href="$classREMORA.html#a7c0d7d3c687b85e71541fc5b5f849089" title="Initialize multilevel data." alt="" coords="131,17,270,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="324,25,271,30,270,25,329,24"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97" title=" " alt="" coords="5,81,60,109"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="147,54,61,87,59,83,148,48"/>
+<area shape="rect" id="Node000007" href="$classREMORA.html#a2ea86fcd6c7d853a6c0110cf40f9cb1e" title="Advance solution to final time." alt="" coords="135,133,266,161"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="323,147,266,150,266,145,328,147"/>
+<area shape="rect" id="Node000008" href="$classREMORA.html#a429a2087fc3b9b964e573b672b4e17f2" title=" " alt="" coords="108,81,293,109"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="348,130,265,112,265,107,354,129"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="131,129,107,123,60,107,60,102,108,118,136,128"/>
+<area shape="poly" id="edge10_Node000009_Node000007" title=" " alt="" coords="354,113,266,135,265,130,348,113"/>
+<area shape="poly" id="edge11_Node000009_Node000008" title=" " alt="" coords="340,96,294,98,293,93,345,95"/>
+<area shape="poly" id="edge12_Node000009_Node000009" title=" " alt="" coords="469,66,456,62,431,60,407,62,393,67,390,72,396,82,391,80,385,72,390,63,405,57,431,55,458,57,474,66"/>
+</map>
