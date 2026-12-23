@@ -343,9 +343,11 @@ $(function(){initNavTree('REMORA__NCTimeSeriesRiver_8cpp_source.html','',''); })
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>            dat_array(r,0,k) = tmp_array(r,0,0);</div>
 <div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>        });</div>
 <div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    }</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>}</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    <span class="comment">// Wait for the kernel, which reads NC_fab, before NC_fab is freed at return</span></div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>    amrex::Gpu::streamSynchronize();</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>}</div>
 </div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span><span class="preprocessor">#endif </span><span class="comment">// REMORA_USE_NETCDF</span></div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span><span class="preprocessor">#endif </span><span class="comment">// REMORA_USE_NETCDF</span></div>
 <div class="ttc" id="aREMORA__InitAnalyticSMFlux__ChannelTest_8H_html_a33447f96f00d708dd345d6eb79c95d41"><div class="ttname"><a href="REMORA__InitAnalyticSMFlux__ChannelTest_8H.html#a33447f96f00d708dd345d6eb79c95d41">time</a></div><div class="ttdeci">Real time</div><div class="ttdef"><b>Definition</b> <a href="REMORA__InitAnalyticSMFlux__ChannelTest_8H_source.html#l00001">REMORA_InitAnalyticSMFlux_ChannelTest.H:1</a></div></div>
 <div class="ttc" id="aREMORA__NCFile_8H_html"><div class="ttname"><a href="REMORA__NCFile_8H.html">REMORA_NCFile.H</a></div></div>
 <div class="ttc" id="aREMORA__NCFile_8H_html_a147911bcb83952a10f7560fd4e9d8f06a78b86e3930cf70fdd9d8ec7e98d232da"><div class="ttname"><a href="REMORA__NCFile_8H.html#a147911bcb83952a10f7560fd4e9d8f06a78b86e3930cf70fdd9d8ec7e98d232da">NC_Data_Dims_Type::Time_BT_Riv</a></div><div class="ttdeci">@ Time_BT_Riv</div><div class="ttdef"><b>Definition</b> <a href="REMORA__NCFile_8H_source.html#l00031">REMORA_NCFile.H:31</a></div></div>
